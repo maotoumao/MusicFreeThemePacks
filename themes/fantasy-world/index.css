@@ -4,43 +4,43 @@
 :root {
 
     /* ── Background ── */
-    --color-bg-base: rgb(253, 253, 253);
-    --color-bg-sidebar: rgba(253, 253, 253, 0.4);
-    --color-bg-player: rgba(253, 253, 253, 0.85);
-    --color-bg-surface: rgba(0, 0, 0, 0.03);
-    --color-bg-surface-raised: rgba(0, 0, 0, 0.06);
-    --color-bg-drawer: rgba(253, 253, 253, 0.95);
-    --color-bg-overlay: rgba(51, 51, 51, 0.2);
-    --color-bg-modal: rgb(253, 253, 253);
-    --color-bg-popover: rgba(253, 253, 253, 0.95);
-    --color-bg-fullscreen: rgb(253, 253, 253);
-    --color-bg-placeholder: rgb(244, 244, 244);
+    --color-bg-base: rgb(17, 26, 35);
+    --color-bg-sidebar: rgba(17, 26, 35, 0.4);
+    --color-bg-player: rgba(17, 26, 35, 0.85);
+    --color-bg-surface: rgba(255, 255, 255, 0.04);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.08);
+    --color-bg-drawer: rgba(15, 23, 31, 0.95);
+    --color-bg-overlay: rgba(0, 0, 0, 0.6);
+    --color-bg-modal: rgb(15, 23, 31);
+    --color-bg-popover: rgba(15, 23, 31, 0.95);
+    --color-bg-fullscreen: rgb(17, 26, 35);
+    --color-bg-placeholder: rgb(23, 35, 48);
 
     /* ── Fill ── */
-    --color-fill-brand: rgb(241, 125, 52);
-    --color-fill-brand-hover: rgba(241, 125, 52, 0.85);
-    --color-fill-brand-muted: rgba(241, 125, 52, 0.15);
-    --color-fill-neutral: rgba(0, 0, 0, 0.1);
-    --color-fill-neutral-hover: rgba(0, 0, 0, 0.16);
-    --color-fill-neutral-active: rgba(0, 0, 0, 0.2);
-    --color-fill-subtle: rgba(0, 0, 0, 0.05);
-    --color-fill-subtle-hover: rgba(0, 0, 0, 0.1);
+    --color-fill-brand: rgb(35, 201, 243);
+    --color-fill-brand-hover: rgba(35, 201, 243, 0.85);
+    --color-fill-brand-muted: rgba(35, 201, 243, 0.15);
+    --color-fill-neutral: rgba(255, 255, 255, 0.1);
+    --color-fill-neutral-hover: rgba(255, 255, 255, 0.16);
+    --color-fill-neutral-active: rgba(255, 255, 255, 0.2);
+    --color-fill-subtle: rgba(255, 255, 255, 0.05);
+    --color-fill-subtle-hover: rgba(255, 255, 255, 0.1);
 
     /* ── Text ── */
-    --color-text-primary: rgb(51, 51, 51);
-    --color-text-secondary: rgba(51, 51, 51, 0.7);
-    --color-text-muted: rgba(51, 51, 51, 0.6);
-    --color-text-placeholder: rgba(51, 51, 51, 0.5);
-    --color-text-disabled: rgba(51, 51, 51, 0.3);
-    --color-text-brand: rgb(241, 125, 52);
+    --color-text-primary: rgb(255, 255, 255);
+    --color-text-secondary: rgba(255, 255, 255, 0.7);
+    --color-text-muted: rgba(255, 255, 255, 0.6);
+    --color-text-placeholder: rgba(255, 255, 255, 0.5);
+    --color-text-disabled: rgba(255, 255, 255, 0.3);
+    --color-text-brand: rgb(35, 201, 243);
     --color-text-on-brand: rgb(18, 18, 18);
 
     /* ── Border ── */
-    --color-border-default: rgba(0, 0, 0, 0.1);
-    --color-border-subtle: rgba(0, 0, 0, 0.05);
-    --color-border-strong: rgba(0, 0, 0, 0.16);
-    --color-border-focus: rgba(0, 0, 0, 0.2);
-    --color-border-brand: rgba(241, 125, 52, 0.3);
+    --color-border-default: rgba(255, 255, 255, 0.1);
+    --color-border-subtle: rgba(255, 255, 255, 0.05);
+    --color-border-strong: rgba(255, 255, 255, 0.16);
+    --color-border-focus: rgba(255, 255, 255, 0.2);
+    --color-border-brand: rgba(35, 201, 243, 0.3);
 
     /* ── Shadow ── */
     --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.2);

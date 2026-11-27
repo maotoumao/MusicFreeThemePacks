@@ -17,9 +17,9 @@
     --color-bg-placeholder: rgb(244, 244, 244);
 
     /* ── Fill ── */
-    --color-fill-brand: rgb(241, 125, 52);
-    --color-fill-brand-hover: rgba(241, 125, 52, 0.85);
-    --color-fill-brand-muted: rgba(241, 125, 52, 0.15);
+    --color-fill-brand: rgb(251, 114, 153);
+    --color-fill-brand-hover: rgba(251, 114, 153, 0.85);
+    --color-fill-brand-muted: rgba(251, 114, 153, 0.15);
     --color-fill-neutral: rgba(0, 0, 0, 0.1);
     --color-fill-neutral-hover: rgba(0, 0, 0, 0.16);
     --color-fill-neutral-active: rgba(0, 0, 0, 0.2);
@@ -32,7 +32,7 @@
     --color-text-muted: rgba(51, 51, 51, 0.6);
     --color-text-placeholder: rgba(51, 51, 51, 0.5);
     --color-text-disabled: rgba(51, 51, 51, 0.3);
-    --color-text-brand: rgb(241, 125, 52);
+    --color-text-brand: rgb(251, 114, 153);
     --color-text-on-brand: rgb(18, 18, 18);
 
     /* ── Border ── */
@@ -40,7 +40,7 @@
     --color-border-subtle: rgba(0, 0, 0, 0.05);
     --color-border-strong: rgba(0, 0, 0, 0.16);
     --color-border-focus: rgba(0, 0, 0, 0.2);
-    --color-border-brand: rgba(241, 125, 52, 0.3);
+    --color-border-brand: rgba(251, 114, 153, 0.3);
 
     /* ── Shadow ── */
     --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.2);
