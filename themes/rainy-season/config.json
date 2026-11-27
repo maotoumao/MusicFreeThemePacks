@@ -6,7 +6,7 @@
         "app": "@/iframes/app.html"
     },
     "author": "猫头猫",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "雨季动态主题",
     "authorUrl": "https://github.com/maotoumao",
     "tags": [

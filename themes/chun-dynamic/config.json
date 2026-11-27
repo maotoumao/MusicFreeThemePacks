@@ -2,7 +2,7 @@
     "name": "椿【动态】",
     "preview": "@/imgs/preview.jpg",
     "blurHash": "LC84}hMx4T.TwaMvRjxuIrR*%Nt8",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "iframe": {
         "app": "@/iframes/app.html"
     },

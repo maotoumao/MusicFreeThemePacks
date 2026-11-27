@@ -4,7 +4,7 @@
     "blurHash": "LDD0imyZyE#+M_8{?ZIp^+IWVrE2",
     "description": "金克丝的含义？就是金克丝，笨！",
     "author": "hope",
-    "version": "0.0.0",
+    "version": "0.0.1",
     "iframe": {
         "app": "@/iframes/app.html"
     },

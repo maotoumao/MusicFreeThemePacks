@@ -4,7 +4,7 @@
     "blurHash": "L23cekXBRgt7Ubbet8kCt:kDW9a}",
     "description": "动态背景",
     "author": "hope",
-    "version": "0.0.0",
+    "version": "0.0.1",
     "iframe": {
         "app": "@/iframes/app.html"
     },

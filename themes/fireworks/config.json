@@ -2,7 +2,7 @@
     "name": "烟花【动态】",
     "preview": "@/imgs/preview.jpg",
     "blurHash": "L00vPAM|E2-.%1RkNGxtIDtPxtMz",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "iframe": {
         "app": "@/iframes/app.html"
     },

@@ -4,7 +4,7 @@
     "blurHash": "LSBXygpLM_tSX=XAoHWZDQjFoJWB",
     "description": "夏日炎炎，海边公路格外美丽~",
     "author": "hope",
-    "version": "0.0.0",
+    "version": "0.0.1",
     "iframe": {
         "app": "@/iframes/app.html"
     },

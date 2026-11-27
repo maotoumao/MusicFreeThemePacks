@@ -2,7 +2,7 @@
     "name": "爱的告白【动态】",
     "preview": "@/imgs/preview.jpg",
     "blurHash": "L7RWr0?b$,?b?]SxxbwNj[S1jZsp",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "iframe": {
         "app": "@/iframes/app.html"
     },
