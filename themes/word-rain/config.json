@@ -1,6 +1,7 @@
 {
     "name": "Hacker",
     "preview": "@/imgs/preview.png",
+    "blurHash": "L00vx6oyV[t*t*aya{ayM{WBjtRQ",
     "iframe": {
         "app": "@/iframes/app.html"
     },

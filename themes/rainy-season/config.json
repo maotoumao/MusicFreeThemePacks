@@ -1,6 +1,7 @@
 {
     "name": "雨季",
     "preview": "@/imgs/preview.png",
+    "blurHash": "L18r5yx^kCtS?wkCWBofj[aya|ay",
     "iframe": {
         "app": "@/iframes/app.html"
     },

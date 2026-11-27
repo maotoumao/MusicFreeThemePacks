@@ -1,6 +1,7 @@
 {
     "name": "樱花",
     "preview": "@/imgs/preview.png",
+    "blurHash": "LhG8_^4mWUt7~qD%oeogofWBj[of",
     "iframe": {
         "app": "@/iframes/app.html"
     },

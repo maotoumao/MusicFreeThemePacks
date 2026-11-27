@@ -1,6 +1,7 @@
 {
     "name": "飞鸟",
     "preview": "@/imgs/preview.png",
+    "blurHash": "LJQ94.xuICxb7%fkIVWX.6j[M|ay",
     "author": "猫头猫",
     "iframe": {
         "app": "@/iframes/app.html"

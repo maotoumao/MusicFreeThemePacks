@@ -1,6 +1,7 @@
 {
     "name": "雷电将军【动态】",
     "preview": "@/imgs/preview.jpg",
+    "blurHash": "L3BDsqD*00R#00-gMbyG00NM?ds:",
     "version": "1.0.1",
     "iframe": {
         "app": "@/iframes/app.html"
