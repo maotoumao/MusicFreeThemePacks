@@ -54,7 +54,3 @@
 .l-sidebar {
     backdrop-filter: blur(var(--blur-sm));
 }
-
-.l-player-bar {
-    backdrop-filter: blur(var(--blur-sm));
-}
