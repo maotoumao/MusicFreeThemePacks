@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-03-08T07:50:17.426Z",
+  "updatedAt": "2026-11-27T11:02:09.664Z",
   "themes": [
     {
       "id": "zsG0fMhcwxEsyRsD02ET3",
@@ -9,15 +9,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "纯白色♪红主题",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "亮色",
         "简约"
       ],
       "preview": "previews/light-red.jpg",
-      "themeUrl": "themes/light-red-74071fdb9eec0f98815fb339f6965730.mftheme",
-      "hash": "74071fdb9eec0f98815fb339f6965730",
-      "publishName": "light-red-74071fdb9eec0f98815fb339f6965730",
+      "themeUrl": "themes/light-red-78c0e112c012f6696f38ecb119adabcd.mftheme",
+      "hash": "78c0e112c012f6696f38ecb119adabcd",
+      "publishName": "light-red-78c0e112c012f6696f38ecb119adabcd",
       "createdAt": "2025-11-02T14:50:18+08:00",
       "isNew": true
     },
@@ -28,15 +28,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "仙逆-李慕婉【动态】主题",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "动态",
         "动漫"
       ],
       "preview": "previews/limuwan-dynamic.jpg",
-      "themeUrl": "themes/limuwan-dynamic-5d23c6bbfffb59e35de51af049e9bcb5.mftheme",
-      "hash": "5d23c6bbfffb59e35de51af049e9bcb5",
-      "publishName": "limuwan-dynamic-5d23c6bbfffb59e35de51af049e9bcb5",
+      "themeUrl": "themes/limuwan-dynamic-fa8cab001a8aac39118563fae054d750.mftheme",
+      "hash": "fa8cab001a8aac39118563fae054d750",
+      "publishName": "limuwan-dynamic-fa8cab001a8aac39118563fae054d750",
       "createdAt": "2025-11-02T14:50:18+08:00",
       "isNew": true
     },
@@ -47,15 +47,15 @@
       "author": "麥天浩",
       "authorUrl": "https://github.com/uuwor",
       "description": "赛博朋克，视频作者：LiveWallpapers4K（pixabay）;ID是NANOID，21位",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "赛博"
       ],
       "preview": "previews/cyberpunk-dynamics.jpeg",
-      "themeUrl": "themes/cyberpunk-dynamics-3bc7409a2356883893150d1ba5876937.mftheme",
-      "hash": "3bc7409a2356883893150d1ba5876937",
-      "publishName": "cyberpunk-dynamics-3bc7409a2356883893150d1ba5876937",
+      "themeUrl": "themes/cyberpunk-dynamics-9c8e6062b4f843d87673ea74b357ccf2.mftheme",
+      "hash": "9c8e6062b4f843d87673ea74b357ccf2",
+      "publishName": "cyberpunk-dynamics-9c8e6062b4f843d87673ea74b357ccf2",
       "createdAt": "2025-09-07T19:33:06+08:00",
       "isNew": true
     },
@@ -66,15 +66,15 @@
       "author": "麥麥（麥天浩）",
       "authorUrl": "https://github.com/uuwor",
       "description": "海浪、晚霞~",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "风景"
       ],
       "preview": "previews/pouring-clouds-dynamic.jpeg",
-      "themeUrl": "themes/pouring-clouds-dynamic-b53ac9cf2f973ad7de0063a1b5acfc6e.mftheme",
-      "hash": "b53ac9cf2f973ad7de0063a1b5acfc6e",
-      "publishName": "pouring-clouds-dynamic-b53ac9cf2f973ad7de0063a1b5acfc6e",
+      "themeUrl": "themes/pouring-clouds-dynamic-2bc1aecf3efd8a973d533297fbe114cb.mftheme",
+      "hash": "2bc1aecf3efd8a973d533297fbe114cb",
+      "publishName": "pouring-clouds-dynamic-2bc1aecf3efd8a973d533297fbe114cb",
       "createdAt": "2025-08-22T20:36:52+08:00",
       "isNew": true
     },
@@ -103,14 +103,14 @@
       "author": "cianmoop",
       "authorUrl": "https://github.com/Cianmoop",
       "description": "慕然回首",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "插画"
       ],
       "preview": "previews/muranhuishou.jpg",
-      "themeUrl": "themes/muranhuishou-8bccc8db6165554c0c679f2bc6d9ea6a.mftheme",
-      "hash": "8bccc8db6165554c0c679f2bc6d9ea6a",
-      "publishName": "muranhuishou-8bccc8db6165554c0c679f2bc6d9ea6a",
+      "themeUrl": "themes/muranhuishou-8b6d253bd8a451fac05e4252c40f3f2e.mftheme",
+      "hash": "8b6d253bd8a451fac05e4252c40f3f2e",
+      "publishName": "muranhuishou-8b6d253bd8a451fac05e4252c40f3f2e",
       "createdAt": "2025-06-09T15:28:40+08:00",
       "isNew": true
     },
@@ -121,14 +121,14 @@
       "author": "wfx",
       "authorUrl": "",
       "description": "背景图片",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫"
       ],
       "preview": "previews/frieren.jpg",
-      "themeUrl": "themes/frieren-69a324202d9a5035bd400064b59900cb.mftheme",
-      "hash": "69a324202d9a5035bd400064b59900cb",
-      "publishName": "frieren-69a324202d9a5035bd400064b59900cb",
+      "themeUrl": "themes/frieren-44b441c9dfca9b56ecd3587280b763ef.mftheme",
+      "hash": "44b441c9dfca9b56ecd3587280b763ef",
+      "publishName": "frieren-44b441c9dfca9b56ecd3587280b763ef",
       "createdAt": "2025-02-22T15:22:54+08:00",
       "isNew": true
     },
@@ -139,14 +139,14 @@
       "author": "云浩同学",
       "authorUrl": "https://github.com/yunhaotx",
       "description": "图片作者：插画师-Wlop",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "插画"
       ],
       "preview": "previews/Qingzhiyu.png",
-      "themeUrl": "themes/Qingzhiyu-9617b0a144ad07ed5f8243e10ba2b87b.mftheme",
-      "hash": "9617b0a144ad07ed5f8243e10ba2b87b",
-      "publishName": "Qingzhiyu-9617b0a144ad07ed5f8243e10ba2b87b",
+      "themeUrl": "themes/Qingzhiyu-741a3fd50564b71c6b92de77ef198b33.mftheme",
+      "hash": "741a3fd50564b71c6b92de77ef198b33",
+      "publishName": "Qingzhiyu-741a3fd50564b71c6b92de77ef198b33",
       "createdAt": "2025-01-14T23:56:21+08:00",
       "isNew": true
     },
@@ -157,15 +157,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "椿",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "动态",
         "动漫"
       ],
       "preview": "previews/chun-dynamic.jpg",
-      "themeUrl": "themes/chun-dynamic-a39ed70567de77703a44c328f9a8e46c.mftheme",
-      "hash": "a39ed70567de77703a44c328f9a8e46c",
-      "publishName": "chun-dynamic-a39ed70567de77703a44c328f9a8e46c",
+      "themeUrl": "themes/chun-dynamic-a756c50a92ebf432f7c96ee9d06b1318.mftheme",
+      "hash": "a756c50a92ebf432f7c96ee9d06b1318",
+      "publishName": "chun-dynamic-a756c50a92ebf432f7c96ee9d06b1318",
       "createdAt": "2024-09-10T11:54:54+08:00",
       "isNew": true
     },
@@ -176,15 +176,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "提前祝大家新年快乐，喜欢烟花的可以试试哦~",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "动态",
         "自然"
       ],
       "preview": "previews/fireworks.jpg",
-      "themeUrl": "themes/fireworks-40f7b677e53b6eb6f47f405f09213b9d.mftheme",
-      "hash": "40f7b677e53b6eb6f47f405f09213b9d",
-      "publishName": "fireworks-40f7b677e53b6eb6f47f405f09213b9d",
+      "themeUrl": "themes/fireworks-06164a597cc23f41fd4d0b373a44db32.mftheme",
+      "hash": "06164a597cc23f41fd4d0b373a44db32",
+      "publishName": "fireworks-06164a597cc23f41fd4d0b373a44db32",
       "createdAt": "2024-09-10T11:54:54+08:00",
       "isNew": true
     },
@@ -195,16 +195,16 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "雷电将军【动态】主题",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/ld-dynamic.jpg",
-      "themeUrl": "themes/ld-dynamic-177bd5d0258c331809929427f52116b2.mftheme",
-      "hash": "177bd5d0258c331809929427f52116b2",
-      "publishName": "ld-dynamic-177bd5d0258c331809929427f52116b2",
+      "themeUrl": "themes/ld-dynamic-a60055c254b217b1f3da1c3820a0721b.mftheme",
+      "hash": "a60055c254b217b1f3da1c3820a0721b",
+      "publishName": "ld-dynamic-a60055c254b217b1f3da1c3820a0721b",
       "createdAt": "2024-09-10T11:54:54+08:00",
       "isNew": false
     },
@@ -215,15 +215,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "超好看的动态主题哦，颜色会随着时间变化",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "动态",
         "抽象"
       ],
       "preview": "previews/love-dynamic.jpg",
-      "themeUrl": "themes/love-dynamic-ebb8175c415978a4f88d41e4e01f916c.mftheme",
-      "hash": "ebb8175c415978a4f88d41e4e01f916c",
-      "publishName": "love-dynamic-ebb8175c415978a4f88d41e4e01f916c",
+      "themeUrl": "themes/love-dynamic-f70bf4963a2e4eccccde48c53f5db56d.mftheme",
+      "hash": "f70bf4963a2e4eccccde48c53f5db56d",
+      "publishName": "love-dynamic-f70bf4963a2e4eccccde48c53f5db56d",
       "createdAt": "2024-09-10T11:54:54+08:00",
       "isNew": false
     },
@@ -234,16 +234,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "爆爆！",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/afternoon-jinx.jpg",
-      "themeUrl": "themes/afternoon-jinx-dc6b48d3965141014881d055877235d1.mftheme",
-      "hash": "dc6b48d3965141014881d055877235d1",
-      "publishName": "afternoon-jinx-dc6b48d3965141014881d055877235d1",
+      "themeUrl": "themes/afternoon-jinx-533607062f1760266686ee173cea2cef.mftheme",
+      "hash": "533607062f1760266686ee173cea2cef",
+      "publishName": "afternoon-jinx-533607062f1760266686ee173cea2cef",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -254,15 +254,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "星光美少女",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "动漫"
       ],
       "preview": "previews/city-girl.jpg",
-      "themeUrl": "themes/city-girl-a523f5d0dd58ce0c49d37f1b9529ffd1.mftheme",
-      "hash": "a523f5d0dd58ce0c49d37f1b9529ffd1",
-      "publishName": "city-girl-a523f5d0dd58ce0c49d37f1b9529ffd1",
+      "themeUrl": "themes/city-girl-2c0aed7a2720ba10182ba6a6f3d83bb0.mftheme",
+      "hash": "2c0aed7a2720ba10182ba6a6f3d83bb0",
+      "publishName": "city-girl-2c0aed7a2720ba10182ba6a6f3d83bb0",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -273,15 +273,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "白雪覆盖的哥特式城市",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "风景",
         "季节"
       ],
       "preview": "previews/gothic-city.jpg",
-      "themeUrl": "themes/gothic-city-3dc23a4da411711329292e2ffda15c7b.mftheme",
-      "hash": "3dc23a4da411711329292e2ffda15c7b",
-      "publishName": "gothic-city-3dc23a4da411711329292e2ffda15c7b",
+      "themeUrl": "themes/gothic-city-c102a290fa684fec2dea7270463d3d6f.mftheme",
+      "hash": "c102a290fa684fec2dea7270463d3d6f",
+      "publishName": "gothic-city-c102a290fa684fec2dea7270463d3d6f",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -292,14 +292,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "灶门炭治郎",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫"
       ],
       "preview": "previews/kamado-tanjirou.jpg",
-      "themeUrl": "themes/kamado-tanjirou-b9adf7bf81838ab32f628b3181c1f13f.mftheme",
-      "hash": "b9adf7bf81838ab32f628b3181c1f13f",
-      "publishName": "kamado-tanjirou-b9adf7bf81838ab32f628b3181c1f13f",
+      "themeUrl": "themes/kamado-tanjirou-3752fb8547673519ca7b4ed4e7dfdd57.mftheme",
+      "hash": "3752fb8547673519ca7b4ed4e7dfdd57",
+      "publishName": "kamado-tanjirou-3752fb8547673519ca7b4ed4e7dfdd57",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -310,15 +310,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "神奇蘑菇",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "插画",
         "自然"
       ],
       "preview": "previews/magical-mushroom.png",
-      "themeUrl": "themes/magical-mushroom-e36299a4ab0caf3b79af25187f6bda2c.mftheme",
-      "hash": "e36299a4ab0caf3b79af25187f6bda2c",
-      "publishName": "magical-mushroom-e36299a4ab0caf3b79af25187f6bda2c",
+      "themeUrl": "themes/magical-mushroom-d5cf0079d4d7ba0e50ad69d7fbf69ad9.mftheme",
+      "hash": "d5cf0079d4d7ba0e50ad69d7fbf69ad9",
+      "publishName": "magical-mushroom-d5cf0079d4d7ba0e50ad69d7fbf69ad9",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -329,15 +329,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "夏日莎",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "季节"
       ],
       "preview": "previews/summer-sha.jpg",
-      "themeUrl": "themes/summer-sha-528c2dfc3c4df3968b1f289fc103fa71.mftheme",
-      "hash": "528c2dfc3c4df3968b1f289fc103fa71",
-      "publishName": "summer-sha-528c2dfc3c4df3968b1f289fc103fa71",
+      "themeUrl": "themes/summer-sha-980f4afec87cb74cb259589beefba4ae.mftheme",
+      "hash": "980f4afec87cb74cb259589beefba4ae",
+      "publishName": "summer-sha-980f4afec87cb74cb259589beefba4ae",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -348,15 +348,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "影影影影影",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "暗色",
         "插画"
       ],
       "preview": "previews/blue-shadow.jpeg",
-      "themeUrl": "themes/blue-shadow-c843e5d0c12c084d3f5804b87a2f100b.mftheme",
-      "hash": "c843e5d0c12c084d3f5804b87a2f100b",
-      "publishName": "blue-shadow-c843e5d0c12c084d3f5804b87a2f100b",
+      "themeUrl": "themes/blue-shadow-389bd42154ed9047d60c6d9edf2409c1.mftheme",
+      "hash": "389bd42154ed9047d60c6d9edf2409c1",
+      "publishName": "blue-shadow-389bd42154ed9047d60c6d9edf2409c1",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -367,15 +367,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "夏日炎炎，海边公路格外美丽~",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "赛博"
       ],
       "preview": "previews/blue-technology.jpeg",
-      "themeUrl": "themes/blue-technology-580d410f0e1de53b6f8549712dd89e1a.mftheme",
-      "hash": "580d410f0e1de53b6f8549712dd89e1a",
-      "publishName": "blue-technology-580d410f0e1de53b6f8549712dd89e1a",
+      "themeUrl": "themes/blue-technology-094ab97be17ff005b3beac3eba2d93c8.mftheme",
+      "hash": "094ab97be17ff005b3beac3eba2d93c8",
+      "publishName": "blue-technology-094ab97be17ff005b3beac3eba2d93c8",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -386,15 +386,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "当黑暗降临，鬼灭之刃将照亮前行的道路，让你勇往直前。",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "暗色",
         "动漫"
       ],
       "preview": "previews/demon-slaye.jpeg",
-      "themeUrl": "themes/demon-slaye-189a2270a20a57bd853387d445c0c533.mftheme",
-      "hash": "189a2270a20a57bd853387d445c0c533",
-      "publishName": "demon-slaye-189a2270a20a57bd853387d445c0c533",
+      "themeUrl": "themes/demon-slaye-114d6dfd1a9621e14aac71b4b6d6861f.mftheme",
+      "hash": "114d6dfd1a9621e14aac71b4b6d6861f",
+      "publishName": "demon-slaye-114d6dfd1a9621e14aac71b4b6d6861f",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -405,15 +405,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "冰雪奇缘",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "影视"
       ],
       "preview": "previews/elsa.jpg",
-      "themeUrl": "themes/elsa-c951e30bd36e07451ec0933c811ee074.mftheme",
-      "hash": "c951e30bd36e07451ec0933c811ee074",
-      "publishName": "elsa-c951e30bd36e07451ec0933c811ee074",
+      "themeUrl": "themes/elsa-0ce62501ae6ee85b90aa2449f81a7a03.mftheme",
+      "hash": "0ce62501ae6ee85b90aa2449f81a7a03",
+      "publishName": "elsa-0ce62501ae6ee85b90aa2449f81a7a03",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -424,16 +424,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "隐约雷鸣 阴霾天空 但盼风雨来",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "影视",
         "自然"
       ],
       "preview": "previews/garden-of-words.jpeg",
-      "themeUrl": "themes/garden-of-words-efb838cf20f80527735869ba9f3cbd44.mftheme",
-      "hash": "efb838cf20f80527735869ba9f3cbd44",
-      "publishName": "garden-of-words-efb838cf20f80527735869ba9f3cbd44",
+      "themeUrl": "themes/garden-of-words-aa19c84af9e871147b34c387f23fa301.mftheme",
+      "hash": "aa19c84af9e871147b34c387f23fa301",
+      "publishName": "garden-of-words-aa19c84af9e871147b34c387f23fa301",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -444,16 +444,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "金克丝的含义？就是金克丝，笨！",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/Jinx.jpg",
-      "themeUrl": "themes/Jinx-6b71142e38263462c4c6edf76f9379f0.mftheme",
-      "hash": "6b71142e38263462c4c6edf76f9379f0",
-      "publishName": "Jinx-6b71142e38263462c4c6edf76f9379f0",
+      "themeUrl": "themes/Jinx-f04a88d5951a0a04b00ce8d6f555e8b2.mftheme",
+      "hash": "f04a88d5951a0a04b00ce8d6f555e8b2",
+      "publishName": "Jinx-f04a88d5951a0a04b00ce8d6f555e8b2",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -464,15 +464,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "集原美是一个赛博朋克风格，兼具未来感和时尚感的奇幻少女，拥有各种奇幻小能力，时而俏皮可爱，时而飒爽英姿，风格多变",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "赛博",
         "插画"
       ],
       "preview": "previews/Jyanme.jpg",
-      "themeUrl": "themes/Jyanme-8c39dad6a3e3c8ae0fd7de021dca21a1.mftheme",
-      "hash": "8c39dad6a3e3c8ae0fd7de021dca21a1",
-      "publishName": "Jyanme-8c39dad6a3e3c8ae0fd7de021dca21a1",
+      "themeUrl": "themes/Jyanme-f4c32346d5e593cc9a2b276f67dadaa3.mftheme",
+      "hash": "f4c32346d5e593cc9a2b276f67dadaa3",
+      "publishName": "Jyanme-f4c32346d5e593cc9a2b276f67dadaa3",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -483,15 +483,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "可爱可爱捏~",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "可爱",
         "动漫"
       ],
       "preview": "previews/kawaii.jpg",
-      "themeUrl": "themes/kawaii-cdf02a34c642d2aee63e5c4b8e81ae35.mftheme",
-      "hash": "cdf02a34c642d2aee63e5c4b8e81ae35",
-      "publishName": "kawaii-cdf02a34c642d2aee63e5c4b8e81ae35",
+      "themeUrl": "themes/kawaii-cbf6a0fd9d406b94bc4141c06179f378.mftheme",
+      "hash": "cbf6a0fd9d406b94bc4141c06179f378",
+      "publishName": "kawaii-cbf6a0fd9d406b94bc4141c06179f378",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -502,16 +502,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "动态背景",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "动漫",
         "影视"
       ],
       "preview": "previews/makoto-shinkai.jpg",
-      "themeUrl": "themes/makoto-shinkai-55e8f54899b764c3fc5ca80c23e0bd41.mftheme",
-      "hash": "55e8f54899b764c3fc5ca80c23e0bd41",
-      "publishName": "makoto-shinkai-55e8f54899b764c3fc5ca80c23e0bd41",
+      "themeUrl": "themes/makoto-shinkai-4509622fc51a8a156177557385a46c5b.mftheme",
+      "hash": "4509622fc51a8a156177557385a46c5b",
+      "publishName": "makoto-shinkai-4509622fc51a8a156177557385a46c5b",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -522,14 +522,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "泳池女孩",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "插画"
       ],
       "preview": "previews/pool-girl.jpg",
-      "themeUrl": "themes/pool-girl-7efab11bb8668cb052b35814386f1f5f.mftheme",
-      "hash": "7efab11bb8668cb052b35814386f1f5f",
-      "publishName": "pool-girl-7efab11bb8668cb052b35814386f1f5f",
+      "themeUrl": "themes/pool-girl-f235db61070eab81a8b613856f43deda.mftheme",
+      "hash": "f235db61070eab81a8b613856f43deda",
+      "publishName": "pool-girl-f235db61070eab81a8b613856f43deda",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -540,15 +540,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "海边的夜晚，下着流星雨。咱们约会吧~",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "风景",
         "暗色"
       ],
       "preview": "previews/seaside-meteor.jpg",
-      "themeUrl": "themes/seaside-meteor-ad9daffe430225b146991a1b7df649bd.mftheme",
-      "hash": "ad9daffe430225b146991a1b7df649bd",
-      "publishName": "seaside-meteor-ad9daffe430225b146991a1b7df649bd",
+      "themeUrl": "themes/seaside-meteor-5ccef35109dadc7b98ccdcc11058bb80.mftheme",
+      "hash": "5ccef35109dadc7b98ccdcc11058bb80",
+      "publishName": "seaside-meteor-5ccef35109dadc7b98ccdcc11058bb80",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -559,15 +559,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "夏日炎炎，海边公路格外美丽~",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "风景"
       ],
       "preview": "previews/seaside-road.jpeg",
-      "themeUrl": "themes/seaside-road-cd7462655b95c10f22491dfbbf52994f.mftheme",
-      "hash": "cd7462655b95c10f22491dfbbf52994f",
-      "publishName": "seaside-road-cd7462655b95c10f22491dfbbf52994f",
+      "themeUrl": "themes/seaside-road-26ccc8a6cd4ff7b638c353e7b37f62fc.mftheme",
+      "hash": "26ccc8a6cd4ff7b638c353e7b37f62fc",
+      "publishName": "seaside-road-26ccc8a6cd4ff7b638c353e7b37f62fc",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -578,16 +578,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "皮皮虾，冲啊！",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/seraphine.jpeg",
-      "themeUrl": "themes/seraphine-93099b7806d768c627ecd7e705f093b1.mftheme",
-      "hash": "93099b7806d768c627ecd7e705f093b1",
-      "publishName": "seraphine-93099b7806d768c627ecd7e705f093b1",
+      "themeUrl": "themes/seraphine-c263ce53fc7452aba9de107ef571e2c6.mftheme",
+      "hash": "c263ce53fc7452aba9de107ef571e2c6",
+      "publishName": "seraphine-c263ce53fc7452aba9de107ef571e2c6",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -598,15 +598,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "当陪你的人要下车时，即使不舍，也该心存感激，然后挥手道别。",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "影视"
       ],
       "preview": "previews/spirited-away.jpg",
-      "themeUrl": "themes/spirited-away-73c7d6e84337c0a0ad35dd070f9332d4.mftheme",
-      "hash": "73c7d6e84337c0a0ad35dd070f9332d4",
-      "publishName": "spirited-away-73c7d6e84337c0a0ad35dd070f9332d4",
+      "themeUrl": "themes/spirited-away-6537f80b086e47674de079f0722b504a.mftheme",
+      "hash": "6537f80b086e47674de079f0722b504a",
+      "publishName": "spirited-away-6537f80b086e47674de079f0722b504a",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -617,14 +617,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "雨过天晴，街道也是一道风景线",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "风景"
       ],
       "preview": "previews/street.jpeg",
-      "themeUrl": "themes/street-3dbb975b015ec60ebfc5e464a692e09c.mftheme",
-      "hash": "3dbb975b015ec60ebfc5e464a692e09c",
-      "publishName": "street-3dbb975b015ec60ebfc5e464a692e09c",
+      "themeUrl": "themes/street-3f93d74f4e58babe2cdbf151e33fd27c.mftheme",
+      "hash": "3f93d74f4e58babe2cdbf151e33fd27c",
+      "publishName": "street-3f93d74f4e58babe2cdbf151e33fd27c",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -635,16 +635,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "猫猫猫猫猫龙猫~",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "影视",
         "可爱"
       ],
       "preview": "previews/totoro.jpg",
-      "themeUrl": "themes/totoro-8c8c455fb2c5c499b23fcc6fcba6bef5.mftheme",
-      "hash": "8c8c455fb2c5c499b23fcc6fcba6bef5",
-      "publishName": "totoro-8c8c455fb2c5c499b23fcc6fcba6bef5",
+      "themeUrl": "themes/totoro-d8d30a20826ef7bc57c7b99ab0c5f093.mftheme",
+      "hash": "d8d30a20826ef7bc57c7b99ab0c5f093",
+      "publishName": "totoro-d8d30a20826ef7bc57c7b99ab0c5f093",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -655,14 +655,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "水下女孩",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "插画"
       ],
       "preview": "previews/underwater-girl.jpg",
-      "themeUrl": "themes/underwater-girl-4217da24d1391ff5eb810fc5649ad9a7.mftheme",
-      "hash": "4217da24d1391ff5eb810fc5649ad9a7",
-      "publishName": "underwater-girl-4217da24d1391ff5eb810fc5649ad9a7",
+      "themeUrl": "themes/underwater-girl-1c9cb5645430d17948c84bdfa795346c.mftheme",
+      "hash": "1c9cb5645430d17948c84bdfa795346c",
+      "publishName": "underwater-girl-1c9cb5645430d17948c84bdfa795346c",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -673,15 +673,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "宇宙行星，还挺好看。哈哈",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "暗色",
         "自然"
       ],
       "preview": "previews/planet.jpg",
-      "themeUrl": "themes/planet-c8b5550424e8ea855a0eeb46d86a3be0.mftheme",
-      "hash": "c8b5550424e8ea855a0eeb46d86a3be0",
-      "publishName": "planet-c8b5550424e8ea855a0eeb46d86a3be0",
+      "themeUrl": "themes/planet-2b24857f7db8bfca638ca481350ffba0.mftheme",
+      "hash": "2b24857f7db8bfca638ca481350ffba0",
+      "publishName": "planet-2b24857f7db8bfca638ca481350ffba0",
       "createdAt": "2024-07-14T05:10:16+08:00",
       "isNew": false
     },
@@ -692,16 +692,16 @@
       "author": "beef-potato",
       "authorUrl": "https://github.com/beef-potato",
       "description": "插画作者: Bison倉鼠, https://www.pixiv.net/artworks/60095408 ",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "风景",
         "季节",
         "插画"
       ],
       "preview": "previews/autumn.jpg",
-      "themeUrl": "themes/autumn-246ab8b6d3da3a0018da489552da8111.mftheme",
-      "hash": "246ab8b6d3da3a0018da489552da8111",
-      "publishName": "autumn-246ab8b6d3da3a0018da489552da8111",
+      "themeUrl": "themes/autumn-8cb4bdaa32d0f95940fde44705565cc8.mftheme",
+      "hash": "8cb4bdaa32d0f95940fde44705565cc8",
+      "publishName": "autumn-8cb4bdaa32d0f95940fde44705565cc8",
       "createdAt": "2024-07-08T10:20:17+08:00",
       "isNew": false
     },
@@ -712,14 +712,14 @@
       "author": "beef-potato",
       "authorUrl": "https://github.com/beef-potato",
       "description": "pic author: Bison倉鼠, https://www.pixiv.net/artworks/112236596",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动漫"
       ],
       "preview": "previews/mygo.jpg",
-      "themeUrl": "themes/mygo-bab971ff503c20c2fdf43f28813a939d.mftheme",
-      "hash": "bab971ff503c20c2fdf43f28813a939d",
-      "publishName": "mygo-bab971ff503c20c2fdf43f28813a939d",
+      "themeUrl": "themes/mygo-ae9a90059c0e4128fab8e5b66b329688.mftheme",
+      "hash": "ae9a90059c0e4128fab8e5b66b329688",
+      "publishName": "mygo-ae9a90059c0e4128fab8e5b66b329688",
       "createdAt": "2024-07-08T10:20:17+08:00",
       "isNew": false
     },
@@ -730,15 +730,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "纯白色♪粉主题",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "亮色",
         "简约"
       ],
       "preview": "previews/light-pink.jpg",
-      "themeUrl": "themes/light-pink-2c5f29a9fe41b365af80819f38063752.mftheme",
-      "hash": "2c5f29a9fe41b365af80819f38063752",
-      "publishName": "light-pink-2c5f29a9fe41b365af80819f38063752",
+      "themeUrl": "themes/light-pink-c7a865e459604ed60df30a129451bdec.mftheme",
+      "hash": "c7a865e459604ed60df30a129451bdec",
+      "publishName": "light-pink-c7a865e459604ed60df30a129451bdec",
       "createdAt": "2024-07-06T13:33:17+08:00",
       "isNew": false
     },
@@ -749,15 +749,15 @@
       "author": "beef-potato",
       "authorUrl": "https://github.com/beef-potato",
       "description": "文本需要在app.html里修改",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "赛博"
       ],
       "preview": "previews/tubeLightText.png",
-      "themeUrl": "themes/tubeLightText-dd2baae91c6bb53782198c422d858883.mftheme",
-      "hash": "dd2baae91c6bb53782198c422d858883",
-      "publishName": "tubeLightText-dd2baae91c6bb53782198c422d858883",
+      "themeUrl": "themes/tubeLightText-aab3fc7e6f091d51bf837154219ff280.mftheme",
+      "hash": "aab3fc7e6f091d51bf837154219ff280",
+      "publishName": "tubeLightText-aab3fc7e6f091d51bf837154219ff280",
       "createdAt": "2024-07-06T13:00:57+08:00",
       "isNew": false
     },
@@ -768,14 +768,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "背景图片",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "插画"
       ],
       "preview": "previews/fantasy-world.png",
-      "themeUrl": "themes/fantasy-world-2f92b2d9749d5dc7955df85668934edb.mftheme",
-      "hash": "2f92b2d9749d5dc7955df85668934edb",
-      "publishName": "fantasy-world-2f92b2d9749d5dc7955df85668934edb",
+      "themeUrl": "themes/fantasy-world-28ac7ccb58e6c6397c33228c8999b82a.mftheme",
+      "hash": "28ac7ccb58e6c6397c33228c8999b82a",
+      "publishName": "fantasy-world-28ac7ccb58e6c6397c33228c8999b82a",
       "createdAt": "2024-07-06T06:27:53+08:00",
       "isNew": false
     },
@@ -786,15 +786,15 @@
       "author": "beef-potato",
       "authorUrl": "https://github.com/beef-potato",
       "description": "渐变色主题, 自定义参数好多，眼睛看花了",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "渐变",
         "简约"
       ],
       "preview": "previews/gradient.png",
-      "themeUrl": "themes/gradient-8c07267645632287f07f824ce612c0ce.mftheme",
-      "hash": "8c07267645632287f07f824ce612c0ce",
-      "publishName": "gradient-8c07267645632287f07f824ce612c0ce",
+      "themeUrl": "themes/gradient-2739a9f56650de7d61b4c976a0971ba0.mftheme",
+      "hash": "2739a9f56650de7d61b4c976a0971ba0",
+      "publishName": "gradient-2739a9f56650de7d61b4c976a0971ba0",
       "createdAt": "2024-06-30T17:12:10+08:00",
       "isNew": false
     },
@@ -805,15 +805,15 @@
       "author": "beef-potato",
       "authorUrl": "https://github.com/beef-potato",
       "description": "渐变色主题2, 尝试分离主题色和两种背景色, transparent 大法好",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "渐变",
         "简约"
       ],
       "preview": "previews/gradient2.png",
-      "themeUrl": "themes/gradient2-a0bb99602fa71e26b690337c90a88fa5.mftheme",
-      "hash": "a0bb99602fa71e26b690337c90a88fa5",
-      "publishName": "gradient2-a0bb99602fa71e26b690337c90a88fa5",
+      "themeUrl": "themes/gradient2-ef3545e511eeadcf56ef48a87ee9adee.mftheme",
+      "hash": "ef3545e511eeadcf56ef48a87ee9adee",
+      "publishName": "gradient2-ef3545e511eeadcf56ef48a87ee9adee",
       "createdAt": "2024-06-30T17:12:10+08:00",
       "isNew": false
     },
@@ -824,15 +824,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "纯白色主题",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "亮色",
         "简约"
       ],
       "preview": "previews/light-white.jpg",
-      "themeUrl": "themes/light-white-22490e1bd6cccfdc94fe1517ae7e8a70.mftheme",
-      "hash": "22490e1bd6cccfdc94fe1517ae7e8a70",
-      "publishName": "light-white-22490e1bd6cccfdc94fe1517ae7e8a70",
+      "themeUrl": "themes/light-white-a88e74685ed24cd5f36b2045a0874fe8.mftheme",
+      "hash": "a88e74685ed24cd5f36b2045a0874fe8",
+      "publishName": "light-white-a88e74685ed24cd5f36b2045a0874fe8",
       "createdAt": "2024-06-24T08:03:36+08:00",
       "isNew": false
     },
@@ -861,15 +861,15 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "背景图片",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动漫",
         "插画"
       ],
       "preview": "previews/matchmaker.jpg",
-      "themeUrl": "themes/matchmaker-ef8ccaa8aecc426dad4719e6c55551ed.mftheme",
-      "hash": "ef8ccaa8aecc426dad4719e6c55551ed",
-      "publishName": "matchmaker-ef8ccaa8aecc426dad4719e6c55551ed",
+      "themeUrl": "themes/matchmaker-9e1c00d7ffe759a07a095fea9d4bfc3a.mftheme",
+      "hash": "9e1c00d7ffe759a07a095fea9d4bfc3a",
+      "publishName": "matchmaker-9e1c00d7ffe759a07a095fea9d4bfc3a",
       "createdAt": "2024-06-23T15:37:47+08:00",
       "isNew": false
     },
@@ -880,14 +880,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "背景图片，优化歌曲详情页",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "插画"
       ],
       "preview": "previews/pirate-boat.jpg",
-      "themeUrl": "themes/pirate-boat-abcb1ee2bc5a967c52b22f6102fe20f4.mftheme",
-      "hash": "abcb1ee2bc5a967c52b22f6102fe20f4",
-      "publishName": "pirate-boat-abcb1ee2bc5a967c52b22f6102fe20f4",
+      "themeUrl": "themes/pirate-boat-7e66074017c5c3802f62448c52f05d3c.mftheme",
+      "hash": "7e66074017c5c3802f62448c52f05d3c",
+      "publishName": "pirate-boat-7e66074017c5c3802f62448c52f05d3c",
       "createdAt": "2024-06-23T15:37:47+08:00",
       "isNew": false
     },
@@ -898,14 +898,14 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "背景图片，优化歌曲详情页",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "风景"
       ],
       "preview": "previews/sunset-glow.jpg",
-      "themeUrl": "themes/sunset-glow-97aa7b08f4971f75cf286485d24ac72d.mftheme",
-      "hash": "97aa7b08f4971f75cf286485d24ac72d",
-      "publishName": "sunset-glow-97aa7b08f4971f75cf286485d24ac72d",
+      "themeUrl": "themes/sunset-glow-2ed6a4bfcbf63ca7e7fcd8a83d429f35.mftheme",
+      "hash": "2ed6a4bfcbf63ca7e7fcd8a83d429f35",
+      "publishName": "sunset-glow-2ed6a4bfcbf63ca7e7fcd8a83d429f35",
       "createdAt": "2024-06-23T15:37:47+08:00",
       "isNew": false
     },
@@ -916,15 +916,15 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "飞鸟动态主题",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "自然"
       ],
       "preview": "previews/birds-of-a-feather.png",
-      "themeUrl": "themes/birds-of-a-feather-7ab856337bd535510e4f007b3f541f71.mftheme",
-      "hash": "7ab856337bd535510e4f007b3f541f71",
-      "publishName": "birds-of-a-feather-7ab856337bd535510e4f007b3f541f71",
+      "themeUrl": "themes/birds-of-a-feather-ca7b464fbc55d16ee5fcd7ff0eac4516.mftheme",
+      "hash": "ca7b464fbc55d16ee5fcd7ff0eac4516",
+      "publishName": "birds-of-a-feather-ca7b464fbc55d16ee5fcd7ff0eac4516",
       "createdAt": "2023-08-20T12:12:31+08:00",
       "isNew": false
     },
@@ -935,15 +935,15 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "背景图片",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "暗色",
         "自然"
       ],
       "preview": "previews/night-star.png",
-      "themeUrl": "themes/night-star-db2dd13425d432dab9f55e5cbcb95c1d.mftheme",
-      "hash": "db2dd13425d432dab9f55e5cbcb95c1d",
-      "publishName": "night-star-db2dd13425d432dab9f55e5cbcb95c1d",
+      "themeUrl": "themes/night-star-79eadbf86cea8f3af9a6baec4fd42c8f.mftheme",
+      "hash": "79eadbf86cea8f3af9a6baec4fd42c8f",
+      "publishName": "night-star-79eadbf86cea8f3af9a6baec4fd42c8f",
       "createdAt": "2023-07-23T21:39:19+08:00",
       "isNew": false
     },
@@ -973,16 +973,16 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "类似fliqlo的效果",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "简约",
         "暗色"
       ],
       "preview": "previews/fliqlo.png",
-      "themeUrl": "themes/fliqlo-94fd12e124457d06f06edda9033a1244.mftheme",
-      "hash": "94fd12e124457d06f06edda9033a1244",
-      "publishName": "fliqlo-94fd12e124457d06f06edda9033a1244",
+      "themeUrl": "themes/fliqlo-1d97bfdae04b60f6b484f878a5acd6fe.mftheme",
+      "hash": "1d97bfdae04b60f6b484f878a5acd6fe",
+      "publishName": "fliqlo-1d97bfdae04b60f6b484f878a5acd6fe",
       "createdAt": "2023-07-22T22:40:00+08:00",
       "isNew": false
     },
@@ -993,15 +993,15 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "雨季动态主题",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "自然"
       ],
       "preview": "previews/rainy-season.png",
-      "themeUrl": "themes/rainy-season-b7d7f7e77ee322945993d173736d4dbd.mftheme",
-      "hash": "b7d7f7e77ee322945993d173736d4dbd",
-      "publishName": "rainy-season-b7d7f7e77ee322945993d173736d4dbd",
+      "themeUrl": "themes/rainy-season-506ea3b602579a5a76718c44f83883eb.mftheme",
+      "hash": "506ea3b602579a5a76718c44f83883eb",
+      "publishName": "rainy-season-506ea3b602579a5a76718c44f83883eb",
       "createdAt": "2023-07-22T22:40:00+08:00",
       "isNew": false
     },
@@ -1012,16 +1012,16 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "樱花飘落动态主题",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "自然",
         "季节"
       ],
       "preview": "previews/sakura.png",
-      "themeUrl": "themes/sakura-12c4eb79c914c6a65cfb75521e4b557c.mftheme",
-      "hash": "12c4eb79c914c6a65cfb75521e4b557c",
-      "publishName": "sakura-12c4eb79c914c6a65cfb75521e4b557c",
+      "themeUrl": "themes/sakura-129fa05de6e9f351c6fb5750e42e849e.mftheme",
+      "hash": "129fa05de6e9f351c6fb5750e42e849e",
+      "publishName": "sakura-129fa05de6e9f351c6fb5750e42e849e",
       "createdAt": "2023-07-22T22:40:00+08:00",
       "isNew": false
     },
@@ -1032,16 +1032,16 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "背景源代码：https://codesandbox.io/embed/word-rain-e4itf",
-      "version": "0.0.0",
+      "version": "0.0.1",
       "tags": [
         "动态",
         "赛博",
         "暗色"
       ],
       "preview": "previews/word-rain.png",
-      "themeUrl": "themes/word-rain-02fe9471f63eefed896116bd09f5beb1.mftheme",
-      "hash": "02fe9471f63eefed896116bd09f5beb1",
-      "publishName": "word-rain-02fe9471f63eefed896116bd09f5beb1",
+      "themeUrl": "themes/word-rain-e6628c17e84db59af069ee90b29ae61a.mftheme",
+      "hash": "e6628c17e84db59af069ee90b29ae61a",
+      "publishName": "word-rain-e6628c17e84db59af069ee90b29ae61a",
       "createdAt": "2023-07-22T22:40:00+08:00",
       "isNew": false
     }
