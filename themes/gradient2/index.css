@@ -41,6 +41,20 @@
     --color-border-focus: rgba(0, 0, 0, 0.2);
     --color-border-brand: rgba(119, 233, 104, 0.3);
 
+    /* ── Status ── */
+    --color-status-info-bg: rgba(224, 242, 254, 0.95);
+    --color-status-info-border: rgba(14, 165, 233, 0.3);
+    --color-status-info-text: rgb(2, 132, 199);
+    --color-status-warn-bg: rgba(254, 249, 195, 0.95);
+    --color-status-warn-border: rgba(245, 158, 11, 0.35);
+    --color-status-warn-text: rgb(180, 83, 9);
+    --color-status-warn-fill: rgb(180, 83, 9);
+    --color-status-danger-bg: rgba(254, 226, 226, 0.95);
+    --color-status-danger-border: rgba(239, 68, 68, 0.25);
+    --color-status-danger-text: rgb(220, 38, 38);
+    --color-status-danger-fill: rgb(220, 38, 38);
+    --color-status-success-text: rgb(21, 128, 61);
+
     /* ── Shadow ── */
     --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.15);
     --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.22);
