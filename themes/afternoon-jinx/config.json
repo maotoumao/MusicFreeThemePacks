@@ -4,7 +4,7 @@
     "blurHash": "LBBqxfM}TzDh}5M{rBtRI9x]nNtQ",
     "description": "爆爆！",
     "author": "hope",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "iframe": {
         "app": "@/iframes/app.html"
     },

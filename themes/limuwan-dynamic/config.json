@@ -2,7 +2,7 @@
     "name": "仙逆-李慕婉【动态】",
     "preview": "@/imgs/preview.jpg",
     "blurHash": "LGCjn-bdlCe;Rlj]RlRiIVjssoay",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "iframe": {
         "app": "@/iframes/app.html"
     },
