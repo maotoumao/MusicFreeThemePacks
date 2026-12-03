@@ -76,7 +76,41 @@ themes/your-theme-name/
 - 使用 [TinyPNG](https://tinypng.com/) 等工具压缩图片
 - 视频尽量使用较低的分辨率或帧率
 
-### 6. 本地校验
+### 6. 动态主题注意事项
+
+动态主题的背景是一直在变化的视频或动画，文字可读性和性能都要额外注意。
+
+**文字对比度**
+
+主要文字（`--color-text-primary`）和背景的对比度应不低于 4.5:1，次要文字（`--color-text-secondary`）尽量也达到。估算时分别对比：
+
+- `--color-bg-base`：播放栏、侧栏、抽屉、弹窗都以它为底色；
+- 视频的亮帧：按 iframe 里实际的 `filter: brightness()` 处理后，取较亮的画面估算。
+
+视频偏亮时，优先在 iframe 里调低 `brightness()`，并相应调暗 `--color-bg-base` 一系的颜色。这样在所有版本的桌面端上都有效。
+
+**内容区遮罩 `--color-bg-content-scrim`**
+
+| Token | 作用位置 | 默认值 |
+|-------|----------|--------|
+| `--color-bg-content-scrim` | 主内容区（歌单、搜索结果等页面）的背景，位于背景 iframe 之上、文字之下 | `transparent` |
+
+- 取值是任意 CSS 颜色，一般用半透明黑色，例如 `rgba(0, 0, 0, 0.2)`；
+- 只影响主内容区，侧栏和播放栏仍由 `--color-bg-sidebar`、`--color-bg-player` 控制；
+- 较早的桌面端版本会忽略这个 token，所以不要只靠它来保证主要文字的对比度。
+
+```css
+:root {
+    --color-bg-content-scrim: rgba(0, 0, 0, 0.2);
+}
+```
+
+**性能**
+
+- 不要在动画 iframe 上方的元素（侧栏、播放栏等）使用 `backdrop-filter`。背景每帧都在变，模糊也要每帧重算，部分机器上会把 GPU 占满；需要时用更不透明的底色代替；
+- 动画尽量只用一个 `requestAnimationFrame` 循环驱动，并限制帧率（例如 30fps），避免大面积的 `text-shadow`、`filter` 等逐帧重绘的效果。
+
+### 7. 本地校验
 
 提交 PR 前，请在本地运行校验确保通过：
 
@@ -91,7 +125,7 @@ npm run validate
 npm run validate:theme your-theme-name
 ```
 
-### 7. 提交 PR
+### 8. 提交 PR
 
 将你的分支推送到 fork 仓库，然后向本仓库的 `v1/source` 分支提交 Pull Request。
 
