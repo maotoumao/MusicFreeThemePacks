@@ -1,156 +1,224 @@
-<!-- 
+<!--
     CODE FROM: https://codesandbox.io/embed/word-rain-e4itf
+
+    性能改写（#465）：
+    - 原版每个字符各自注册一个 requestAnimationFrame 循环（约 1300 个），这里合并成一个调度器，限 30fps；
+    - 去掉头部字符的 text-shadow 光晕，改为切换 class；
+    - 只为视口内可见的行列创建字符，不再固定创建 50×50 个（逻辑网格和雨滴节奏保持不变）；
+    - 字符集去掉 U+2000–206F（含不可见的控制字符）。
  -->
 
- <!DOCTYPE html>
- <html lang="en">
- <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>黑客帝国背景</title>
-   <style>
-     html, body { 
-       height: 100%; 
-       margin: 0; 
-       overflow: hidden;
-     }
-     body { 
-       display: flex; 
-       align-items: center; 
-       justify-content: center;
-       background: #000; 
-     }
-     main {
-       display: flex;
-     }
-     p {
-       line-height: 1;
-     }
-     span {
-       display: block;
-       width: 2vmax; 
-       height: 2vmax; 
-       font-size: 2vmax; 
-       color: #9bff9b11;
-       text-align: center;
-       font-family: "Helvetica Neue", Helvetica, sans-serif;
-     }
-   </style>
- </head>
- <body>
-   <main></main>
-   <script>
-     function r(from, to) {
-       return ~~(Math.random() * (to - from + 1) + from);
-     }
-     function pick() {
-       return arguments[r(0, arguments.length - 1)];
-     }
-     function getChar() {
-       return String.fromCharCode(pick(
-         r(0x3041, 0x30ff),
-         r(0x2000, 0x206f),
-         r(0x0020, 0x003f)
-       ));
-     }
-     function loop(fn, delay) {
-       let stamp = Date.now();
-       function _loop() {
-         if (Date.now() - stamp >= delay) {
-           fn(); stamp = Date.now();
-         }
-         requestAnimationFrame(_loop);
-       }
-       requestAnimationFrame(_loop);
-     }
-     class Char {
-       constructor() {
-         this.element = document.createElement('span');
-         this.mutate();
-       }
-       mutate() {
-         this.element.textContent = getChar();
-       }
-     }
-     class Trail {
-       constructor(list = [], options) {
-         this.list = list;
-         this.options = Object.assign(
-           { size: 10, offset: 0 }, options
-         );
-         this.body = [];
-         this.move();
-       }
-       traverse(fn) {
-         this.body.forEach((n, i) => {
-           let last = (i == this.body.length - 1);
-           if (n) fn(n, i, last);
-         });
-       }
-       move() {
-         this.body = [];
-         let { offset, size } = this.options;
-         for (let i = 0; i < size; ++i) {
-           let item = this.list[offset + i - size + 1];
-           this.body.push(item);
-         }
-         this.options.offset =
-           (offset + 1) % (this.list.length + size - 1);
-       }
-     }
-     class Rain {
-       constructor({ target, row }) {
-         this.element = document.createElement('p');
-         this.build(row);
-         if (target) {
-           target.appendChild(this.element);
-         }
-         this.drop();
-       }
-       build(row = 20) {
-         let root = document.createDocumentFragment();
-         let chars = [];
-         for (let i = 0; i < row; ++i) {
-           let c = new Char();
-           root.appendChild(c.element);
-           chars.push(c);
-           if (Math.random() < .5) {
-             loop(() => c.mutate(), r(1e3, 5e3));
-           }
-         }
-         this.trail = new Trail(chars, {
-           size: r(10, 30), offset: r(0, 100)
-         });
-         this.element.appendChild(root);
-       }
-       drop() {
-         let trail = this.trail;
-         let len = trail.body.length;
-         let delay = r(10, 100);
-         loop(() => {
-           trail.move();
-           trail.traverse((c, i, last) => {
-             c.element.style = `
-         color: hsl(136, 100%, ${85 / len * (i + 1)}%)
-       `;
-             if (last) {
-               c.mutate();
-               c.element.style = `
-           color: hsl(136, 100%, 85%);
-           text-shadow:
-             0 0 .5em #fff,
-             0 0 .5em currentColor;
-         `;
-             }
-           });
-         }, delay);
-       }
-     }
- 
-     const main = document.querySelector('main');
-     for (let i = 0; i < 50; ++i) {
-       new Rain({ target: main, row: 50 });
-     }
-   </script>
- </body>
- </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黑客帝国背景</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+    }
+    main {
+      display: flex;
+    }
+    p {
+      margin: 0;
+      line-height: 1;
+    }
+    span {
+      display: block;
+      width: 2vmax;
+      height: 2vmax;
+      font-size: 2vmax;
+      color: #9bff9b11;
+      text-align: center;
+      font-family: "Helvetica Neue", Helvetica, sans-serif;
+    }
+    /* 头部字符：原版用 text-shadow 发白光，这里改成更亮的颜色，避免每帧模糊阴影 */
+    span.h {
+      color: #f2fff5 !important;
+    }
+  </style>
+</head>
+<body>
+  <main></main>
+  <script>
+    const FPS = 30;
+    const FRAME_MS = 1000 / FPS;
+    // 原版按 60Hz 的 rAF 节拍推进，周期向上取整到 1/60 秒，这里沿用同样的节拍保持下落速度
+    const TICK_MS = 1000 / 60;
+
+    function r(from, to) {
+      return ~~(Math.random() * (to - from + 1) + from);
+    }
+    function pick() {
+      return arguments[r(0, arguments.length - 1)];
+    }
+    function getChar() {
+      return String.fromCharCode(pick(
+        r(0x3041, 0x30ff),
+        r(0x0020, 0x003f)
+      ));
+    }
+
+    // ── 单一调度器 ──
+    // 所有定时任务放在一个数组里，由一个 rAF 回调按 30fps 统一推进。
+    let timers = [];
+    function every(period, fn) {
+      period = Math.max(TICK_MS, Math.ceil(period / TICK_MS) * TICK_MS);
+      timers.push({ period, fn, next: performance.now() + period });
+    }
+
+    let lastFrame = 0;
+    function frame(now) {
+      requestAnimationFrame(frame);
+      if (now - lastFrame < FRAME_MS - 1) return;
+      lastFrame = now;
+      for (let i = 0; i < timers.length; ++i) {
+        const t = timers[i];
+        if (now < t.next) continue;
+        // 落后太多（例如窗口被隐藏后恢复）时直接对齐到当前时间，不追帧
+        if (now - t.next > t.period * 4) t.next = now;
+        while (now >= t.next) {
+          t.fn();
+          t.next += t.period;
+        }
+      }
+    }
+    requestAnimationFrame(frame);
+
+    class Char {
+      constructor() {
+        this.element = document.createElement('span');
+        this.mutate();
+      }
+      mutate() {
+        this.element.textContent = getChar();
+      }
+    }
+    class Trail {
+      constructor(list = [], options) {
+        this.list = list;
+        this.options = Object.assign(
+          { size: 10, offset: 0 }, options
+        );
+        this.body = [];
+        this.move();
+      }
+      traverse(fn) {
+        this.body.forEach((n, i) => {
+          let last = (i == this.body.length - 1);
+          if (n) fn(n, i, last);
+        });
+      }
+      move() {
+        this.body = [];
+        let { offset, size } = this.options;
+        for (let i = 0; i < size; ++i) {
+          let item = this.list[offset + i - size + 1];
+          this.body.push(item);
+        }
+        this.options.offset =
+          (offset + 1) % (this.list.length + size - 1);
+      }
+    }
+    class Rain {
+      constructor({ target, row, first, last }) {
+        this.element = document.createElement('p');
+        this.head = null;
+        this.build(row, first, last);
+        if (target) {
+          target.appendChild(this.element);
+        }
+        this.drop();
+      }
+      // row 是逻辑行数（和原版一样固定 50，决定雨滴的循环周期），
+      // 只为落在视口内的 [first, last] 行创建 DOM，其余位置留空，Trail 遍历时会跳过。
+      build(row = 20, first = 0, last = row - 1) {
+        let root = document.createDocumentFragment();
+        let chars = new Array(row);
+        for (let i = first; i <= last; ++i) {
+          let c = new Char();
+          root.appendChild(c.element);
+          chars[i] = c;
+          if (Math.random() < .5) {
+            every(r(1e3, 5e3), () => c.mutate());
+          }
+        }
+        this.trail = new Trail(chars, {
+          size: r(10, 30), offset: r(0, 100)
+        });
+        this.element.appendChild(root);
+      }
+      drop() {
+        let trail = this.trail;
+        let len = trail.body.length;
+        // 每个位置的颜色只算一次
+        let colors = [];
+        for (let i = 0; i < len; ++i) {
+          colors.push(`hsl(136, 100%, ${85 / len * (i + 1)}%)`);
+        }
+        every(r(10, 100), () => {
+          trail.move();
+          if (this.head) {
+            this.head.element.classList.remove('h');
+            this.head = null;
+          }
+          trail.traverse((c, i, last) => {
+            c.element.style.color = colors[i];
+            if (last) {
+              c.mutate();
+              c.element.classList.add('h');
+              this.head = c;
+            }
+          });
+        });
+      }
+    }
+
+    // 原版是 50×50 个 2vmax 见方的字符，居中放置、超出视口的部分被裁掉。
+    // 这里保持同样的 50×50 逻辑网格（雨滴节奏不变），只创建视口内可见的行列。
+    const GRID = 50;
+    function visibleRange(viewport, cell) {
+      const top = (viewport - GRID * cell) / 2;
+      const first = Math.max(0, Math.floor(-top / cell));
+      const last = Math.min(GRID - 1, Math.ceil((viewport - top) / cell) - 1);
+      return [first, last];
+    }
+
+    const main = document.querySelector('main');
+    function build() {
+      timers = [];
+      main.textContent = '';
+      const cell = Math.max(window.innerWidth, window.innerHeight) * 0.02;
+      const [c0, c1] = visibleRange(window.innerWidth, cell);
+      const [first, last] = visibleRange(window.innerHeight, cell);
+      for (let i = c0; i <= c1; ++i) {
+        new Rain({ target: main, row: GRID, first, last });
+      }
+    }
+    build();
+
+    let resizeTimer = null;
+    let lastSize = `${window.innerWidth}x${window.innerHeight}`;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        const size = `${window.innerWidth}x${window.innerHeight}`;
+        if (size !== lastSize) {
+          lastSize = size;
+          build();
+        }
+      }, 300);
+    });
+  </script>
+</body>
+</html>

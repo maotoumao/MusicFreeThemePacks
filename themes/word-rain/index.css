@@ -5,7 +5,7 @@
 
     /* ── Background ── */
     --color-bg-base: rgb(0, 0, 0);
-    --color-bg-sidebar: rgba(0, 0, 0, 0.4);
+    --color-bg-sidebar: rgba(0, 0, 0, 0.85);
     --color-bg-player: rgba(0, 0, 0, 0.85);
     --color-bg-surface: rgba(255, 255, 255, 0.04);
     --color-bg-surface-raised: rgba(255, 255, 255, 0.08);
@@ -50,6 +50,14 @@
     --bg-image: none;
 }
 
+/*
+ * 背景是每帧都在重绘的动画 iframe，在它上面做 backdrop-filter 意味着每帧都要重新模糊整块区域，
+ * 部分 Windows 机器上会把 GPU 吃满导致整机卡顿（#465）。这里关掉模糊，改用更不透明的底色。
+ */
 .l-sidebar {
-    backdrop-filter: blur(var(--blur-sm));
+    backdrop-filter: none;
+}
+
+.l-player-bar__body::before {
+    backdrop-filter: none;
 }
