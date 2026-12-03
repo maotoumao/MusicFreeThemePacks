@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-11-27T11:02:09.664Z",
+  "updatedAt": "2026-12-03T08:51:15.612Z",
   "themes": [
     {
       "id": "zsG0fMhcwxEsyRsD02ET3",
@@ -28,15 +28,15 @@
       "author": "akFace",
       "authorUrl": "https://github.com/akFace",
       "description": "仙逆-李慕婉【动态】主题",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "动态",
         "动漫"
       ],
       "preview": "previews/limuwan-dynamic.jpg",
-      "themeUrl": "themes/limuwan-dynamic-fa8cab001a8aac39118563fae054d750.mftheme",
-      "hash": "fa8cab001a8aac39118563fae054d750",
-      "publishName": "limuwan-dynamic-fa8cab001a8aac39118563fae054d750",
+      "themeUrl": "themes/limuwan-dynamic-56f06c180a75de7544dd5ca4f69cf6f5.mftheme",
+      "hash": "56f06c180a75de7544dd5ca4f69cf6f5",
+      "publishName": "limuwan-dynamic-56f06c180a75de7544dd5ca4f69cf6f5",
       "createdAt": "2025-11-02T14:50:18+08:00",
       "isNew": true
     },
@@ -234,16 +234,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "爆爆！",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/afternoon-jinx.jpg",
-      "themeUrl": "themes/afternoon-jinx-533607062f1760266686ee173cea2cef.mftheme",
-      "hash": "533607062f1760266686ee173cea2cef",
-      "publishName": "afternoon-jinx-533607062f1760266686ee173cea2cef",
+      "themeUrl": "themes/afternoon-jinx-95542e2f20c211ef4501ee6048a7c086.mftheme",
+      "hash": "95542e2f20c211ef4501ee6048a7c086",
+      "publishName": "afternoon-jinx-95542e2f20c211ef4501ee6048a7c086",
       "createdAt": "2024-08-04T16:06:26+08:00",
       "isNew": false
     },
@@ -444,16 +444,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "金克丝的含义？就是金克丝，笨！",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/Jinx.jpg",
-      "themeUrl": "themes/Jinx-f04a88d5951a0a04b00ce8d6f555e8b2.mftheme",
-      "hash": "f04a88d5951a0a04b00ce8d6f555e8b2",
-      "publishName": "Jinx-f04a88d5951a0a04b00ce8d6f555e8b2",
+      "themeUrl": "themes/Jinx-0984b9a9dee473515a740517b4365b55.mftheme",
+      "hash": "0984b9a9dee473515a740517b4365b55",
+      "publishName": "Jinx-0984b9a9dee473515a740517b4365b55",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -578,16 +578,16 @@
       "author": "hope",
       "authorUrl": "https://github.com/Hopelsz",
       "description": "皮皮虾，冲啊！",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "动漫",
         "游戏"
       ],
       "preview": "previews/seraphine.jpeg",
-      "themeUrl": "themes/seraphine-c263ce53fc7452aba9de107ef571e2c6.mftheme",
-      "hash": "c263ce53fc7452aba9de107ef571e2c6",
-      "publishName": "seraphine-c263ce53fc7452aba9de107ef571e2c6",
+      "themeUrl": "themes/seraphine-d557052e168dd8a4356a105542a20d07.mftheme",
+      "hash": "d557052e168dd8a4356a105542a20d07",
+      "publishName": "seraphine-d557052e168dd8a4356a105542a20d07",
       "createdAt": "2024-07-20T10:38:30+08:00",
       "isNew": false
     },
@@ -1032,16 +1032,16 @@
       "author": "猫头猫",
       "authorUrl": "https://github.com/maotoumao",
       "description": "背景源代码：https://codesandbox.io/embed/word-rain-e4itf",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "tags": [
         "动态",
         "赛博",
         "暗色"
       ],
       "preview": "previews/word-rain.png",
-      "themeUrl": "themes/word-rain-e6628c17e84db59af069ee90b29ae61a.mftheme",
-      "hash": "e6628c17e84db59af069ee90b29ae61a",
-      "publishName": "word-rain-e6628c17e84db59af069ee90b29ae61a",
+      "themeUrl": "themes/word-rain-f5ce6edd7932cd3c57f688dd42216368.mftheme",
+      "hash": "f5ce6edd7932cd3c57f688dd42216368",
+      "publishName": "word-rain-f5ce6edd7932cd3c57f688dd42216368",
       "createdAt": "2023-07-22T22:40:00+08:00",
       "isNew": false
     }
