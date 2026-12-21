@@ -258,6 +258,22 @@ class ThemeValidator {
         }
     }
 
+    // --- 6. 样式约束 ---
+    async validateStyles() {
+        let css;
+        try {
+            css = await fs.readFile(path.join(this.dir, 'index.css'), 'utf-8');
+        } catch {
+            return; // 缺少 index.css 已在必要文件检测里报过
+        }
+        // 去掉注释再查，注释里提到类名不算
+        const code = css.replace(/\/\*[\s\S]*?\*\//g, '');
+        // 窗口控制按钮跟随系统平台，主题只能通过颜色 token 调整（见 CONTRIBUTING「窗口控制按钮」）
+        if (code.includes('window-controls')) {
+            this.error('index.css 不允许改写窗口控制按钮（.l-window-controls）的样式，如需调整颜色请覆盖颜色 token（见 CONTRIBUTING.md「窗口控制按钮」）');
+        }
+    }
+
     // --- 执行所有校验 ---
     async validate() {
         this.validateFolderName();
@@ -265,6 +281,7 @@ class ThemeValidator {
         await this.validateDirectoryStructure();
         await this.validateConfig();
         await this.validateResourceSizes();
+        await this.validateStyles();
         return {
             name: this.name,
             errors: this.errors,

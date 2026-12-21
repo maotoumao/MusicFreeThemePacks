@@ -76,7 +76,23 @@ themes/your-theme-name/
 - 使用 [TinyPNG](https://tinypng.com/) 等工具压缩图片
 - 视频尽量使用较低的分辨率或帧率
 
-### 6. 动态主题注意事项
+### 6. 窗口控制按钮
+
+窗口的最小化、最大化、关闭按钮跟随系统平台：Windows 上由应用绘制，尺寸和位置与系统标题栏一致；macOS、Linux 上是系统原生按钮。为了让各平台的用户都能认出、点中这些按钮，主题**不要**改写 `.l-window-controls` 及其子元素的样式（形状、尺寸、位置、图标都不要动），校验脚本会拦下这类写法。
+
+想让 Windows 上的按钮颜色和主题协调，覆盖下面的颜色 token 即可：
+
+| Token | 作用 |
+|-------|------|
+| `--color-text-secondary` | 按钮图标颜色（全局次要文字色） |
+| `--color-text-primary` | 最小化、最大化按钮悬停时的图标颜色（全局主要文字色） |
+| `--color-fill-subtle-hover` | 最小化、最大化按钮的悬停底色（全局通用悬停底色） |
+| `--color-window-close-hover-bg` | 关闭按钮的悬停底色，默认是 Windows 系统的红色 |
+| `--color-window-close-hover-text` | 关闭按钮悬停时的图标颜色 |
+
+前三个是全局 token，改动会影响整个界面。
+
+### 7. 动态主题注意事项
 
 动态主题的背景是一直在变化的视频或动画，文字可读性和性能都要额外注意。
 
@@ -110,7 +126,7 @@ themes/your-theme-name/
 - 不要在动画 iframe 上方的元素（侧栏、播放栏等）使用 `backdrop-filter`。背景每帧都在变，模糊也要每帧重算，部分机器上会把 GPU 占满；需要时用更不透明的底色代替；
 - 动画尽量只用一个 `requestAnimationFrame` 循环驱动，并限制帧率（例如 30fps），避免大面积的 `text-shadow`、`filter` 等逐帧重绘的效果。
 
-### 7. 本地校验
+### 8. 本地校验
 
 提交 PR 前，请在本地运行校验确保通过：
 
@@ -125,7 +141,7 @@ npm run validate
 npm run validate:theme your-theme-name
 ```
 
-### 8. 提交 PR
+### 9. 提交 PR
 
 将你的分支推送到 fork 仓库，然后向本仓库的 `v1/source` 分支提交 Pull Request。
 
