@@ -79,6 +79,11 @@
             "key": "nature",
             "label": "自然",
             "description": "花、樱花、星空等自然元素主题"
+        },
+        {
+            "key": "glass",
+            "label": "毛玻璃",
+            "description": "毛玻璃主题"
         }
     ]
 }
