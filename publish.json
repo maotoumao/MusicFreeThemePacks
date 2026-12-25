@@ -1,7 +1,26 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-21T09:38:33.834Z",
+  "updatedAt": "2026-12-25T09:17:29.012Z",
   "themes": [
+    {
+      "id": "qUNSWahf2B2ryhN4GDzA3",
+      "name": "毛玻璃风格",
+      "packageName": "Frosted_glass_style",
+      "author": "Eric_piano",
+      "authorUrl": "https://github.com/Eric44983",
+      "description": "毛玻璃风格，播放页重构，播放页主题白色，主界面主题绿色。仅支持桌面端，安卓不兼容:has()交互特性",
+      "version": "1.0.1",
+      "tags": [
+        "暗色",
+        "简约"
+      ],
+      "preview": "previews/Frosted_glass_style.jpg",
+      "themeUrl": "themes/Frosted_glass_style-f58192ce5557b836b71be27466a198f0.mftheme",
+      "hash": "f58192ce5557b836b71be27466a198f0",
+      "publishName": "Frosted_glass_style-f58192ce5557b836b71be27466a198f0",
+      "createdAt": "2026-12-25T09:17:28.056Z",
+      "isNew": true
+    },
     {
       "id": "zsG0fMhcwxEsyRsD02ET3",
       "name": "纯白色♪红",
@@ -186,7 +205,7 @@
       "hash": "06164a597cc23f41fd4d0b373a44db32",
       "publishName": "fireworks-06164a597cc23f41fd4d0b373a44db32",
       "createdAt": "2024-09-10T11:54:54+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eF0HSyzQ_jrSoE-wJpzwT",
@@ -1047,12 +1066,20 @@
     }
   ],
   "tagIndex": {
-    "亮色": [
-      "zsG0fMhcwxEsyRsD02ET3",
-      "0vdPAd8oqGMBVtvrW8mk-",
-      "iTsBcAhCH5_TYByejTtFr"
+    "暗色": [
+      "qUNSWahf2B2ryhN4GDzA3",
+      "RV7s9TjIoi_OvkLDM5WSI",
+      "v7vpT4e0q0f5Aqv5GzyRI",
+      "OlWvJvWZo4M26UUpaXl-j",
+      "mRVCjtJYLf0EtFVuNYSpn",
+      "J5XSMFUeBTFxn51lMG0p5",
+      "EIY5V7tND8S8udI_qqAdO",
+      "Jh53eoHmKOL0lQOw7T4ji",
+      "RpUgsCFv2uNOQEpxaMfag",
+      "_Cv5IxWH8WIUd24j-RQgy"
     ],
     "简约": [
+      "qUNSWahf2B2ryhN4GDzA3",
       "zsG0fMhcwxEsyRsD02ET3",
       "0vdPAd8oqGMBVtvrW8mk-",
       "fRQjhe9hvOUQ5de77ym0E",
@@ -1060,6 +1087,11 @@
       "iTsBcAhCH5_TYByejTtFr",
       "Jh53eoHmKOL0lQOw7T4ji",
       "RpUgsCFv2uNOQEpxaMfag"
+    ],
+    "亮色": [
+      "zsG0fMhcwxEsyRsD02ET3",
+      "0vdPAd8oqGMBVtvrW8mk-",
+      "iTsBcAhCH5_TYByejTtFr"
     ],
     "动态": [
       "7Tqa2W1J7IysmlYrR-yCp",
@@ -1158,17 +1190,6 @@
       "Nk8Lt2qDQnP_a_ggmzCS8",
       "UOVwwV1NfFLB0BWvB44VN",
       "4C3iJxQc5o-9QEIF7Ih0_"
-    ],
-    "暗色": [
-      "RV7s9TjIoi_OvkLDM5WSI",
-      "v7vpT4e0q0f5Aqv5GzyRI",
-      "OlWvJvWZo4M26UUpaXl-j",
-      "mRVCjtJYLf0EtFVuNYSpn",
-      "J5XSMFUeBTFxn51lMG0p5",
-      "EIY5V7tND8S8udI_qqAdO",
-      "Jh53eoHmKOL0lQOw7T4ji",
-      "RpUgsCFv2uNOQEpxaMfag",
-      "_Cv5IxWH8WIUd24j-RQgy"
     ],
     "影视": [
       "r865CgdVWPGhIF6KEMy0O",
