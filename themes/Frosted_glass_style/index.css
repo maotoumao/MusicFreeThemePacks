@@ -54,7 +54,7 @@ body {
     background-image: none;
 }
 .l-fullscreen-player .l-fullscreen-player__bg-img {
-    filter: blur(46px) brightness(1);
+    filter: blur(46px) brightness(0.8);
     opacity: 0.85;
     transform: scale(1.18);
 }
@@ -124,9 +124,10 @@ body {
     --fullscreen-player-bar-gap: clamp(3px, 0.5vmin, 5px);
     --fullscreen-player-bar-center-gap: clamp(14px, 2vw, 24px);
 }
-.l-fullscreen-player .l-fullscreen-player__header:not(.l-fullscreen-player__header--linux) {
+.l-fullscreen-player .l-fullscreen-player__header {
     grid-area: header;
-    grid-column: 1 / -1;
+}
+.l-fullscreen-player .l-fullscreen-player__header:not(.l-fullscreen-player__header--linux) {
     position: static;
     padding: clamp(0px, 1.8vh, 14px) 0 0;
     margin-left: -41px;
@@ -211,6 +212,9 @@ body {
 }
 .l-fullscreen-player .l-fullscreen-player__bar-left {
     display: contents;
+}
+.l-fullscreen-player .l-fullscreen-player__bar-left > .l-player-bar__divider {
+    display: none;
 }
 .l-fullscreen-player .l-fullscreen-player__bar-left .l-player-bar__time {
     grid-area: progress;
