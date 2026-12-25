@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-25T09:17:29.012Z",
+  "updatedAt": "2026-12-25T15:17:50.890Z",
   "themes": [
     {
       "id": "qUNSWahf2B2ryhN4GDzA3",
@@ -12,12 +12,13 @@
       "version": "1.0.1",
       "tags": [
         "暗色",
-        "简约"
+        "简约",
+        "毛玻璃"
       ],
       "preview": "previews/Frosted_glass_style.jpg",
-      "themeUrl": "themes/Frosted_glass_style-f58192ce5557b836b71be27466a198f0.mftheme",
-      "hash": "f58192ce5557b836b71be27466a198f0",
-      "publishName": "Frosted_glass_style-f58192ce5557b836b71be27466a198f0",
+      "themeUrl": "themes/Frosted_glass_style-9225c6614937b6861251dbc041037224.mftheme",
+      "hash": "9225c6614937b6861251dbc041037224",
+      "publishName": "Frosted_glass_style-9225c6614937b6861251dbc041037224",
       "createdAt": "2026-12-25T09:17:28.056Z",
       "isNew": true
     },
@@ -1088,6 +1089,9 @@
       "Jh53eoHmKOL0lQOw7T4ji",
       "RpUgsCFv2uNOQEpxaMfag"
     ],
+    "毛玻璃": [
+      "qUNSWahf2B2ryhN4GDzA3"
+    ],
     "亮色": [
       "zsG0fMhcwxEsyRsD02ET3",
       "0vdPAd8oqGMBVtvrW8mk-",
@@ -1287,6 +1291,11 @@
       "key": "nature",
       "label": "自然",
       "description": "花、樱花、星空等自然元素主题"
+    },
+    {
+      "key": "glass",
+      "label": "毛玻璃",
+      "description": "毛玻璃主题"
     }
   ]
 }
