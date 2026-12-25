@@ -10,7 +10,7 @@
   },
   "keywords": [],
   "author": "maotoumao",
-  "license": "GPL-3.0-only",
+  "license": "AGPL-3.0-only",
   "dependencies": {
     "archiver": "^7.0.1",
     "crypto-js": "^4.2.0",
