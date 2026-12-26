@@ -9,6 +9,7 @@
 import { execFileSync } from 'child_process';
 import fs from 'fs/promises';
 import path from 'path';
+import { isDeepStrictEqual } from 'util';
 import { validateThemes, SEMVER_REGEX } from './validate.mjs';
 
 const COMMENT_MARKER = '<!-- theme-check -->';
@@ -49,19 +50,23 @@ function isNewerVersion(next, prev) {
     return i !== -1 && a[i] > b[i];
 }
 
-/** 更新已有主题时要升版本号 */
-async function checkVersion(name) {
+/** 更新已有主题时要升版本号；只改 i18n 翻译的不用 */
+async function checkVersion(headSha, name) {
     let prev;
     let next;
     try {
-        prev = JSON.parse(await fs.readFile(path.join('themes', name, 'config.json'), 'utf-8')).version;
-        next = JSON.parse(await fs.readFile(path.join(prDir, 'themes', name, 'config.json'), 'utf-8')).version;
+        prev = JSON.parse(await fs.readFile(path.join('themes', name, 'config.json'), 'utf-8'));
+        next = JSON.parse(await fs.readFile(path.join(prDir, 'themes', name, 'config.json'), 'utf-8'));
     } catch {
         return null; // 新主题没有旧版本；config.json 有问题时校验脚本会报
     }
-    if (typeof next !== 'string') return null; // 校验脚本会报
-    if (!SEMVER_REGEX.test(prev) || !SEMVER_REGEX.test(next) || isNewerVersion(next, prev)) return null;
-    return `请将 config.json 中的 version 改为大于 ${prev} 的版本号（当前为 ${next}）`;
+    if (typeof next?.version !== 'string') return null; // 校验脚本会报
+    if (!SEMVER_REGEX.test(prev?.version) || !SEMVER_REGEX.test(next.version) || isNewerVersion(next.version, prev.version)) return null;
+
+    const files = git('diff', '--name-only', '--no-renames', '-z', `HEAD...${headSha}`, '--', `:(literal)themes/${name}`);
+    const onlyConfig = files === `themes/${name}/config.json\0`;
+    if (onlyConfig && isDeepStrictEqual({ ...prev, i18n: null }, { ...next, i18n: null })) return null;
+    return `请将 config.json 中的 version 改为大于 ${prev.version} 的版本号（当前为 ${next.version}）`;
 }
 
 function checkSymlinks(headSha, name) {
@@ -94,7 +99,7 @@ async function check() {
     }
     for (const result of validated) {
         for (const warning of result.warnings) console.log(escapeMarkdown(`⚠️ ${result.name}: ${warning}`));
-        const versionError = await checkVersion(result.name);
+        const versionError = await checkVersion(headSha, result.name);
         results.push({
             name: result.name,
             errors: [...checkSymlinks(headSha, result.name), ...result.errors, ...(versionError ? [versionError] : [])],
