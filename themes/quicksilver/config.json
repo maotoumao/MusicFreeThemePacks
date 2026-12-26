@@ -1,0 +1,17 @@
+{
+    "name": "水银【动态】",
+    "preview": "@/imgs/preview.webp",
+    "description": "银白色的光带如液态金属般缓缓流动，边缘泛着淡紫色。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "动态",
+        "暗色",
+        "抽象",
+        "简约"
+    ],
+    "iframe": {
+        "app": "@/iframes/app.html"
+    }
+}

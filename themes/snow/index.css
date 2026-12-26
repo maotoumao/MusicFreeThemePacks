@@ -1,0 +1,42 @@
+:root {
+    /* ── Background ── */
+    --color-bg-base: rgb(8, 9, 12);
+    --color-bg-sidebar: rgba(10, 11, 15, 0.42);
+    --color-bg-player: rgba(10, 11, 15, 0.72);
+    --color-bg-surface: rgba(255, 255, 255, 0.04);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.07);
+    --color-bg-drawer: rgba(22, 24, 30, 0.96);
+    --color-bg-modal: rgb(22, 24, 30);
+    --color-bg-popover: rgba(22, 24, 30, 0.97);
+    --color-bg-placeholder: rgb(34, 37, 45);
+
+    /* ── Fill ── */
+    --color-fill-brand: rgb(214, 226, 245);
+    --color-fill-brand-hover: rgba(214, 226, 245, 0.85);
+    --color-fill-brand-muted: rgba(214, 226, 245, 0.16);
+
+    /* ── Text ── */
+    --color-text-secondary: rgba(226, 233, 245, 0.84);
+    --color-text-muted: rgba(226, 233, 245, 0.72);
+    --color-text-placeholder: rgba(226, 233, 245, 0.6);
+    --color-text-brand: rgb(214, 226, 245);
+    --color-text-on-brand: rgb(14, 18, 26);
+
+    /* ── Border ── */
+    --color-border-brand: rgba(214, 226, 245, 0.3);
+
+    /* ── Status ── */
+    --color-status-danger-text: rgb(248, 113, 113);
+
+    /* ── Background Image ── */
+    --bg-image: url("@/imgs/bg.webp");
+    /* 背景本身已经处理过明暗，不再叠加应用给动态主题默认加的遮罩 */
+    --color-bg-content-scrim: transparent;
+}
+
+/* 背景图铺满主窗口 */
+body[data-window='main'] {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

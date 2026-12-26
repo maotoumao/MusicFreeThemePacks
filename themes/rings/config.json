@@ -1,0 +1,13 @@
+{
+    "name": "声波",
+    "preview": "@/imgs/preview.webp",
+    "description": "黑底上，一圈圈橙色波纹围绕着米白色的圆点。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "暗色",
+        "抽象",
+        "简约"
+    ]
+}

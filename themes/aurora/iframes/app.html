@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+    /* 画出第一帧之前、以及 WebGL2 不可用时，透出 index.css 里的静态背景图 */
+    canvas { display: block; width: 100%; height: 100%; visibility: hidden; }
+</style>
+</head>
+<body>
+<canvas></canvas>
+<script id="fragment" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+uniform vec2 R; // 画布尺寸（像素）
+uniform float T; // 时间（秒），以 400π 为周期循环
+out vec4 color;
+
+const float DIM = .60; // 整体压暗，保证文字对比度
+
+float H(vec2 p) {
+    p = fract(p * vec2(123.34, 456.21));
+    p += dot(p, p + 45.32);
+    return fract(p.x * p.y);
+}
+
+float N(vec2 p) {
+    vec2 i = floor(p), f = fract(p);
+    f = f * f * (3. - 2. * f);
+    return mix(mix(H(i), H(i + vec2(1, 0)), f.x), mix(H(i + vec2(0, 1)), H(i + 1.), f.x), f.y);
+}
+
+float F(vec2 p) {
+    float a = .5, s = 0.;
+    for (int i = 0; i < 5; i++) {
+        s += a * N(p);
+        p = mat2(1.6, 1.2, -1.2, 1.6) * p;
+        a *= .5;
+    }
+    return s;
+}
+
+// 噪声坐标的漂移：初速度为 v，沿大圆绕行，一个循环后回到起点
+vec2 orbit(vec2 v) {
+    float a = T * .01;
+    return 100. * (v * sin(a) + vec2(-v.y, v.x) * (1. - cos(a)));
+}
+
+vec3 scene(vec2 u, float aspect) {
+    vec2 p = vec2(u.x * aspect, u.y);
+    vec3 c = mix(vec3(.012, .035, .055), vec3(.006, .010, .030), u.y);
+    vec2 sway = orbit(vec2(.05, .06)), rays = orbit(vec2(.12, .22));
+    for (int i = 0; i < 3; i++) {
+        float k = float(i);
+        float x = p.x * (1.1 + .25 * k) + k * 3.1;
+        float base = .42 + .112 * k + .20 * (F(vec2(x * .9, k) + sway) - .5);
+        float h = u.y - base;
+        if (h < -.03) continue; // 光幕下沿以下没有光
+        float ray = .45 + .55 * F(vec2(x * 9., k * 4.) + rays);
+        float glow = smoothstep(-.03, .02, h) * exp(-max(h, 0.) * (3.4 + 2.5 * k)) * ray;
+        c += mix(vec3(.10, .95, .62), vec3(.38, .32, .98), smoothstep(0., .45, h) + .2 * k) * glow * (.85 - .2 * k);
+    }
+    vec2 id = floor(p * 95.);
+    float d = length(fract(p * 95.) - .5 - .32 * (vec2(H(id + 3.7), H(id + 8.1)) - .5));
+    c += vec3(.8, .9, 1.) * pow(H(id), 70.) * (1. - smoothstep(.05, .30, d)) * .75 * smoothstep(.35, .9, u.y);
+    return c * DIM;
+}
+
+// 亮部柔和封顶：亮度到 .34 开始收，最高 .425，亮处飘到文字底下时对比度也不低于 4.5:1
+vec3 limit(vec3 c) {
+    c = max(c, 0.);
+    float y = pow(dot(pow(c, vec3(2.2)), vec3(.2126, .7152, .0722)), 1. / 2.2);
+    return y > .34 ? c * (.34 + .085 * (1. - exp((.34 - y) / .085))) / y : c;
+}
+
+void main() {
+    color = vec4(limit(scene(gl_FragCoord.xy / R, R.x / R.y)), 1);
+}
+</script>
+<script>
+(() => {
+    const FRAME = 1000 / 24;
+    const MAX_PIXELS = 1120 * 700; // 渲染分辨率上限，窗口更大时由浏览器放大
+    // 着色器里所有运动都在 400π 秒内走完整数个周期，循环首尾相接，T 也不会越来越大而丢精度
+    const LOOP = 400 * Math.PI;
+
+    const canvas = document.querySelector('canvas');
+    // 没有 WebGL2 或只能软件渲染时拿不到上下文，保留静态背景图
+    const gl = canvas.getContext('webgl2', {
+        alpha: false, antialias: false, depth: false,
+        powerPreference: 'low-power', failIfMajorPerformanceCaveat: true,
+    });
+    if (!gl) return;
+
+    let time = 6; // 与静态背景图是同一帧
+    let last = 0, raf = 0, resized = true, ready = false, uR, uT;
+
+    function setup() {
+        const program = gl.createProgram();
+        for (const [type, source] of [
+            [gl.VERTEX_SHADER, '#version 300 es\nin vec2 p; void main() { gl_Position = vec4(p, 0, 1); }'],
+            [gl.FRAGMENT_SHADER, document.getElementById('fragment').textContent],
+        ]) {
+            const shader = gl.createShader(type);
+            gl.shaderSource(shader, source);
+            gl.compileShader(shader);
+            gl.attachShader(program, shader);
+        }
+        gl.bindAttribLocation(program, 0, 'p');
+        gl.linkProgram(program);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return false;
+        gl.useProgram(program);
+        gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+        gl.enableVertexAttribArray(0);
+        gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+        uR = gl.getUniformLocation(program, 'R');
+        uT = gl.getUniformLocation(program, 'T');
+        resized = true;
+        return true;
+    }
+
+    function draw() {
+        if (resized && innerWidth && innerHeight) {
+            resized = false;
+            const scale = Math.min(1, Math.sqrt(MAX_PIXELS / (innerWidth * innerHeight)));
+            canvas.width = Math.round(innerWidth * scale);
+            canvas.height = Math.round(innerHeight * scale);
+            gl.viewport(0, 0, canvas.width, canvas.height);
+            gl.uniform2f(uR, canvas.width, canvas.height);
+        }
+        gl.uniform1f(uT, time);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        canvas.style.visibility = 'visible';
+    }
+
+    function frame(now) {
+        raf = requestAnimationFrame(frame);
+        const elapsed = now - last;
+        if (elapsed < FRAME - 4) return; // 留 4ms 余量，避免刷新间隔的抖动造成掉帧
+        last = now;
+        time = (time + Math.min(elapsed, 100) / 1000) % LOOP;
+        draw();
+    }
+
+    function stop() {
+        cancelAnimationFrame(raf);
+    }
+
+    function start() {
+        stop();
+        if (ready && !document.hidden && !gl.isContextLost()) raf = requestAnimationFrame(frame);
+    }
+
+    addEventListener('resize', () => { resized = true; });
+    document.addEventListener('visibilitychange', start);
+    canvas.addEventListener('webglcontextlost', (event) => {
+        event.preventDefault(); // 允许浏览器恢复上下文
+        stop();
+        canvas.style.visibility = 'hidden';
+    });
+    canvas.addEventListener('webglcontextrestored', () => { ready = setup(); start(); });
+
+    ready = setup();
+    start();
+})();
+</script>
+</body>
+</html>
