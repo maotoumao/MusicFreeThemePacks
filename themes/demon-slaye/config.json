@@ -8,5 +8,15 @@
     "tags": [
         "暗色",
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "鬼滅之刃",
+            "description": "當黑暗降臨，《鬼滅之刃》將照亮前方的路，讓你勇往直前。"
+        },
+        "en-US": {
+            "name": "Demon Slayer: Kimetsu no Yaiba",
+            "description": "When darkness falls, Demon Slayer will light the way and give you the courage to press on."
+        }
+    }
 }

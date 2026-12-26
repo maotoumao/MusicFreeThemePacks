@@ -8,5 +8,11 @@
     "tags": [
         "动漫",
         "季节"
-    ]
+    ],
+    "i18n": {
+        "en-US": {
+            "name": "Sha in Summer",
+            "description": "Sha in summer"
+        }
+    }
 }

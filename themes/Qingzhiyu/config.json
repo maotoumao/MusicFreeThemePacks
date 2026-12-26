@@ -7,5 +7,14 @@
     "authorUrl": "https://github.com/yunhaotx",
     "tags": [
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "圖片作者：插畫師 Wlop"
+        },
+        "en-US": {
+            "name": "Qingzhiyu",
+            "description": "Artwork by illustrator Wlop"
+        }
+    }
 }

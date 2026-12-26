@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "煙火【動態】",
+            "description": "先祝大家新年快樂，喜歡煙火的朋友可以試試看喔～"
+        },
+        "en-US": {
+            "name": "Fireworks",
+            "description": "An early Happy New Year to everyone! If you love fireworks, give this one a try~"
+        }
+    }
 }

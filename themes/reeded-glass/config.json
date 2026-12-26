@@ -9,5 +9,15 @@
         "暗色",
         "抽象",
         "渐变"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "長虹玻璃",
+            "description": "一團青綠色的光透過直條紋玻璃映了出來。"
+        },
+        "en-US": {
+            "name": "Reeded Glass",
+            "description": "A teal glow shines through vertically ribbed glass."
+        }
+    }
 }

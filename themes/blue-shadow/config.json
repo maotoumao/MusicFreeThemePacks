@@ -8,5 +8,14 @@
     "tags": [
         "暗色",
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "藍影"
+        },
+        "en-US": {
+            "name": "Blue Shadow",
+            "description": "Shadow shadow shadow shadow shadow"
+        }
+    }
 }

@@ -13,5 +13,15 @@
         "动态",
         "简约",
         "暗色"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "類似 Fliqlo 的效果"
+        },
+        "en-US": {
+            "name": "Fliqlo",
+            "author": "maotoumao",
+            "description": "A Fliqlo-style effect"
+        }
+    }
 }

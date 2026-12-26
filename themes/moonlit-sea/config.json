@@ -9,5 +9,14 @@
         "暗色",
         "风景",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "滿月高掛海上，水面映出一道月光。"
+        },
+        "en-US": {
+            "name": "Moonlit Sea",
+            "description": "A full moon hangs over the sea, casting a trail of moonlight across the water."
+        }
+    }
 }

@@ -8,5 +8,15 @@
     "tags": [
         "暗色",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "背景圖片"
+        },
+        "en-US": {
+            "name": "Starry Night",
+            "author": "maotoumao",
+            "description": "Background image"
+        }
+    }
 }

@@ -8,5 +8,15 @@
     "tags": [
         "动漫",
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "紅娘",
+            "description": "背景圖片"
+        },
+        "en-US": {
+            "name": "The Matchmaker",
+            "description": "Background image"
+        }
+    }
 }

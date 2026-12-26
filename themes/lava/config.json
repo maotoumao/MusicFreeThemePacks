@@ -8,5 +8,14 @@
     "tags": [
         "暗色",
         "抽象"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "紫紅與亮粉紅交織的紋理，像凝固後的熔岩。"
+        },
+        "en-US": {
+            "name": "Lava",
+            "description": "Interwoven streaks of magenta and bright pink resemble solidified lava."
+        }
+    }
 }

@@ -13,5 +13,15 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "夜雪【動態】",
+            "description": "漆黑的夜空中，雪花緩緩飄落，近處的幾片雪花略顯模糊。"
+        },
+        "en-US": {
+            "name": "Night Snow",
+            "description": "Snowflakes drift slowly through a pitch-black sky, a few in the foreground slightly out of focus."
+        }
     }
 }

@@ -8,5 +8,14 @@
     "tags": [
         "赛博",
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "集原美是個兼具未來感與時尚感的賽博龐克風奇幻少女，擁有各種神奇的小能力，時而俏皮可愛，時而英姿颯爽，造型百變"
+        },
+        "en-US": {
+            "name": "Jyanme",
+            "description": "Jyanme is a stylish cyberpunk girl with a futuristic look and all sorts of little magical powers. One moment she's cute and playful, the next she's bold and dashing"
+        }
+    }
 }

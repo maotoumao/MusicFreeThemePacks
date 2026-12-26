@@ -13,5 +13,14 @@
         "动态",
         "赛博",
         "暗色"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "背景原始碼：https://codesandbox.io/embed/word-rain-e4itf"
+        },
+        "en-US": {
+            "author": "maotoumao",
+            "description": "Background source code: https://codesandbox.io/embed/word-rain-e4itf"
+        }
+    }
 }

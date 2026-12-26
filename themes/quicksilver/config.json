@@ -13,5 +13,15 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "水銀【動態】",
+            "description": "銀白色的光帶如液態金屬般緩緩流動，邊緣泛著淡紫色。"
+        },
+        "en-US": {
+            "name": "Quicksilver",
+            "description": "Bands of silvery white light flow slowly like liquid metal, tinged with pale violet at the edges."
+        }
     }
 }

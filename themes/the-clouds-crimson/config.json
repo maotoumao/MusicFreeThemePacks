@@ -7,5 +7,15 @@
     "authorUrl": "https://github.com/uuwor",
     "tags": [
         "风景"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "傾霞碎絳",
+            "description": "霞燒萬頃赤琉璃，浪吻千沙碎絳璣。天傾一海胭脂色，風捧餘紅贈暮暉。"
+        },
+        "en-US": {
+            "name": "Shattered Crimson Sunset",
+            "description": "Sunset sets a sea of crimson glass ablaze. Waves kiss the sand, scattering ruby pearls. The sky spills a sea of rouge. The wind gathers the last blush of red and offers it to dusk."
+        }
+    }
 }

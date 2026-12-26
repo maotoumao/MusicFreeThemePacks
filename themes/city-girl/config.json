@@ -12,5 +12,14 @@
     "tags": [
         "动态",
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "星光美少女【動態】"
+        },
+        "en-US": {
+            "name": "Starlight Girl",
+            "description": "A lovely girl in the starlight"
+        }
+    }
 }

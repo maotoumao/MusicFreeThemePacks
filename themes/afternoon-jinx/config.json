@@ -13,5 +13,14 @@
         "动态",
         "动漫",
         "游戏"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "午後吉茵珂絲【動態】"
+        },
+        "en-US": {
+            "name": "An Afternoon with Jinx",
+            "description": "Powder!"
+        }
+    }
 }

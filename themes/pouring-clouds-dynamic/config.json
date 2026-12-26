@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "风景"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "傾霞碎絳【動態】",
+            "description": "海浪、晚霞～"
+        },
+        "en-US": {
+            "name": "Shattered Crimson Sunset (Animated)",
+            "description": "Ocean waves and sunset clouds~"
+        }
+    }
 }

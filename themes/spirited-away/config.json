@@ -8,5 +8,15 @@
     "tags": [
         "动漫",
         "影视"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "神隱少女",
+            "description": "當陪你走過這段路的人要下車時，即使再捨不得，也該心懷感激，揮手道別。"
+        },
+        "en-US": {
+            "name": "Spirited Away",
+            "description": "When it's time for your travel companion to get off, be grateful for the journey together and wave goodbye, even if it's hard to let go."
+        }
+    }
 }

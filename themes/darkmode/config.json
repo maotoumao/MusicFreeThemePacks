@@ -8,5 +8,16 @@
     "tags": [
         "暗色",
         "简约"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "深色模式",
+            "description": "深色模式，好黑喔。"
+        },
+        "en-US": {
+            "name": "Dark Mode",
+            "author": "maotoumao",
+            "description": "Dark mode. Wow, that's dark."
+        }
+    }
 }

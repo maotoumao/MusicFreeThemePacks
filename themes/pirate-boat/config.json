@@ -7,5 +7,15 @@
     "authorUrl": "https://github.com/Hopelsz",
     "tags": [
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "海盜船",
+            "description": "背景圖片，改善歌曲詳細資訊頁面"
+        },
+        "en-US": {
+            "name": "Pirate Ship",
+            "description": "A background image and an improved song details page"
+        }
+    }
 }

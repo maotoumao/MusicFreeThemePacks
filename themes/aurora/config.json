@@ -13,5 +13,15 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "極光【動態】",
+            "description": "星空下，綠色光幕輕輕搖曳，往上逐漸轉為藍紫色。"
+        },
+        "en-US": {
+            "name": "Aurora",
+            "description": "Under a starry sky, a curtain of green light sways gently, fading to blue and violet at the top."
+        }
     }
 }

@@ -8,5 +8,15 @@
     "tags": [
         "风景",
         "季节"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "白雪覆蓋的哥德式城市",
+            "description": "白雪覆蓋的哥德式城市"
+        },
+        "en-US": {
+            "name": "Snow-Covered Gothic City",
+            "description": "A Gothic city blanketed in snow"
+        }
+    }
 }

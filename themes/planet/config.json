@@ -8,5 +8,14 @@
     "tags": [
         "暗色",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "宇宙中的行星，還滿好看的。哈哈"
+        },
+        "en-US": {
+            "name": "Planets",
+            "description": "Planets in space. Pretty nice, haha"
+        }
+    }
 }

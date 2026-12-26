@@ -12,5 +12,15 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "餘燼【動態】",
+            "description": "暗橘色的光緩緩流動，像緞面上的皺褶。"
+        },
+        "en-US": {
+            "name": "Embers",
+            "description": "Deep orange light flows slowly like the folds of satin."
+        }
     }
 }

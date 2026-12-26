@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "仙逆－李慕婉【動態】",
+            "description": "《仙逆》李慕婉動態主題"
+        },
+        "en-US": {
+            "name": "Renegade Immortal: Li Muwan",
+            "description": "An animated theme featuring Li Muwan from Renegade Immortal"
+        }
+    }
 }

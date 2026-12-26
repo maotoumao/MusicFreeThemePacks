@@ -8,5 +8,14 @@
     "tags": [
         "暗色",
         "抽象"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "粉紅色和金色的光斑，像是隔著窗戶看見的城市燈火。"
+        },
+        "en-US": {
+            "name": "Window at Night",
+            "description": "Soft spots of pink and gold look like city lights seen through a window."
+        }
+    }
 }

@@ -8,5 +8,14 @@
     "tags": [
         "动漫",
         "影视"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "冰雪奇緣"
+        },
+        "en-US": {
+            "name": "Elsa",
+            "description": "Frozen"
+        }
+    }
 }

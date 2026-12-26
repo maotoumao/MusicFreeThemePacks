@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "赛博"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "螢光文字倒影",
+            "description": "文字內容需要在 app.html 裡修改"
+        },
+        "en-US": {
+            "name": "Neon Text Reflection",
+            "description": "To change the text, edit app.html"
+        }
+    }
 }

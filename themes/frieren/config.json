@@ -6,5 +6,15 @@
     "version": "0.0.1",
     "tags": [
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "芙莉蓮 4K",
+            "description": "背景圖片"
+        },
+        "en-US": {
+            "name": "Frieren 4K",
+            "description": "Background image"
+        }
+    }
 }

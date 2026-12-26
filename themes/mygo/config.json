@@ -7,5 +7,14 @@
     "authorUrl": "https://github.com/beef-potato",
     "tags": [
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "圖片作者：Bison倉鼠，https://www.pixiv.net/artworks/112236596"
+        },
+        "en-US": {
+            "name": "MyGO!!!!!",
+            "description": "Artwork by Bison倉鼠, https://www.pixiv.net/artworks/112236596"
+        }
+    }
 }
