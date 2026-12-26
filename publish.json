@@ -1,7 +1,250 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-25T15:17:50.890Z",
+  "updatedAt": "2026-12-26T10:18:08.356Z",
   "themes": [
+    {
+      "id": "cbh24RUHn91toeZf25vMI",
+      "name": "纸上日落【动态】",
+      "packageName": "paper",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "米白纸面上，四层灰绿色的山丘在落日下缓缓起伏。",
+      "version": "0.0.1",
+      "tags": [
+        "动态",
+        "亮色",
+        "插画",
+        "风景",
+        "简约"
+      ],
+      "preview": "previews/paper.webp",
+      "themeUrl": "themes/paper-93271b19508bbc502368abcc546e00d6.mftheme",
+      "hash": "93271b19508bbc502368abcc546e00d6",
+      "publishName": "paper-93271b19508bbc502368abcc546e00d6",
+      "createdAt": "2026-12-26T10:18:07.207Z",
+      "isNew": true
+    },
+    {
+      "id": "OFC7qlzxgvcIY1WxGeaCt",
+      "name": "水银【动态】",
+      "packageName": "quicksilver",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "银白色的光带如液态金属般缓缓流动，边缘泛着淡紫色。",
+      "version": "0.0.1",
+      "tags": [
+        "动态",
+        "暗色",
+        "抽象",
+        "简约"
+      ],
+      "preview": "previews/quicksilver.webp",
+      "themeUrl": "themes/quicksilver-ff6172656bd662d39f77b6739b5d9f3a.mftheme",
+      "hash": "ff6172656bd662d39f77b6739b5d9f3a",
+      "publishName": "quicksilver-ff6172656bd662d39f77b6739b5d9f3a",
+      "createdAt": "2026-12-26T10:18:07.207Z",
+      "isNew": true
+    },
+    {
+      "id": "UmnZ6I2TPkJR4mqbhP4Vq",
+      "name": "长虹玻璃",
+      "packageName": "reeded-glass",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "一团青绿色的光从竖纹玻璃后透出来。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "抽象",
+        "渐变"
+      ],
+      "preview": "previews/reeded-glass.webp",
+      "themeUrl": "themes/reeded-glass-0e671b8a8d5636f9f467165bc888284a.mftheme",
+      "hash": "0e671b8a8d5636f9f467165bc888284a",
+      "publishName": "reeded-glass-0e671b8a8d5636f9f467165bc888284a",
+      "createdAt": "2026-12-26T10:18:07.207Z",
+      "isNew": true
+    },
+    {
+      "id": "UoOzdZxzobb8cI2eZz1uy",
+      "name": "声波",
+      "packageName": "rings",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "黑底上，一圈圈橙色波纹围绕着米白色的圆点。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "抽象",
+        "简约"
+      ],
+      "preview": "previews/rings.webp",
+      "themeUrl": "themes/rings-e101d06e988efb6d98bc94ad06987851.mftheme",
+      "hash": "e101d06e988efb6d98bc94ad06987851",
+      "publishName": "rings-e101d06e988efb6d98bc94ad06987851",
+      "createdAt": "2026-12-26T10:18:07.207Z",
+      "isNew": true
+    },
+    {
+      "id": "WDZCfGpqGHdW1WMxckZmY",
+      "name": "夜雪【动态】",
+      "packageName": "snow",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "漆黑的夜空中，雪花缓缓飘落，近处几片略显模糊。",
+      "version": "0.0.1",
+      "tags": [
+        "动态",
+        "暗色",
+        "自然",
+        "季节"
+      ],
+      "preview": "previews/snow.webp",
+      "themeUrl": "themes/snow-935f76e00fa70fc457b5fe6e91d61fcc.mftheme",
+      "hash": "935f76e00fa70fc457b5fe6e91d61fcc",
+      "publishName": "snow-935f76e00fa70fc457b5fe6e91d61fcc",
+      "createdAt": "2026-12-26T10:18:07.207Z",
+      "isNew": true
+    },
+    {
+      "id": "WMUDg4fVWVWfsVwCz3Oo4",
+      "name": "余烬【动态】",
+      "packageName": "ember",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "暗橙色的光缓缓流动，像绸缎上的褶皱。",
+      "version": "0.0.1",
+      "tags": [
+        "动态",
+        "暗色",
+        "抽象"
+      ],
+      "preview": "previews/ember.webp",
+      "themeUrl": "themes/ember-c80bfcf3e8631f1a90de7cdc4a734247.mftheme",
+      "hash": "c80bfcf3e8631f1a90de7cdc4a734247",
+      "publishName": "ember-c80bfcf3e8631f1a90de7cdc4a734247",
+      "createdAt": "2026-12-26T10:18:07.206Z",
+      "isNew": true
+    },
+    {
+      "id": "G8_TJWUcHYK0Yd3TVP4Rq",
+      "name": "熔岩",
+      "packageName": "lava",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "紫红与亮粉交织的纹理，像凝固后的熔岩。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "抽象"
+      ],
+      "preview": "previews/lava.webp",
+      "themeUrl": "themes/lava-871543ff2619e5074615b37593fa331c.mftheme",
+      "hash": "871543ff2619e5074615b37593fa331c",
+      "publishName": "lava-871543ff2619e5074615b37593fa331c",
+      "createdAt": "2026-12-26T10:18:07.206Z",
+      "isNew": true
+    },
+    {
+      "id": "MmcdbgHBkk7Q0Y7om_Eez",
+      "name": "月海",
+      "packageName": "moonlit-sea",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "满月悬在海上，水面映出一道月光。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "风景",
+        "自然"
+      ],
+      "preview": "previews/moonlit-sea.webp",
+      "themeUrl": "themes/moonlit-sea-9bb96c0b49f0e3c16f04b1cbe08b6a8a.mftheme",
+      "hash": "9bb96c0b49f0e3c16f04b1cbe08b6a8a",
+      "publishName": "moonlit-sea-9bb96c0b49f0e3c16f04b1cbe08b6a8a",
+      "createdAt": "2026-12-26T10:18:07.206Z",
+      "isNew": true
+    },
+    {
+      "id": "nqd6K0ilwIrzzKak3-gI8",
+      "name": "极光【动态】",
+      "packageName": "aurora",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "星空下，绿色光幕轻轻摆动，往上渐渐转为蓝紫色。",
+      "version": "0.0.1",
+      "tags": [
+        "动态",
+        "暗色",
+        "自然",
+        "风景"
+      ],
+      "preview": "previews/aurora.webp",
+      "themeUrl": "themes/aurora-e4e67459c04f06b6474ef6c4ec71ca87.mftheme",
+      "hash": "e4e67459c04f06b6474ef6c4ec71ca87",
+      "publishName": "aurora-e4e67459c04f06b6474ef6c4ec71ca87",
+      "createdAt": "2026-12-26T10:18:07.205Z",
+      "isNew": true
+    },
+    {
+      "id": "PxWiqpJq3NAZyA482DQh1",
+      "name": "夜窗",
+      "packageName": "bokeh",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "粉色和金色的光斑，像隔着窗看到的城市灯光。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "抽象"
+      ],
+      "preview": "previews/bokeh.webp",
+      "themeUrl": "themes/bokeh-7ca1cb4eb3de0a0fe6ebe7bf4428c582.mftheme",
+      "hash": "7ca1cb4eb3de0a0fe6ebe7bf4428c582",
+      "publishName": "bokeh-7ca1cb4eb3de0a0fe6ebe7bf4428c582",
+      "createdAt": "2026-12-26T10:18:07.205Z",
+      "isNew": true
+    },
+    {
+      "id": "bIRNdfwEqQhUxLD3MYcFx",
+      "name": "等高线",
+      "packageName": "contour",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "墨绿、金黄和米色的波浪层层叠起，像用纸剪出的等高线。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "抽象",
+        "插画"
+      ],
+      "preview": "previews/contour.webp",
+      "themeUrl": "themes/contour-e552d8455827652229902948d1d70701.mftheme",
+      "hash": "e552d8455827652229902948d1d70701",
+      "publishName": "contour-e552d8455827652229902948d1d70701",
+      "createdAt": "2026-12-26T10:18:07.205Z",
+      "isNew": false
+    },
+    {
+      "id": "zIiV3ktoX0n6wdlSbcOSC",
+      "name": "沙丘",
+      "packageName": "dunes",
+      "author": "maotoumao",
+      "authorUrl": "https://github.com/maotoumao",
+      "description": "橙红色的沙脊层层相叠，落日上方的天空渐次转紫。",
+      "version": "0.0.1",
+      "tags": [
+        "暗色",
+        "风景",
+        "插画"
+      ],
+      "preview": "previews/dunes.webp",
+      "themeUrl": "themes/dunes-baa1bbaa940f6071a5c68fee45724dbb.mftheme",
+      "hash": "baa1bbaa940f6071a5c68fee45724dbb",
+      "publishName": "dunes-baa1bbaa940f6071a5c68fee45724dbb",
+      "createdAt": "2026-12-26T10:18:07.205Z",
+      "isNew": false
+    },
     {
       "id": "qUNSWahf2B2ryhN4GDzA3",
       "name": "毛玻璃风格",
@@ -9,18 +252,18 @@
       "author": "Eric_piano",
       "authorUrl": "https://github.com/Eric44983",
       "description": "毛玻璃风格，播放页重构，播放页主题白色，主界面主题绿色。仅支持桌面端，安卓不兼容:has()交互特性",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tags": [
         "暗色",
         "简约",
         "毛玻璃"
       ],
       "preview": "previews/Frosted_glass_style.jpg",
-      "themeUrl": "themes/Frosted_glass_style-9225c6614937b6861251dbc041037224.mftheme",
-      "hash": "9225c6614937b6861251dbc041037224",
-      "publishName": "Frosted_glass_style-9225c6614937b6861251dbc041037224",
+      "themeUrl": "themes/Frosted_glass_style-f8be99c341d8a8ab65da52139e2bd264.mftheme",
+      "hash": "f8be99c341d8a8ab65da52139e2bd264",
+      "publishName": "Frosted_glass_style-f8be99c341d8a8ab65da52139e2bd264",
       "createdAt": "2026-12-25T09:17:28.056Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "zsG0fMhcwxEsyRsD02ET3",
@@ -39,7 +282,7 @@
       "hash": "78c0e112c012f6696f38ecb119adabcd",
       "publishName": "light-red-78c0e112c012f6696f38ecb119adabcd",
       "createdAt": "2025-11-02T14:50:18+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7Tqa2W1J7IysmlYrR-yCp",
@@ -58,7 +301,7 @@
       "hash": "56f06c180a75de7544dd5ca4f69cf6f5",
       "publishName": "limuwan-dynamic-56f06c180a75de7544dd5ca4f69cf6f5",
       "createdAt": "2025-11-02T14:50:18+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "azouwGKBcVY9B6UtpOr5F",
@@ -77,7 +320,7 @@
       "hash": "9c8e6062b4f843d87673ea74b357ccf2",
       "publishName": "cyberpunk-dynamics-9c8e6062b4f843d87673ea74b357ccf2",
       "createdAt": "2025-09-07T19:33:06+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "_gijJS3TTtjiIygnzJCm2",
@@ -96,7 +339,7 @@
       "hash": "2bc1aecf3efd8a973d533297fbe114cb",
       "publishName": "pouring-clouds-dynamic-2bc1aecf3efd8a973d533297fbe114cb",
       "createdAt": "2025-08-22T20:36:52+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "zEi4HYbyIwZ0f-NcHHafo",
@@ -114,7 +357,7 @@
       "hash": "ddd88a2d590d59703afca9e662b73525",
       "publishName": "the-clouds-crimson-ddd88a2d590d59703afca9e662b73525",
       "createdAt": "2025-08-22T09:17:59+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0CxAzYYA1yq0CXZ9E_Rga",
@@ -132,7 +375,7 @@
       "hash": "8b6d253bd8a451fac05e4252c40f3f2e",
       "publishName": "muranhuishou-8b6d253bd8a451fac05e4252c40f3f2e",
       "createdAt": "2025-06-09T15:28:40+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c5VRpgBwc0eE0jt9z4RDc",
@@ -150,7 +393,7 @@
       "hash": "44b441c9dfca9b56ecd3587280b763ef",
       "publishName": "frieren-44b441c9dfca9b56ecd3587280b763ef",
       "createdAt": "2025-02-22T15:22:54+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ToZYm-NKnNVsJrHQd9UFq",
@@ -168,7 +411,7 @@
       "hash": "741a3fd50564b71c6b92de77ef198b33",
       "publishName": "Qingzhiyu-741a3fd50564b71c6b92de77ef198b33",
       "createdAt": "2025-01-14T23:56:21+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "Z0UiqelHdAju-VIS9AmHx",
@@ -187,7 +430,7 @@
       "hash": "a756c50a92ebf432f7c96ee9d06b1318",
       "publishName": "chun-dynamic-a756c50a92ebf432f7c96ee9d06b1318",
       "createdAt": "2024-09-10T11:54:54+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ZQM3IWpp-zb3B6XZ5_jif",
@@ -1067,37 +1310,12 @@
     }
   ],
   "tagIndex": {
-    "暗色": [
-      "qUNSWahf2B2ryhN4GDzA3",
-      "RV7s9TjIoi_OvkLDM5WSI",
-      "v7vpT4e0q0f5Aqv5GzyRI",
-      "OlWvJvWZo4M26UUpaXl-j",
-      "mRVCjtJYLf0EtFVuNYSpn",
-      "J5XSMFUeBTFxn51lMG0p5",
-      "EIY5V7tND8S8udI_qqAdO",
-      "Jh53eoHmKOL0lQOw7T4ji",
-      "RpUgsCFv2uNOQEpxaMfag",
-      "_Cv5IxWH8WIUd24j-RQgy"
-    ],
-    "简约": [
-      "qUNSWahf2B2ryhN4GDzA3",
-      "zsG0fMhcwxEsyRsD02ET3",
-      "0vdPAd8oqGMBVtvrW8mk-",
-      "fRQjhe9hvOUQ5de77ym0E",
-      "gpMpMQuj5zot53Ca_YlXF",
-      "iTsBcAhCH5_TYByejTtFr",
-      "Jh53eoHmKOL0lQOw7T4ji",
-      "RpUgsCFv2uNOQEpxaMfag"
-    ],
-    "毛玻璃": [
-      "qUNSWahf2B2ryhN4GDzA3"
-    ],
-    "亮色": [
-      "zsG0fMhcwxEsyRsD02ET3",
-      "0vdPAd8oqGMBVtvrW8mk-",
-      "iTsBcAhCH5_TYByejTtFr"
-    ],
     "动态": [
+      "cbh24RUHn91toeZf25vMI",
+      "OFC7qlzxgvcIY1WxGeaCt",
+      "WDZCfGpqGHdW1WMxckZmY",
+      "WMUDg4fVWVWfsVwCz3Oo4",
+      "nqd6K0ilwIrzzKak3-gI8",
       "7Tqa2W1J7IysmlYrR-yCp",
       "azouwGKBcVY9B6UtpOr5F",
       "_gijJS3TTtjiIygnzJCm2",
@@ -1118,6 +1336,116 @@
       "fqDKd1xoZ6_flNjhsRi9T",
       "4C3iJxQc5o-9QEIF7Ih0_",
       "_Cv5IxWH8WIUd24j-RQgy"
+    ],
+    "亮色": [
+      "cbh24RUHn91toeZf25vMI",
+      "zsG0fMhcwxEsyRsD02ET3",
+      "0vdPAd8oqGMBVtvrW8mk-",
+      "iTsBcAhCH5_TYByejTtFr"
+    ],
+    "插画": [
+      "cbh24RUHn91toeZf25vMI",
+      "bIRNdfwEqQhUxLD3MYcFx",
+      "zIiV3ktoX0n6wdlSbcOSC",
+      "0CxAzYYA1yq0CXZ9E_Rga",
+      "ToZYm-NKnNVsJrHQd9UFq",
+      "dONCjxCKM1tQUl4d-7NE_",
+      "RV7s9TjIoi_OvkLDM5WSI",
+      "KkCzmMSlZeQOeYxztpFr9",
+      "0ouuxVcb4i8OUAGCVEG9e",
+      "nyZvQY5Ym_U_lYgJWBQ-k",
+      "UOVwwV1NfFLB0BWvB44VN",
+      "av_M5CZe9JnRFu6-jAKKw",
+      "SBzyAo-AInR7naLcoccHN",
+      "lfFIro-7IQNubVotuMRkP"
+    ],
+    "风景": [
+      "cbh24RUHn91toeZf25vMI",
+      "MmcdbgHBkk7Q0Y7om_Eez",
+      "nqd6K0ilwIrzzKak3-gI8",
+      "zIiV3ktoX0n6wdlSbcOSC",
+      "_gijJS3TTtjiIygnzJCm2",
+      "zEi4HYbyIwZ0f-NcHHafo",
+      "DX55JlXdaialdTMEE5CWJ",
+      "OlWvJvWZo4M26UUpaXl-j",
+      "AIPVuugpMwXaMkuvWpz90",
+      "jTXimF4z39Nal9YPKX3bn",
+      "UOVwwV1NfFLB0BWvB44VN",
+      "P-Or4HUL71ZRxpf4zpAhf"
+    ],
+    "简约": [
+      "cbh24RUHn91toeZf25vMI",
+      "OFC7qlzxgvcIY1WxGeaCt",
+      "UoOzdZxzobb8cI2eZz1uy",
+      "qUNSWahf2B2ryhN4GDzA3",
+      "zsG0fMhcwxEsyRsD02ET3",
+      "0vdPAd8oqGMBVtvrW8mk-",
+      "fRQjhe9hvOUQ5de77ym0E",
+      "gpMpMQuj5zot53Ca_YlXF",
+      "iTsBcAhCH5_TYByejTtFr",
+      "Jh53eoHmKOL0lQOw7T4ji",
+      "RpUgsCFv2uNOQEpxaMfag"
+    ],
+    "暗色": [
+      "OFC7qlzxgvcIY1WxGeaCt",
+      "UmnZ6I2TPkJR4mqbhP4Vq",
+      "UoOzdZxzobb8cI2eZz1uy",
+      "WDZCfGpqGHdW1WMxckZmY",
+      "WMUDg4fVWVWfsVwCz3Oo4",
+      "G8_TJWUcHYK0Yd3TVP4Rq",
+      "MmcdbgHBkk7Q0Y7om_Eez",
+      "nqd6K0ilwIrzzKak3-gI8",
+      "PxWiqpJq3NAZyA482DQh1",
+      "bIRNdfwEqQhUxLD3MYcFx",
+      "zIiV3ktoX0n6wdlSbcOSC",
+      "qUNSWahf2B2ryhN4GDzA3",
+      "RV7s9TjIoi_OvkLDM5WSI",
+      "v7vpT4e0q0f5Aqv5GzyRI",
+      "OlWvJvWZo4M26UUpaXl-j",
+      "mRVCjtJYLf0EtFVuNYSpn",
+      "J5XSMFUeBTFxn51lMG0p5",
+      "EIY5V7tND8S8udI_qqAdO",
+      "Jh53eoHmKOL0lQOw7T4ji",
+      "RpUgsCFv2uNOQEpxaMfag",
+      "_Cv5IxWH8WIUd24j-RQgy"
+    ],
+    "抽象": [
+      "OFC7qlzxgvcIY1WxGeaCt",
+      "UmnZ6I2TPkJR4mqbhP4Vq",
+      "UoOzdZxzobb8cI2eZz1uy",
+      "WMUDg4fVWVWfsVwCz3Oo4",
+      "G8_TJWUcHYK0Yd3TVP4Rq",
+      "PxWiqpJq3NAZyA482DQh1",
+      "bIRNdfwEqQhUxLD3MYcFx",
+      "eRtmpRP3qC26cvsgTgjcg"
+    ],
+    "渐变": [
+      "UmnZ6I2TPkJR4mqbhP4Vq",
+      "fRQjhe9hvOUQ5de77ym0E",
+      "gpMpMQuj5zot53Ca_YlXF"
+    ],
+    "自然": [
+      "WDZCfGpqGHdW1WMxckZmY",
+      "MmcdbgHBkk7Q0Y7om_Eez",
+      "nqd6K0ilwIrzzKak3-gI8",
+      "ZQM3IWpp-zb3B6XZ5_jif",
+      "dONCjxCKM1tQUl4d-7NE_",
+      "Vcx9pp4-CuXN9-AU-nf-f",
+      "mRVCjtJYLf0EtFVuNYSpn",
+      "V52fVc-ztv1cG_mxgFs4f",
+      "EIY5V7tND8S8udI_qqAdO",
+      "fqDKd1xoZ6_flNjhsRi9T",
+      "4C3iJxQc5o-9QEIF7Ih0_"
+    ],
+    "季节": [
+      "WDZCfGpqGHdW1WMxckZmY",
+      "DX55JlXdaialdTMEE5CWJ",
+      "Nk8Lt2qDQnP_a_ggmzCS8",
+      "UOVwwV1NfFLB0BWvB44VN",
+      "4C3iJxQc5o-9QEIF7Ih0_"
+    ],
+    "毛玻璃": [
+      "qUNSWahf2B2ryhN4GDzA3"
     ],
     "动漫": [
       "7Tqa2W1J7IysmlYrR-yCp",
@@ -1147,53 +1475,11 @@
       "tt2NbyC4K2ao3PMbMZWHp",
       "_Cv5IxWH8WIUd24j-RQgy"
     ],
-    "风景": [
-      "_gijJS3TTtjiIygnzJCm2",
-      "zEi4HYbyIwZ0f-NcHHafo",
-      "DX55JlXdaialdTMEE5CWJ",
-      "OlWvJvWZo4M26UUpaXl-j",
-      "AIPVuugpMwXaMkuvWpz90",
-      "jTXimF4z39Nal9YPKX3bn",
-      "UOVwwV1NfFLB0BWvB44VN",
-      "P-Or4HUL71ZRxpf4zpAhf"
-    ],
-    "插画": [
-      "0CxAzYYA1yq0CXZ9E_Rga",
-      "ToZYm-NKnNVsJrHQd9UFq",
-      "dONCjxCKM1tQUl4d-7NE_",
-      "RV7s9TjIoi_OvkLDM5WSI",
-      "KkCzmMSlZeQOeYxztpFr9",
-      "0ouuxVcb4i8OUAGCVEG9e",
-      "nyZvQY5Ym_U_lYgJWBQ-k",
-      "UOVwwV1NfFLB0BWvB44VN",
-      "av_M5CZe9JnRFu6-jAKKw",
-      "SBzyAo-AInR7naLcoccHN",
-      "lfFIro-7IQNubVotuMRkP"
-    ],
-    "自然": [
-      "ZQM3IWpp-zb3B6XZ5_jif",
-      "dONCjxCKM1tQUl4d-7NE_",
-      "Vcx9pp4-CuXN9-AU-nf-f",
-      "mRVCjtJYLf0EtFVuNYSpn",
-      "V52fVc-ztv1cG_mxgFs4f",
-      "EIY5V7tND8S8udI_qqAdO",
-      "fqDKd1xoZ6_flNjhsRi9T",
-      "4C3iJxQc5o-9QEIF7Ih0_"
-    ],
     "游戏": [
       "eF0HSyzQ_jrSoE-wJpzwT",
       "TVm8BpIwv8uoebPeb0-g8",
       "jlwphMbax5bSdYnRawLVk",
       "HKobNF-MYG5nzFBiAs-1b"
-    ],
-    "抽象": [
-      "eRtmpRP3qC26cvsgTgjcg"
-    ],
-    "季节": [
-      "DX55JlXdaialdTMEE5CWJ",
-      "Nk8Lt2qDQnP_a_ggmzCS8",
-      "UOVwwV1NfFLB0BWvB44VN",
-      "4C3iJxQc5o-9QEIF7Ih0_"
     ],
     "影视": [
       "r865CgdVWPGhIF6KEMy0O",
@@ -1205,10 +1491,6 @@
     "可爱": [
       "cKhbOOn53HoLvieyfZz7_",
       "hkclu6Dc4QAJl6PJsk2n3"
-    ],
-    "渐变": [
-      "fRQjhe9hvOUQ5de77ym0E",
-      "gpMpMQuj5zot53Ca_YlXF"
     ]
   },
   "availableTags": [
