@@ -8,12 +8,12 @@
  */
 
 import fs from 'fs/promises';
+import { realpathSync } from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const THEMES_DIR = path.join(ROOT, 'themes');
 
 const SIZE_LIMITS = {
     IMAGE_MAX: 500 * 1024,         // 500 KB
@@ -32,6 +32,11 @@ const FOLDER_NAME_REGEX = /^[a-zA-Z0-9_-]+$/;
 const COLOR_VALUE_REGEX = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
 const SEMVER_REGEX = /^\d+\.\d+\.\d+$/;
 const PREVIEW_PATH_REGEX = /^@\/.+\/.+$/;
+// 桌面端会替换的写法：url("@/...")、src="@/..."、href="@/..."、@import "@/..."
+const ASSET_REF_REGEX = /(?:url\(\s*|(?:src|href)\s*=\s*|@import\s+)(?:"(@\/[^"]*)"|'(@\/[^']*)')/gi;
+const UNQUOTED_URL_REGEX = /url\(\s*(@\/[^)'"]*)\)/gi;
+// 桌面端识别不了 url() 里带空格的路径
+const URL_WITH_SPACE_REGEX = /url\(\s*(?:"(@\/[^"\s]*\s[^"]*)"|'(@\/[^'\s]*\s[^']*)')/gi;
 
 // config.json 的 i18n：语言代码与桌面端的界面语言一致，值是各字段的最大长度
 const I18N_LANGS = new Set(['zh-CN', 'zh-TW', 'en-US']);
@@ -47,14 +52,17 @@ function formatSize(bytes) {
     return `${(bytes / (1024 * 1024)).toFixed(1)}MB`;
 }
 
-async function loadTags() {
-    const raw = await fs.readFile(path.join(ROOT, 'tags.json'), 'utf-8');
-    const data = JSON.parse(raw);
-    return new Set(data.tags.map(t => t.label));
+async function loadTags(root) {
+    const raw = await fs.readFile(path.join(root, 'tags.json'), 'utf-8');
+    try {
+        return new Set(JSON.parse(raw).tags.map(t => t.label));
+    } catch (e) {
+        throw new Error(`tags.json 解析失败: ${e.message}`);
+    }
 }
 
-async function getThemeFolders() {
-    const entries = await fs.readdir(THEMES_DIR, { withFileTypes: true });
+async function getThemeFolders(root) {
+    const entries = await fs.readdir(path.join(root, 'themes'), { withFileTypes: true });
     return entries
         .filter(e => e.isDirectory())
         .map(e => e.name)
@@ -75,6 +83,15 @@ async function getAllFiles(dir) {
     return results;
 }
 
+/** url() 里的路径可能写成 my%20bg.jpg */
+function decodePath(ref) {
+    try {
+        return decodeURIComponent(ref);
+    } catch {
+        return ref;
+    }
+}
+
 // ============ 校验器 ============
 
 class ThemeValidator {
@@ -88,6 +105,13 @@ class ThemeValidator {
 
     error(msg) { this.errors.push(msg); }
     warn(msg) { this.warnings.push(msg); }
+
+    /** `@/` 路径指向的文件是否存在；主题目录以外的文件一律算不存在 */
+    async assetExists(ref) {
+        const target = path.join(this.dir, ref.replace('@/', ''));
+        if (!target.startsWith(this.dir + path.sep)) return false;
+        return fs.stat(target).then(stat => stat.isFile(), () => false);
+    }
 
     // --- 1. 文件夹命名校验 ---
     validateFolderName() {
@@ -158,11 +182,15 @@ class ThemeValidator {
         }
 
         // version 格式
-        if (config.version && !SEMVER_REGEX.test(config.version)) {
+        const { version, tags } = config;
+        if (version != null && version !== '' && (typeof version !== 'string' || !SEMVER_REGEX.test(version))) {
             this.error(`version 格式不符合 semver: "${config.version}"（应为 x.y.z）`);
         }
 
         // tags 校验
+        if (tags != null && tags !== '' && !Array.isArray(tags)) {
+            this.error('tags 格式不正确（应为 ["标签1", "标签2"]）');
+        }
         if (Array.isArray(config.tags)) {
             if (config.tags.length < 1) {
                 this.error('tags 至少需要 1 个标签');
@@ -189,10 +217,7 @@ class ThemeValidator {
                     this.error(`preview 路径格式不正确，应为 "@/目录/文件名"，当前: "${config.preview}"`);
                 }
                 // 检查文件是否存在
-                const previewFile = path.join(this.dir, config.preview.replace('@/', ''));
-                try {
-                    await fs.access(previewFile);
-                } catch {
+                if (!(await this.assetExists(config.preview))) {
                     this.error(`preview 引用的文件不存在: ${config.preview}`);
                 }
             } else if (config.preview.startsWith('#')) {
@@ -211,10 +236,7 @@ class ThemeValidator {
                 this.error('iframe 配置格式不正确（需要 { "app": "@/iframes/xxx.html" }）');
             } else {
                 // 检查 iframe 文件是否存在
-                const iframePath = path.join(this.dir, config.iframe.app.replace('@/', ''));
-                try {
-                    await fs.access(iframePath);
-                } catch {
+                if (!(await this.assetExists(config.iframe.app))) {
                     this.error(`iframe 引用的文件不存在: ${config.iframe.app}`);
                 }
             }
@@ -317,14 +339,53 @@ class ThemeValidator {
         }
     }
 
+    // --- 7. 资源引用 ---
+    async validateAssetRefs(config) {
+        const files = ['index.css'];
+        if (config?.iframe?.app && await this.assetExists(config.iframe.app)) {
+            files.push(config.iframe.app.replace('@/', ''));
+        }
+
+        for (const file of files) {
+            let text;
+            try {
+                text = await fs.readFile(path.join(this.dir, file), 'utf-8');
+            } catch {
+                continue; // 文件缺失已在前面报过
+            }
+            // 去掉注释和内联脚本；脚本里的路径可能是拼接出来的，不查
+            const code = text
+                .replace(/\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g, '')
+                .replace(/(<script\b[^>]*>)[\s\S]*?<\/script>/gi, '$1');
+
+            const quoted = [...code.matchAll(ASSET_REF_REGEX)].map(m => m[1] ?? m[2]);
+            const unquoted = new Set([...code.matchAll(UNQUOTED_URL_REGEX)].map(m => m[1].trim()));
+            for (const ref of new Set([...quoted, ...unquoted])) {
+                if (!(await this.assetExists(decodePath(ref.replace(/[?#].*$/, ''))))) {
+                    this.error(`${file} 引用的文件不存在: ${ref}（请检查路径或补上文件）`);
+                }
+            }
+
+            // macOS 的主题目录路径里有空格，url() 不加引号时资源加载不出来
+            for (const ref of unquoted) {
+                this.error(`${file} 中的 url(${ref}) 缺少引号，请改为 url("${ref}")`);
+            }
+
+            for (const ref of new Set([...code.matchAll(URL_WITH_SPACE_REGEX)].map(m => m[1] ?? m[2]))) {
+                this.error(`${file} 引用的路径不能有空格，请给文件改名: ${ref}`);
+            }
+        }
+    }
+
     // --- 执行所有校验 ---
     async validate() {
         this.validateFolderName();
         await this.validateRequiredFiles();
         await this.validateDirectoryStructure();
-        await this.validateConfig();
+        const config = await this.validateConfig();
         await this.validateResourceSizes();
         await this.validateStyles();
+        await this.validateAssetRefs(config);
         return {
             name: this.name,
             errors: this.errors,
@@ -332,6 +393,24 @@ class ThemeValidator {
             passed: this.errors.length === 0,
         };
     }
+}
+
+/** 校验 root 仓库目录下的指定主题 */
+async function validateThemes(root, themes) {
+    const validTags = await loadTags(root);
+    const results = [];
+    for (const themeName of themes) {
+        const themeDir = path.join(root, 'themes', themeName);
+        const validator = new ThemeValidator(themeName, themeDir, validTags);
+        try {
+            results.push(await validator.validate());
+        } catch (e) {
+            // config.json 字段类型写错等情况，不影响其他主题
+            const errors = [...validator.errors, `检查中断，请检查 config.json 中各字段的类型是否正确: ${e.message}`];
+            results.push({ name: themeName, errors, warnings: validator.warnings, passed: false });
+        }
+    }
+    return results;
 }
 
 // ============ 主函数 ============
@@ -348,7 +427,7 @@ async function main() {
         }
         if (args[i] === '--changed-only') {
             // 仅列出变更主题名（供 CI 使用）
-            const allThemes = await getThemeFolders();
+            const allThemes = await getThemeFolders(ROOT);
             console.log(allThemes.join(','));
             process.exit(0);
         }
@@ -360,8 +439,7 @@ async function main() {
     console.log('╚══════════════════════════════════════════╝');
     console.log('');
 
-    const validTags = await loadTags();
-    const allThemes = await getThemeFolders();
+    const allThemes = await getThemeFolders(ROOT);
     const themes = targetThemes
         ? targetThemes.filter(t => allThemes.includes(t))
         : allThemes;
@@ -377,16 +455,10 @@ async function main() {
 
     let passCount = 0;
     let failCount = 0;
-    const allResults = [];
 
-    for (const themeName of themes) {
-        const themeDir = path.join(THEMES_DIR, themeName);
-        const validator = new ThemeValidator(themeName, themeDir, validTags);
-        const result = await validator.validate();
-        allResults.push(result);
-
+    for (const result of await validateThemes(ROOT, themes)) {
         // 输出结果
-        console.log(`🔍 ${themeName}`);
+        console.log(`🔍 ${result.name}`);
         if (result.passed) {
             passCount++;
             if (result.warnings.length) {
@@ -411,7 +483,12 @@ async function main() {
     }
 }
 
-main().catch(e => {
-    console.error('校验脚本执行出错:', e);
-    process.exit(1);
-});
+// 被 pr-check.mjs 引用时不执行
+if (import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
+    main().catch(e => {
+        console.error('校验脚本执行出错:', e);
+        process.exit(1);
+    });
+}
+
+export { validateThemes, SEMVER_REGEX };

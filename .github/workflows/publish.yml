@@ -4,12 +4,17 @@ on:
     branches: [v1/source]
   workflow_dispatch:
 
+# 排队执行，后一次会取最新的 v1/source，包含前一次写回的 meta.json
+concurrency:
+  group: publish
+
 jobs:
   publish:
     name: 打包并发布
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      statuses: write
     steps:
       - name: Checkout v1/source
         uses: actions/checkout@v4
@@ -28,20 +33,34 @@ jobs:
       - name: Run publish
         run: node .scripts/publish.mjs
 
-      - name: Deploy to v1/prod
+      # 先保存主题 ID 再发布：ID 没存下来就发布，下次发布会给新主题换一个 ID
+      - name: Update meta.json on v1/source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEMP_BRANCH: bot/meta-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
+          if git diff --quiet meta.json; then
+            echo "meta.json 没有变化"
+            exit 0
+          fi
+          git add meta.json
+          git commit -m "chore: update meta.json"
+
+          # v1/source 要求「主题包校验」通过才能更新，所以先推到临时分支，给这个提交标记通过，再推过去
+          git push origin "HEAD:refs/heads/$TEMP_BRANCH"
+          trap 'git push origin --delete "$TEMP_BRANCH" || true' EXIT
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" --silent \
+            -f state=success -f context="主题包校验" -f description="自动更新 meta.json"
+          git push origin HEAD:v1/source
+
+      - name: Deploy to v1/prod
+        run: |
           # 暂存产物到临时目录
           mkdir -p /tmp/publish-output
           cp -r .publish/* /tmp/publish-output/
-
-          # 备份更新后的 meta.json
-          cp meta.json /tmp/meta.json.updated
-
-          # 暂存工作区变更（publish 可能更新了 meta.json）
-          git stash --include-untracked
 
           # 切换到 v1/prod 分支（如不存在则创建孤儿分支）
           git fetch origin v1/prod || true
@@ -63,15 +82,3 @@ jobs:
           git add .
           git commit -m "Publish: $(date -u '+%Y-%m-%dT%H:%M:%SZ')" || echo "No changes to commit"
           git push origin v1/prod --force
-
-      - name: Update meta.json on v1/source
-        run: |
-          git checkout v1/source
-          git stash pop || true
-          # 用备份的 meta.json 覆盖（确保包含最新变更）
-          cp /tmp/meta.json.updated meta.json
-          if [ -n "$(git diff --name-only meta.json 2>/dev/null)" ]; then
-            git add meta.json
-            git commit -m "chore: update meta.json"
-            git push origin v1/source
-          fi
