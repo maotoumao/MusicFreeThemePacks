@@ -2,7 +2,7 @@
     "name": "等高线",
     "preview": "@/imgs/preview.webp",
     "description": "墨绿、金黄和米色的波浪层层叠起，像用纸剪出的等高线。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -17,6 +17,7 @@
         },
         "en-US": {
             "name": "Contour Lines",
+            "author": "maotoumao",
             "description": "Waves of deep green, golden yellow and beige overlap like contour lines cut from paper."
         }
     }

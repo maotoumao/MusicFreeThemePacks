@@ -2,7 +2,7 @@
     "name": "余烬【动态】",
     "preview": "@/imgs/preview.webp",
     "description": "暗橙色的光缓缓流动，像绸缎上的褶皱。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -20,6 +20,7 @@
         },
         "en-US": {
             "name": "Embers",
+            "author": "maotoumao",
             "description": "Deep orange light flows slowly like the folds of satin."
         }
     }

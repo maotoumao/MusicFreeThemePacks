@@ -2,7 +2,7 @@
     "name": "夜雪【动态】",
     "preview": "@/imgs/preview.webp",
     "description": "漆黑的夜空中，雪花缓缓飘落，近处几片略显模糊。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -21,6 +21,7 @@
         },
         "en-US": {
             "name": "Night Snow",
+            "author": "maotoumao",
             "description": "Snowflakes drift slowly through a pitch-black sky, a few in the foreground slightly out of focus."
         }
     }

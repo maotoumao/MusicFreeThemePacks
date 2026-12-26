@@ -2,7 +2,7 @@
     "name": "月海",
     "preview": "@/imgs/preview.webp",
     "description": "满月悬在海上，水面映出一道月光。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -16,6 +16,7 @@
         },
         "en-US": {
             "name": "Moonlit Sea",
+            "author": "maotoumao",
             "description": "A full moon hangs over the sea, casting a trail of moonlight across the water."
         }
     }
