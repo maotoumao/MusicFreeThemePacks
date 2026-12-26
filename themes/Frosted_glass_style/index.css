@@ -16,7 +16,7 @@
     --color-favorite: rgba(239, 68, 68, 0.8);
     --bg-image:
         linear-gradient(180deg, rgba(15, 15, 18, 0.60) 0%, rgba(12, 12, 14, 0.72) 100%),
-        url(@/imgs/preview.jpg);
+        url("@/imgs/preview.jpg");
     --radius-card: 14px;
     --radius-panel: 18px;
     --radius-modal: 22px;
