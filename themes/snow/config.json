@@ -1,0 +1,17 @@
+{
+    "name": "夜雪【动态】",
+    "preview": "@/imgs/preview.webp",
+    "description": "漆黑的夜空中，雪花缓缓飘落，近处几片略显模糊。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "动态",
+        "暗色",
+        "自然",
+        "季节"
+    ],
+    "iframe": {
+        "app": "@/iframes/app.html"
+    }
+}

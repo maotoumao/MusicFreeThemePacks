@@ -1,0 +1,43 @@
+:root {
+    /* ── Background ── */
+    --color-bg-base: rgb(16, 12, 11);
+    --color-bg-sidebar: rgba(20, 14, 12, 0.46);
+    --color-bg-player: rgba(20, 14, 12, 0.74);
+    --color-bg-surface: rgba(255, 255, 255, 0.04);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.07);
+    --color-bg-drawer: rgba(34, 25, 21, 0.96);
+    --color-bg-modal: rgb(34, 25, 21);
+    --color-bg-popover: rgba(34, 25, 21, 0.97);
+    --color-bg-placeholder: rgb(52, 38, 32);
+
+    /* ── Fill ── */
+    --color-fill-brand: rgb(255, 122, 56);
+    --color-fill-brand-hover: rgba(255, 122, 56, 0.85);
+    --color-fill-brand-muted: rgba(255, 122, 56, 0.16);
+
+    /* ── Text ── */
+    --color-text-secondary: rgba(250, 232, 222, 0.84);
+    --color-text-muted: rgba(250, 232, 222, 0.72);
+    --color-text-placeholder: rgba(250, 232, 222, 0.6);
+    --color-text-brand: rgb(255, 198, 168);
+    --color-text-on-brand: rgb(28, 12, 4);
+
+    /* ── Border ── */
+    --color-border-brand: rgba(255, 122, 56, 0.3);
+
+    /* ── Status ── */
+    --color-status-danger-text: rgb(248, 113, 113);
+    --color-favorite: rgb(255, 96, 84);
+
+    /* ── Background Image ── */
+    --bg-image: url("@/imgs/bg.webp");
+    /* 背景本身已经处理过明暗，不再叠加应用给动态主题默认加的遮罩 */
+    --color-bg-content-scrim: transparent;
+}
+
+/* 背景图铺满主窗口 */
+body[data-window='main'] {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

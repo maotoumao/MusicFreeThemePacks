@@ -1,0 +1,81 @@
+:root {
+    /* ── Background ── */
+    --color-bg-base: rgb(243, 239, 231);
+    --color-bg-sidebar: rgba(255, 253, 248, 0.55);
+    --color-bg-player: rgba(255, 253, 248, 0.85);
+    --color-bg-surface: rgba(30, 40, 40, 0.05);
+    --color-bg-surface-raised: rgba(30, 40, 40, 0.08);
+    --color-bg-drawer: rgba(250, 247, 240, 0.97);
+    --color-bg-overlay: rgba(20, 24, 24, 0.45);
+    --color-bg-modal: rgb(250, 247, 240);
+    --color-bg-popover: rgba(250, 247, 240, 0.97);
+    --color-bg-fullscreen: rgb(243, 239, 231);
+    --color-bg-placeholder: rgb(226, 220, 208);
+
+    /* ── Fill ── */
+    --color-fill-brand: rgb(202, 66, 32);
+    --color-fill-brand-hover: rgb(187, 58, 26);
+    --color-fill-brand-muted: rgba(202, 66, 32, 0.13);
+    --color-fill-neutral: rgba(30, 40, 40, 0.09);
+    --color-fill-neutral-hover: rgba(30, 40, 40, 0.14);
+    --color-fill-neutral-active: rgba(30, 40, 40, 0.18);
+    --color-fill-subtle: rgba(30, 40, 40, 0.05);
+    --color-fill-subtle-hover: rgba(30, 40, 40, 0.09);
+
+    /* ── Text ── */
+    --color-text-primary: rgb(32, 38, 38);
+    --color-text-secondary: rgb(52, 60, 59);
+    --color-text-muted: rgba(32, 38, 38, 0.76);
+    --color-text-placeholder: rgba(32, 38, 38, 0.62);
+    --color-text-disabled: rgba(32, 38, 38, 0.36);
+    --color-text-brand: rgb(144, 40, 15);
+    --color-text-on-brand: rgb(255, 252, 246);
+
+    /* ── Border ── */
+    --color-border-default: rgba(30, 40, 40, 0.11);
+    --color-border-subtle: rgba(30, 40, 40, 0.07);
+    --color-border-strong: rgba(30, 40, 40, 0.18);
+    --color-border-focus: rgba(30, 40, 40, 0.24);
+    --color-border-brand: rgba(202, 66, 32, 0.35);
+
+    /* ── Status ── */
+    --color-status-info-bg: rgba(232, 243, 245, 0.96);
+    --color-status-info-border: rgba(20, 130, 150, 0.3);
+    --color-status-info-text: rgb(12, 100, 118);
+    --color-status-warn-bg: rgba(252, 243, 222, 0.96);
+    --color-status-warn-border: rgba(180, 120, 10, 0.3);
+    --color-status-warn-text: rgb(136, 88, 4);
+    --color-status-warn-fill: rgb(190, 126, 12);
+    --color-status-danger-bg: rgba(200, 40, 40, 0.09);
+    --color-status-danger-border: rgba(200, 40, 40, 0.25);
+    --color-status-danger-text: rgb(176, 34, 34);
+    --color-status-danger-fill: rgb(200, 44, 44);
+    --color-status-success-text: rgb(20, 104, 72);
+    --color-favorite: rgb(206, 56, 42);
+
+    /* ── Shadow ── */
+    --shadow-sm: 0 6px 16px rgba(40, 34, 20, 0.08);
+    --shadow-md: 0 10px 30px rgba(40, 34, 20, 0.10);
+    --shadow-lg: 0 20px 40px rgba(40, 34, 20, 0.12);
+    --shadow-xl: 0 25px 50px -12px rgba(40, 34, 20, 0.18);
+    --shadow-up: 0 -8px 16px rgba(40, 34, 20, 0.06);
+    --shadow-left: -10px 0 30px rgba(40, 34, 20, 0.10);
+
+    /* ── Background Image ── */
+    --bg-image: url("@/imgs/bg.webp");
+    /* 背景本身已经处理过明暗，不再叠加应用给动态主题默认加的遮罩 */
+    --color-bg-content-scrim: transparent;
+}
+
+/* 背景图铺满主窗口 */
+body[data-window='main'] {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 播放详情页始终是深色底，歌词等强调色换成更亮的 */
+.l-fullscreen-player {
+    --color-text-brand: rgb(244, 124, 84);
+    --color-status-success-text: rgb(110, 231, 183);
+}

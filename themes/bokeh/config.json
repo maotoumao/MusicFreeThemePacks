@@ -1,0 +1,12 @@
+{
+    "name": "夜窗",
+    "preview": "@/imgs/preview.webp",
+    "description": "粉色和金色的光斑，像隔着窗看到的城市灯光。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "暗色",
+        "抽象"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "name": "极光【动态】",
+    "preview": "@/imgs/preview.webp",
+    "description": "星空下，绿色光幕轻轻摆动，往上渐渐转为蓝紫色。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "动态",
+        "暗色",
+        "自然",
+        "风景"
+    ],
+    "iframe": {
+        "app": "@/iframes/app.html"
+    }
+}

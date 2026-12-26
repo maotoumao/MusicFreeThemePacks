@@ -1,0 +1,12 @@
+{
+    "name": "熔岩",
+    "preview": "@/imgs/preview.webp",
+    "description": "紫红与亮粉交织的纹理，像凝固后的熔岩。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "暗色",
+        "抽象"
+    ]
+}

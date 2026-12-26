@@ -1,0 +1,13 @@
+{
+    "name": "月海",
+    "preview": "@/imgs/preview.webp",
+    "description": "满月悬在海上，水面映出一道月光。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "暗色",
+        "风景",
+        "自然"
+    ]
+}

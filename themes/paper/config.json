@@ -1,0 +1,18 @@
+{
+    "name": "纸上日落【动态】",
+    "preview": "@/imgs/preview.webp",
+    "description": "米白纸面上，四层灰绿色的山丘在落日下缓缓起伏。",
+    "author": "maotoumao",
+    "authorUrl": "https://github.com/maotoumao",
+    "version": "0.0.1",
+    "tags": [
+        "动态",
+        "亮色",
+        "插画",
+        "风景",
+        "简约"
+    ],
+    "iframe": {
+        "app": "@/iframes/app.html"
+    }
+}

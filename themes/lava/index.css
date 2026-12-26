@@ -1,0 +1,41 @@
+:root {
+    /* ── Background ── */
+    --color-bg-base: rgb(28, 8, 26);
+    --color-bg-sidebar: rgba(28, 8, 26, 0.5);
+    --color-bg-player: rgba(28, 8, 26, 0.74);
+    --color-bg-surface: rgba(255, 255, 255, 0.04);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.07);
+    --color-bg-drawer: rgba(44, 17, 40, 0.96);
+    --color-bg-modal: rgb(44, 17, 40);
+    --color-bg-popover: rgba(44, 17, 40, 0.97);
+    --color-bg-placeholder: rgb(68, 30, 60);
+
+    /* ── Fill ── */
+    --color-fill-brand: rgb(255, 156, 128);
+    --color-fill-brand-hover: rgba(255, 156, 128, 0.85);
+    --color-fill-brand-muted: rgba(255, 156, 128, 0.16);
+
+    /* ── Text ── */
+    --color-text-secondary: rgba(255, 234, 238, 0.88);
+    --color-text-muted: rgba(255, 234, 238, 0.76);
+    --color-text-placeholder: rgba(255, 234, 238, 0.6);
+    --color-text-brand: rgb(255, 198, 182);
+    --color-text-on-brand: rgb(48, 10, 22);
+
+    /* ── Border ── */
+    --color-border-brand: rgba(255, 156, 128, 0.3);
+
+    /* ── Status ── */
+    --color-status-danger-text: rgb(248, 113, 113);
+    --color-favorite: rgb(255, 148, 148);
+
+    /* ── Background Image ── */
+    --bg-image: url("@/imgs/bg.webp");
+}
+
+/* 背景图铺满主窗口 */
+body[data-window='main'] {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
