@@ -222,5 +222,53 @@
     "Frosted_glass_style": {
         "id": "qUNSWahf2B2ryhN4GDzA3",
         "createdAt": "2026-12-25T09:17:28.056Z"
+    },
+    "aurora": {
+        "id": "nqd6K0ilwIrzzKak3-gI8",
+        "createdAt": "2026-12-26T10:18:07.205Z"
+    },
+    "bokeh": {
+        "id": "PxWiqpJq3NAZyA482DQh1",
+        "createdAt": "2026-12-26T10:18:07.205Z"
+    },
+    "contour": {
+        "id": "bIRNdfwEqQhUxLD3MYcFx",
+        "createdAt": "2026-12-26T10:18:07.205Z"
+    },
+    "dunes": {
+        "id": "zIiV3ktoX0n6wdlSbcOSC",
+        "createdAt": "2026-12-26T10:18:07.205Z"
+    },
+    "ember": {
+        "id": "WMUDg4fVWVWfsVwCz3Oo4",
+        "createdAt": "2026-12-26T10:18:07.206Z"
+    },
+    "lava": {
+        "id": "G8_TJWUcHYK0Yd3TVP4Rq",
+        "createdAt": "2026-12-26T10:18:07.206Z"
+    },
+    "moonlit-sea": {
+        "id": "MmcdbgHBkk7Q0Y7om_Eez",
+        "createdAt": "2026-12-26T10:18:07.206Z"
+    },
+    "paper": {
+        "id": "cbh24RUHn91toeZf25vMI",
+        "createdAt": "2026-12-26T10:18:07.207Z"
+    },
+    "quicksilver": {
+        "id": "OFC7qlzxgvcIY1WxGeaCt",
+        "createdAt": "2026-12-26T10:18:07.207Z"
+    },
+    "reeded-glass": {
+        "id": "UmnZ6I2TPkJR4mqbhP4Vq",
+        "createdAt": "2026-12-26T10:18:07.207Z"
+    },
+    "rings": {
+        "id": "UoOzdZxzobb8cI2eZz1uy",
+        "createdAt": "2026-12-26T10:18:07.207Z"
+    },
+    "snow": {
+        "id": "WDZCfGpqGHdW1WMxckZmY",
+        "createdAt": "2026-12-26T10:18:07.207Z"
     }
 }
