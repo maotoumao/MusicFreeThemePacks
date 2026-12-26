@@ -33,6 +33,12 @@ const COLOR_VALUE_REGEX = /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
 const SEMVER_REGEX = /^\d+\.\d+\.\d+$/;
 const PREVIEW_PATH_REGEX = /^@\/.+\/.+$/;
 
+// config.json 的 i18n：语言代码与桌面端的界面语言一致，值是各字段的最大长度
+const I18N_LANGS = new Set(['zh-CN', 'zh-TW', 'en-US']);
+const I18N_FIELDS = { name: 50, description: 200, author: 30 };
+// 作者名不翻译，只有维护者自己的英文名例外
+const I18N_AUTHOR = { author: '猫头猫', lang: 'en-US' };
+
 // ============ 工具函数 ============
 
 function formatSize(bytes) {
@@ -214,8 +220,13 @@ class ThemeValidator {
             }
         }
 
+        // i18n 校验
+        if (config.i18n !== undefined) {
+            this.validateI18n(config);
+        }
+
         // 额外字段检测
-        const allowedFields = new Set(['name', 'author', 'authorUrl', 'preview', 'description', 'version', 'tags', 'iframe']);
+        const allowedFields = new Set(['name', 'author', 'authorUrl', 'preview', 'description', 'version', 'tags', 'iframe', 'i18n']);
         for (const key of Object.keys(config)) {
             if (!allowedFields.has(key)) {
                 this.warn(`config.json 包含未知字段: "${key}"`);
@@ -223,6 +234,38 @@ class ThemeValidator {
         }
 
         return config;
+    }
+
+    validateI18n(config) {
+        const isObject = value => typeof value === 'object' && value !== null && !Array.isArray(value);
+
+        if (!isObject(config.i18n)) {
+            this.error('i18n 格式不正确（应为 { "en-US": { "name": "...", "description": "..." } }）');
+            return;
+        }
+        for (const [lang, texts] of Object.entries(config.i18n)) {
+            if (!I18N_LANGS.has(lang)) {
+                this.error(`i18n 语言代码无效: "${lang}"（可用: ${[...I18N_LANGS].join('、')}）`);
+                continue;
+            }
+            if (!isObject(texts)) {
+                this.error(`i18n.${lang} 格式不正确（应为对象）`);
+                continue;
+            }
+            for (const [field, text] of Object.entries(texts)) {
+                const maxLength = I18N_FIELDS[field];
+                if (!maxLength) {
+                    this.error(`i18n.${lang} 包含不支持的字段: "${field}"`);
+                } else if (typeof text !== 'string' || !text.trim()) {
+                    this.error(`i18n.${lang}.${field} 应为非空字符串（不需要翻译时请删掉该字段）`);
+                } else if (text.length > maxLength) {
+                    this.error(`i18n.${lang}.${field} 过长: ${text.length} 个字符（最多 ${maxLength}）`);
+                }
+            }
+            if ('author' in texts && !(config.author === I18N_AUTHOR.author && lang === I18N_AUTHOR.lang)) {
+                this.error(`i18n.${lang} 不需要 author 字段（作者名不翻译）`);
+            }
+        }
     }
 
     // --- 5. 资源大小校验 ---

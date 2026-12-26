@@ -69,6 +69,37 @@
             },
             "required": ["app"],
             "description": "动态主题的 iframe 配置"
+        },
+        "i18n": {
+            "type": "object",
+            "propertyNames": {
+                "enum": ["zh-CN", "zh-TW", "en-US"]
+            },
+            "additionalProperties": {
+                "type": "object",
+                "properties": {
+                    "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 50,
+                        "description": "主题显示名称"
+                    },
+                    "description": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200,
+                        "description": "主题描述"
+                    },
+                    "author": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 30,
+                        "description": "作者名称（作者名不翻译，仅供维护者自己的主题使用）"
+                    }
+                },
+                "additionalProperties": false
+            },
+            "description": "按界面语言显示的名称和描述（可选，缺少的语言或字段显示原文）"
         }
     }
 }

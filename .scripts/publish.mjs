@@ -127,6 +127,7 @@ async function publish() {
                 author: mergedConfig.author,
                 authorUrl: mergedConfig.authorUrl || '',
                 description: mergedConfig.description || '',
+                i18n: mergedConfig.i18n,
                 version: mergedConfig.version || '0.0.1',
                 tags: mergedConfig.tags || [],
                 preview: previewUrl || mergedConfig.preview,
