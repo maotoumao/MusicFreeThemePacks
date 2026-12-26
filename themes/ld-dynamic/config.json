@@ -13,5 +13,15 @@
         "动态",
         "动漫",
         "游戏"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "雷電將軍【動態】",
+            "description": "雷電將軍動態主題"
+        },
+        "en-US": {
+            "name": "Raiden Shogun",
+            "description": "An animated Raiden Shogun theme"
+        }
+    }
 }

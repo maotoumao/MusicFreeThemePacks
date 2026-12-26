@@ -7,5 +7,11 @@
     "authorUrl": "https://github.com/Hopelsz",
     "tags": [
         "插画"
-    ]
+    ],
+    "i18n": {
+        "en-US": {
+            "name": "Girl in the Pool",
+            "description": "A girl in the pool"
+        }
+    }
 }

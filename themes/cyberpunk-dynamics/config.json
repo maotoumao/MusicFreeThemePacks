@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "赛博"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "賽博龐克【動態】",
+            "description": "賽博龐克，影片作者：LiveWallpapers4K（pixabay）"
+        },
+        "en-US": {
+            "name": "Cyberpunk",
+            "description": "Cyberpunk. Video by LiveWallpapers4K (pixabay)"
+        }
+    }
 }

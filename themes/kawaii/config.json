@@ -8,5 +8,14 @@
     "tags": [
         "可爱",
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "好可愛好可愛捏～"
+        },
+        "en-US": {
+            "name": "Kawaii",
+            "description": "So, so cute~"
+        }
+    }
 }

@@ -13,5 +13,15 @@
         "动态",
         "动漫",
         "游戏"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "吉茵珂絲【動態】",
+            "description": "吉茵珂絲是什麼意思？就是吉茵珂絲啊，笨蛋！"
+        },
+        "en-US": {
+            "name": "Jinx",
+            "description": "What does Jinx stand for? Jinx, duh!"
+        }
+    }
 }

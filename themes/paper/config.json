@@ -2,7 +2,7 @@
     "name": "纸上日落【动态】",
     "preview": "@/imgs/preview.webp",
     "description": "米白纸面上，四层灰绿色的山丘在落日下缓缓起伏。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -14,5 +14,16 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "紙上日落【動態】",
+            "description": "米白色的紙面上，四層灰綠色的山丘在落日下緩緩起伏。"
+        },
+        "en-US": {
+            "name": "Sunset on Paper",
+            "author": "maotoumao",
+            "description": "On off-white paper, four layers of gray-green hills gently rise and fall beneath the setting sun."
+        }
     }
 }

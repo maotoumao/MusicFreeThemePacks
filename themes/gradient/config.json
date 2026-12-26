@@ -8,5 +8,14 @@
     "tags": [
         "渐变",
         "简约"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "漸層色主題，可以自訂的參數好多，看得我眼花撩亂"
+        },
+        "en-US": {
+            "name": "Gradient",
+            "description": "A gradient theme with so many settings, I'm going cross-eyed"
+        }
+    }
 }

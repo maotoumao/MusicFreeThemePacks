@@ -8,5 +8,14 @@
     "tags": [
         "渐变",
         "简约"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "漸層色主題 2，試著把主題色和兩種背景色分開設定，transparent 萬歲"
+        },
+        "en-US": {
+            "name": "Gradient 2",
+            "description": "Gradient theme 2. Tried separating the theme color from the two background colors. All hail transparent!"
+        }
+    }
 }

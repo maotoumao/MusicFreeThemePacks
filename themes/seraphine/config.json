@@ -13,5 +13,15 @@
         "动态",
         "动漫",
         "游戏"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "瑟菈紛【動態】",
+            "description": "皮皮蝦，衝啊！"
+        },
+        "en-US": {
+            "name": "Seraphine",
+            "description": "Charge, mantis shrimp!"
+        }
+    }
 }

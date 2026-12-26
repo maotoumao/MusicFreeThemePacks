@@ -9,5 +9,15 @@
         "动漫",
         "影视",
         "可爱"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "龍貓",
+            "description": "貓貓貓貓貓龍貓～"
+        },
+        "en-US": {
+            "name": "My Neighbor Totoro",
+            "description": "To-to-to-to-to-Totoro~"
+        }
+    }
 }

@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "抽象"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "愛的告白【動態】",
+            "description": "超好看的動態主題喔，顏色會隨著時間變化"
+        },
+        "en-US": {
+            "name": "A Declaration of Love",
+            "description": "A really pretty animated theme with colors that change over time"
+        }
+    }
 }

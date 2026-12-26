@@ -2,12 +2,23 @@
     "name": "长虹玻璃",
     "preview": "@/imgs/preview.webp",
     "description": "一团青绿色的光从竖纹玻璃后透出来。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
         "暗色",
         "抽象",
         "渐变"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "長虹玻璃",
+            "description": "一團青綠色的光透過直條紋玻璃映了出來。"
+        },
+        "en-US": {
+            "name": "Reeded Glass",
+            "author": "maotoumao",
+            "description": "A teal glow shines through vertically ribbed glass."
+        }
+    }
 }

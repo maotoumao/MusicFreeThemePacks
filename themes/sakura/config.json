@@ -13,5 +13,16 @@
         "动态",
         "自然",
         "季节"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "櫻花",
+            "description": "櫻花飄落的動態主題"
+        },
+        "en-US": {
+            "name": "Cherry Blossoms",
+            "author": "maotoumao",
+            "description": "An animated theme with falling cherry blossoms"
+        }
+    }
 }

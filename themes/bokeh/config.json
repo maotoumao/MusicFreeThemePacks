@@ -2,11 +2,21 @@
     "name": "夜窗",
     "preview": "@/imgs/preview.webp",
     "description": "粉色和金色的光斑，像隔着窗看到的城市灯光。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
         "暗色",
         "抽象"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "粉紅色和金色的光斑，像是隔著窗戶看見的城市燈火。"
+        },
+        "en-US": {
+            "name": "Window at Night",
+            "author": "maotoumao",
+            "description": "Soft spots of pink and gold look like city lights seen through a window."
+        }
+    }
 }

@@ -2,7 +2,7 @@
     "name": "极光【动态】",
     "preview": "@/imgs/preview.webp",
     "description": "星空下，绿色光幕轻轻摆动，往上渐渐转为蓝紫色。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
@@ -13,5 +13,16 @@
     ],
     "iframe": {
         "app": "@/iframes/app.html"
+    },
+    "i18n": {
+        "zh-TW": {
+            "name": "極光【動態】",
+            "description": "星空下，綠色光幕輕輕搖曳，往上逐漸轉為藍紫色。"
+        },
+        "en-US": {
+            "name": "Aurora",
+            "author": "maotoumao",
+            "description": "Under a starry sky, a curtain of green light sways gently, fading to blue and violet at the top."
+        }
     }
 }

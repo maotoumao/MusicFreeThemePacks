@@ -5,5 +5,15 @@
   "author": "Eric_piano",
   "authorUrl": "https://github.com/Eric44983",
   "version": "1.0.2",
-  "tags": ["暗色","简约","毛玻璃"]
+  "tags": ["暗色","简约","毛玻璃"],
+  "i18n": {
+    "zh-TW": {
+      "name": "毛玻璃風格",
+      "description": "毛玻璃風格，重新設計的播放頁面採用白色，主畫面則以綠色為主。僅支援電腦版，Android 不支援 :has() 互動效果"
+    },
+    "en-US": {
+      "name": "Frosted Glass",
+      "description": "Frosted glass with a redesigned white Now Playing screen and a green main window. Desktop only. Android doesn't support interactions that use :has()"
+    }
+  }
 }

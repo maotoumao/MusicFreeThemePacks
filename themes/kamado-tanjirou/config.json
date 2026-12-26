@@ -7,5 +7,15 @@
     "authorUrl": "https://github.com/Hopelsz",
     "tags": [
         "动漫"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "竈門炭治郎",
+            "description": "竈門炭治郎"
+        },
+        "en-US": {
+            "name": "Tanjiro Kamado",
+            "description": "Tanjiro Kamado"
+        }
+    }
 }

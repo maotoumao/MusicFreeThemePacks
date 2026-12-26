@@ -7,5 +7,15 @@
     "authorUrl": "https://github.com/Hopelsz",
     "tags": [
         "暗色"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "黑紅",
+            "description": "在之前的版本上做了些微調整"
+        },
+        "en-US": {
+            "name": "Black and Red",
+            "description": "A few minor tweaks to the previous version"
+        }
+    }
 }

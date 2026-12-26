@@ -2,12 +2,22 @@
     "name": "沙丘",
     "preview": "@/imgs/preview.webp",
     "description": "橙红色的沙脊层层相叠，落日上方的天空渐次转紫。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
         "暗色",
         "风景",
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "橘紅色的沙脊層層交疊，落日上方的天空逐漸轉為紫色。"
+        },
+        "en-US": {
+            "name": "Dunes",
+            "author": "maotoumao",
+            "description": "Ridges of reddish-orange sand overlap as the sky above the setting sun gradually turns purple."
+        }
+    }
 }

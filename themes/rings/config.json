@@ -2,12 +2,23 @@
     "name": "声波",
     "preview": "@/imgs/preview.webp",
     "description": "黑底上，一圈圈橙色波纹围绕着米白色的圆点。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
         "暗色",
         "抽象",
         "简约"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "聲波",
+            "description": "黑色背景上，一圈圈橘色波紋環繞著米白色的圓點。"
+        },
+        "en-US": {
+            "name": "Sound Waves",
+            "author": "maotoumao",
+            "description": "Orange rings ripple around an off-white dot against a black background."
+        }
+    }
 }

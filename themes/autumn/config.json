@@ -9,5 +9,14 @@
         "风景",
         "季节",
         "插画"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "插畫作者：Bison倉鼠，https://www.pixiv.net/artworks/60095408"
+        },
+        "en-US": {
+            "name": "Autumn",
+            "description": "Illustration by Bison倉鼠, https://www.pixiv.net/artworks/60095408"
+        }
+    }
 }

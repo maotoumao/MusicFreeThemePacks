@@ -9,5 +9,15 @@
         "动漫",
         "影视",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "言葉之庭",
+            "description": "隱約雷鳴　陰霾天空　但盼風雨來"
+        },
+        "en-US": {
+            "name": "The Garden of Words",
+            "description": "A distant rumble of thunder, a clouded sky, if only the wind and rain would come"
+        }
+    }
 }

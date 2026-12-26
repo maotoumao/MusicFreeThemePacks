@@ -12,5 +12,15 @@
     "tags": [
         "动态",
         "风景"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "濱海公路【動態】",
+            "description": "炎炎夏日，濱海公路格外美麗～"
+        },
+        "en-US": {
+            "name": "Coastal Road",
+            "description": "The coastal road looks especially beautiful on a hot summer day~"
+        }
+    }
 }

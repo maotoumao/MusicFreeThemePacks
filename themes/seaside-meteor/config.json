@@ -8,5 +8,15 @@
     "tags": [
         "风景",
         "暗色"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "海邊流星",
+            "description": "海邊的夜晚，下著流星雨。我們去約會吧～"
+        },
+        "en-US": {
+            "name": "Shooting Stars by the Sea",
+            "description": "A meteor shower over the sea at night. Let's go on a date~"
+        }
+    }
 }

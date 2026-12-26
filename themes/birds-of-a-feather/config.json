@@ -12,5 +12,16 @@
     "tags": [
         "动态",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "飛鳥",
+            "description": "飛鳥動態主題"
+        },
+        "en-US": {
+            "name": "Birds in Flight",
+            "author": "maotoumao",
+            "description": "An animated theme featuring birds in flight"
+        }
+    }
 }

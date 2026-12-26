@@ -13,5 +13,15 @@
         "动态",
         "动漫",
         "影视"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "新海誠動畫風【動態】",
+            "description": "動態背景"
+        },
+        "en-US": {
+            "name": "Makoto Shinkai Anime Style",
+            "description": "Animated background"
+        }
+    }
 }

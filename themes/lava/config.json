@@ -2,11 +2,21 @@
     "name": "熔岩",
     "preview": "@/imgs/preview.webp",
     "description": "紫红与亮粉交织的纹理，像凝固后的熔岩。",
-    "author": "maotoumao",
+    "author": "猫头猫",
     "authorUrl": "https://github.com/maotoumao",
     "version": "0.0.1",
     "tags": [
         "暗色",
         "抽象"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "description": "紫紅與亮粉紅交織的紋理，像凝固後的熔岩。"
+        },
+        "en-US": {
+            "name": "Lava",
+            "author": "maotoumao",
+            "description": "Interwoven streaks of magenta and bright pink resemble solidified lava."
+        }
+    }
 }

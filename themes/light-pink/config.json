@@ -8,5 +8,15 @@
     "tags": [
         "亮色",
         "简约"
-    ]
+    ],
+    "i18n": {
+        "zh-TW": {
+            "name": "純白色♪粉",
+            "description": "純白色♪粉主題"
+        },
+        "en-US": {
+            "name": "Pure White ♪ Pink",
+            "description": "Pure White ♪ Pink theme"
+        }
+    }
 }

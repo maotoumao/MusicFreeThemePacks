@@ -8,5 +8,11 @@
     "tags": [
         "插画",
         "自然"
-    ]
+    ],
+    "i18n": {
+        "en-US": {
+            "name": "Magical Mushroom",
+            "description": "A magical mushroom"
+        }
+    }
 }
