@@ -1,51 +1,69 @@
 name: PR 校验
 on:
-  pull_request:
+  # 用 pull_request_target，新投稿者的 PR 不用等维护者批准就能检查，也能发评论。
+  # 公开仓库默认禁用这个事件，要在 Settings → Actions → Policies 里放行。
+  # 它带有写权限，所以只运行主分支上的脚本，PR 里的文件只当数据读取，不要在这里执行 PR 的代码。
+  pull_request_target:
     branches: [v1/source]
     types: [opened, synchronize, reopened]
 
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
   validate:
+    # 分支规则按这个名字要求检查通过，publish.yml 里也用到，改名要一起改
     name: 主题包校验
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout
+      - name: Checkout v1/source
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+
+      - name: Fetch PR files
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GIT_LFS_SKIP_SMUDGE: "1"
+        run: |
+          git fetch --no-tags origin "$HEAD_SHA"
+          # 符号链接按普通文本取出，避免读到仓库以外的文件
+          git -c core.symlinks=false worktree add --quiet --detach "$RUNNER_TEMP/pr" "$HEAD_SHA"
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: "npm"
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Get changed themes
-        id: changed
-        run: |
-          # 获取 PR 中变更的文件，提取涉及的主题文件夹名
-          CHANGED_FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
-          echo "Changed files:"
-          echo "$CHANGED_FILES"
-
-          # 提取 themes/ 下的主题文件夹名
-          THEMES=$(echo "$CHANGED_FILES" \
-            | grep '^themes/' \
-            | cut -d'/' -f2 \
-            | sort -u \
-            | tr '\n' ',' \
-            | sed 's/,$//')
-
-          echo "themes=$THEMES" >> $GITHUB_OUTPUT
-          echo "Themes to validate: $THEMES"
 
       - name: Validate themes
-        if: steps.changed.outputs.themes != ''
-        run: node .scripts/validate.mjs --themes "${{ steps.changed.outputs.themes }}"
+        id: check
+        run: |
+          node .scripts/pr-check.mjs "$RUNNER_TEMP/pr" "$RUNNER_TEMP/report.md"
 
-      - name: No themes changed
-        if: steps.changed.outputs.themes == ''
-        run: echo "No theme folders were changed, skipping validation."
+      - name: Comment on PR
+        if: ${{ !cancelled() && steps.check.outcome != 'skipped' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          OUTCOME: ${{ steps.check.outcome }}
+        shell: bash # 带 pipefail，查询评论失败时不会重复发
+        run: |
+          REPORT="$RUNNER_TEMP/report.md"
+          cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+          COMMENT_ID=$(gh api --paginate "repos/$REPO/issues/$PR_NUMBER/comments" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- theme-check -->"))) | .id' \
+            | head -n 1)
+          if [ -n "$COMMENT_ID" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$COMMENT_ID" -F body=@"$REPORT" --silent
+          elif [ "$OUTCOME" = "failure" ]; then
+            gh api "repos/$REPO/issues/$PR_NUMBER/comments" -F body=@"$REPORT" --silent
+          fi
