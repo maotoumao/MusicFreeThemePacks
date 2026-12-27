@@ -1,0 +1,17 @@
+{
+  "name": "春风纸鸢【动态】",
+  "preview": "@/imgs/bg.webp",
+  "description": "燕子掠过青丘，风筝牵着春天。嫩叶随风落下，微光缓缓升起。",
+  "author": "JackZho",
+  "authorUrl": "https://github.com/JackZho",
+  "version": "1.0.0",
+  "tags": [
+    "动态",
+    "暗色",
+    "自然",
+    "插画"
+  ],
+  "iframe": {
+    "app": "@/iframes/app.html"
+  }
+}
