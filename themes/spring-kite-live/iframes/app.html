@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+html,body{margin:0;overflow:hidden;background:transparent}
+i{position:absolute;left:0;top:0;animation:wind var(--t) linear infinite;animation-delay:var(--d)}
+i:after{content:"";display:block;width:13px;height:7px;border-radius:100% 0;background:linear-gradient(150deg,#e1ff98,#54ecaa);animation:turn 4s ease-in-out infinite alternate;animation-delay:var(--d)}
+i.light:after{width:4px;height:4px;border-radius:50%;background:#fffbd3;box-shadow:0 0 7px 2px #ffff9980;animation:pulse 3s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes wind{
+0%{transform:translate(var(--x),-6vh);opacity:0}
+12%,85%{opacity:.54}
+100%{transform:translate(calc(var(--x) - 36vw),108vh);opacity:0}}
+@keyframes turn{from{transform:translateX(-18px) rotate(-35deg)}to{transform:translateX(18px) rotate(125deg) scaleY(.4)}}
+@keyframes pulse{from{opacity:.15;transform:translateX(-12px)}to{opacity:1;transform:translateX(12px)}}
+@media(prefers-reduced-motion:reduce){body{display:none}}
+</style>
+<body><script>
+for(let k=0;k<32;k++){
+ const p=document.createElement('i'), light=k%3!==0;
+ if(light){p.className='light';p.style.animationDirection='reverse'}
+ const duration=(light?32:19)+k%11;
+ p.style.setProperty('--x',(k*53%136)+'vw');
+ p.style.setProperty('--t',duration+'s');
+ p.style.setProperty('--d',-(k*.618%1)*duration+'s');
+ document.body.appendChild(p);
+}
+</script>

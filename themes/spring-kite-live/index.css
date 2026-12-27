@@ -1,0 +1,29 @@
+:root {
+    --color-bg-base: #092f29;
+    --color-bg-sidebar: rgba(3,39,32,.42);
+    --color-bg-player: rgba(4,43,35,.79);
+    --color-bg-surface: rgba(255, 255, 255, 0.04);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.07);
+    --color-bg-drawer: rgba(14, 24, 32, 0.96);
+    --color-bg-modal: rgb(14, 24, 32);
+    --color-bg-popover: rgba(14, 24, 32, 0.97);
+    --color-bg-placeholder: rgb(24, 38, 48);
+    --color-fill-brand: rgb(235, 255, 157);
+    --color-fill-brand-hover: rgba(235, 255, 157, 0.85);
+    --color-fill-brand-muted: rgba(235, 255, 157, 0.16);
+    --color-text-secondary: rgba(222, 242, 236, 0.84);
+    --color-text-muted: rgba(222, 242, 236, 0.72);
+    --color-text-placeholder: rgba(222, 242, 236, 0.6);
+    --color-text-brand: rgb(235, 255, 157);
+    --color-text-on-brand: rgb(6, 24, 20);
+    --color-border-brand: rgba(235, 255, 157, 0.3);
+    --color-status-danger-text: rgb(248, 113, 113);
+    --bg-image: url("@/imgs/bg.webp");
+    --color-bg-content-scrim: transparent;
+}
+body[data-window='main'] {
+    background-image: linear-gradient(180deg,rgba(2,32,26,.46),rgba(2,32,26,.59) 60%,rgba(2,32,26,.44)), var(--bg-image) !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
