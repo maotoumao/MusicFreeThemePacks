@@ -1,6 +1,6 @@
 {
   "name": "毛玻璃风格_全新播放页",
-  "preview": "@/imgs/bg.webp",
+  "preview": "@/imgs/preview.webp",
   "description": "毛玻璃风格，播放页重构，播放页主题白色，主界面主题绿色。仅支持桌面端，安卓不兼容:has()交互特性。css借鉴注明出处",
   "author": "Eric_piano",
   "authorUrl": "https://github.com/Eric44983",
