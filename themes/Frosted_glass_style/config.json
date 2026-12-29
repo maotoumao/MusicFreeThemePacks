@@ -1,19 +1,19 @@
 {
-  "name": "毛玻璃风格",
-  "preview": "@/imgs/preview.jpg",
-  "description": "毛玻璃风格，播放页重构，播放页主题白色，主界面主题绿色。仅支持桌面端，安卓不兼容:has()交互特性",
+  "name": "毛玻璃风格_全新播放页",
+  "preview": "@/imgs/preview.webp",
+  "description": "毛玻璃风格，播放页重构，播放页主题白色，主界面主题绿色。仅支持桌面端，安卓不兼容:has()交互特性。css借鉴注明出处",
   "author": "Eric_piano",
   "authorUrl": "https://github.com/Eric44983",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "tags": ["暗色","简约","毛玻璃"],
   "i18n": {
     "zh-TW": {
-      "name": "毛玻璃風格",
-      "description": "毛玻璃風格，重新設計的播放頁面採用白色，主畫面則以綠色為主。僅支援電腦版，Android 不支援 :has() 互動效果"
+      "name": "毛玻璃風格_全新播放頁",
+      "description": "毛玻璃風格，重新設計的播放頁面採用白色，主畫面則以綠色為主。僅支援電腦版，Android 不支援 :has() 互動效果。css借鑑註明出處"
     },
     "en-US": {
       "name": "Frosted Glass",
-      "description": "Frosted glass with a redesigned white Now Playing screen and a green main window. Desktop only. Android doesn't support interactions that use :has()"
+      "description": "Frosted glass with a redesigned white Now Playing screen and a green main window. Desktop only. Android doesn't support interactions that use :has(). css references should be sourced properly"
     }
   }
 }
