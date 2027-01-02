@@ -1,0 +1,23 @@
+{
+  "name": "梵高·午睡",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《午睡》（1889，奥赛博物馆）为背景：麦草垛与亚麻蓝的午后，暖沙色纸感底色让整个界面慢下来。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画",
+    "风景"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·午睡",
+      "description": "以梵谷《午睡》（1889，奧賽博物館）為背景：麥草垛與亞麻藍的午後，暖沙色紙感底色讓整個介面慢下來。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Siesta",
+      "description": "Background: Van Gogh's The Siesta (1889, Musée d'Orsay). Haystack afternoon, linen blue and warm sand paper tones."
+    }
+  }
+}

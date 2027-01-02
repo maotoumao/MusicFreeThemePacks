@@ -1,0 +1,22 @@
+{
+  "name": "梵高·夜间咖啡馆",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《夜间咖啡馆》（1888，耶鲁大学美术馆）为背景：深褐夜色里悬着琥珀色灯晕，绿松石与暖橙在暗处低语。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "暗色",
+    "插画"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·夜間咖啡館",
+      "description": "以梵谷《夜間咖啡館》（1888，耶魯大學美術館）為背景：深褐夜色裡懸著琥珀色燈暈，綠松石與暖橙在暗處低語。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Night Café",
+      "description": "Background: Van Gogh's The Night Café (1888, Yale University Art Gallery). Amber lamps over deep umber glass."
+    }
+  }
+}

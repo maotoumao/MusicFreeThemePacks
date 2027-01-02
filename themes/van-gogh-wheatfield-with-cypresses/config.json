@@ -1,0 +1,23 @@
+{
+  "name": "梵高·麦田与柏树",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《麦田与柏树》（1889，大都会艺术博物馆）为背景：流云、麦浪与深绿柏树，米白纸感界面留住南法的风。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画",
+    "风景"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·麥田與柏樹",
+      "description": "以梵谷《麥田與柏樹》（1889，大都會藝術博物館）為背景：流雲、麥浪與深綠柏樹，米白紙感介面留住南法的風。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Wheat Field with Cypresses",
+      "description": "Background: Van Gogh's Wheat Field with Cypresses (1889, The Met). Swirling clouds, wheat and cypress on warm vellum."
+    }
+  }
+}

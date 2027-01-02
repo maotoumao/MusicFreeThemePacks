@@ -1,0 +1,23 @@
+{
+  "name": "梵高·星月夜",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《星月夜》（1889，纽约现代艺术博物馆）为背景：深靛夜空与金色星芒，界面像一扇镶着月光的观星窗。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "暗色",
+    "插画",
+    "自然"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·星夜",
+      "description": "以梵谷《星夜》（1889，紐約現代藝術博物館）為背景：深靛夜空與金色星芒，介面像一扇鑲著月光的觀星窗。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Starry Night",
+      "description": "Background: Van Gogh's The Starry Night (1889, MoMA). Indigo night, gold starlight and frosted-glass panels."
+    }
+  }
+}

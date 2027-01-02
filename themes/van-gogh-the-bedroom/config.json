@@ -1,0 +1,22 @@
+{
+  "name": "梵高·阿尔勒的卧室",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《阿尔勒的卧室》（1889，梵高博物馆）为背景：奶油黄纸感底色与钴蓝强调色，像走进那间等待客人的小屋。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·亞爾的臥室",
+      "description": "以梵谷《亞爾的臥室》（1889，梵谷博物館）為背景：奶油黃紙感底色與鈷藍強調色，像走進那間等待客人的小屋。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Bedroom",
+      "description": "Background: Van Gogh's The Bedroom (1889, Van Gogh Museum). Butter-cream paper with cobalt-blue accents."
+    }
+  }
+}

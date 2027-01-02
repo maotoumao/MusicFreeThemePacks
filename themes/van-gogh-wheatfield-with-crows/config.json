@@ -1,0 +1,23 @@
+{
+  "name": "梵高·麦田群鸦",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《麦田群鸦》（1890，梵高博物馆）为背景：风暴蓝与麦穗金对撞，暗色玻璃上的界面像暴风雨前的一扇窗。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "暗色",
+    "插画",
+    "风景"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·麥田群鴉",
+      "description": "以梵谷《麥田群鴉》（1890，梵谷博物館）為背景：風暴藍與麥穗金對撞，暗色玻璃上的介面像暴風雨前的一扇窗。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Wheatfield with Crows",
+      "description": "Background: Van Gogh's Wheatfield with Crows (1890, Van Gogh Museum). Storm blue and wheat gold behind smoked glass."
+    }
+  }
+}
