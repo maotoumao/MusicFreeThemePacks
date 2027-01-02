@@ -1,0 +1,22 @@
+{
+  "name": "梵高·奥维尔教堂",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《奥维尔教堂》（1890，奥赛博物馆）为背景：群青夜空下的石砌教堂，深色玻璃界面映着最后一道天光。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "暗色",
+    "插画"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·奧維爾教堂",
+      "description": "以梵谷《奧維爾教堂》（1890，奧賽博物館）為背景：群青夜空下的石砌教堂，深色玻璃介面映著最後一道天光。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Church at Auvers",
+      "description": "Background: Van Gogh's The Church at Auvers (1890, Musée d'Orsay). Ultramarine night behind smoked glass."
+    }
+  }
+}

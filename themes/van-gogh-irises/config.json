@@ -1,0 +1,23 @@
+{
+  "name": "梵高·鸢尾花",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《鸢尾花》（1889，盖蒂博物馆）为背景：鼠尾草绿与鸢尾蓝交织，浅麻色纸感底色衬出花园的野生秩序。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画",
+    "自然"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·鳶尾花",
+      "description": "以梵谷《鳶尾花》（1889，蓋蒂博物館）為背景：鼠尾草綠與鳶尾藍交織，淺麻色紙感底色襯出花園的野生秩序。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Irises",
+      "description": "Background: Van Gogh's Irises (1889, Getty). Sage green and iris blue over a linen-cream paper veil."
+    }
+  }
+}

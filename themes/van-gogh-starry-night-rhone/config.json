@@ -1,0 +1,23 @@
+{
+  "name": "梵高·罗纳河上的星夜",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《罗纳河上的星夜》（1888，奥赛博物馆）为背景：墨蓝河面映着煤气灯的金色倒影，界面沉入静谧的夜航。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "暗色",
+    "插画",
+    "自然"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·隆河上的星夜",
+      "description": "以梵谷《隆河上的星夜》（1888，奧賽博物館）為背景：墨藍河面映著煤氣燈的金色倒影，介面沉入靜謐的夜航。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Starry Night Over the Rhône",
+      "description": "Background: Van Gogh's Starry Night Over the Rhône (1888, Musée d'Orsay). Ink-blue water and lamplit reflections."
+    }
+  }
+}

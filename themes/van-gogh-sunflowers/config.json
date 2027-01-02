@@ -1,0 +1,23 @@
+{
+  "name": "梵高·向日葵",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《向日葵》（1888，伦敦国家美术馆）为背景：奶油黄纸感底色配赭金强调色，瓶中的向日葵在磨砂玻璃后静静燃烧。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画",
+    "自然"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·向日葵",
+      "description": "以梵谷《向日葵》（1888，倫敦國家美術館）為背景：奶油黃紙感底色配赭金強調色，瓶中的向日葵在磨砂玻璃後靜靜燃燒。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Sunflowers",
+      "description": "Background: Van Gogh's Sunflowers (1888, National Gallery, London). Cream paper veil with ochre accents."
+    }
+  }
+}

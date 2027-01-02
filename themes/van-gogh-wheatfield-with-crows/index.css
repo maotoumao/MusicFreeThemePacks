@@ -1,0 +1,236 @@
+/*
+ * 梵高·麦田群鸦 (Van Gogh · Wheatfield with Crows)
+ * 背景作品：文森特·梵高《Wheatfield with Crows》（1890，梵高博物馆 / Van Gogh Museum, Amsterdam）
+ * 说明：原作已进入公有领域，图像取自 Wikimedia Commons。
+ *
+ * 兼容性：
+ *   1) 本文件顶部的 :root 为 MusicFree Desktop 1.0.0+ 的语义 token（--color-* / --bg-image）；
+ *   2) 下方 html:root 起为本 fork（0.0.8 血脉，1.0.0-beta.*）沿用的 camelCase 变量与
+ *      真实类名覆盖，作用域限定在 body:not([data-window])，不会影响 1.0.0+ 客户端。
+ * 设计：风暴蓝薄纱压住麦穗金，麦金强调色；深色磨砂玻璃面板。
+ */
+
+/* ════════════════════════════════════════════════════════════════
+ * 一、MusicFree Desktop 1.0.0+ 语义 token
+ * ════════════════════════════════════════════════════════════════ */
+:root {
+    /* ── 背景 ── */
+    --color-bg-base: #101a2c;
+    --color-bg-sidebar: rgba(7, 13, 24, 0.72);
+    --color-bg-player: rgba(8, 14, 25, 0.74);
+    --color-bg-surface: rgba(255, 255, 255, 0.06);
+    --color-bg-surface-raised: rgba(255, 255, 255, 0.10);
+    --color-bg-drawer: rgba(16, 26, 44, 0.96);
+    --color-bg-overlay: rgba(3, 6, 14, 0.62);
+    --color-bg-modal: #18243a;
+    --color-bg-popover: rgba(24, 36, 58, 0.97);
+    --color-bg-fullscreen: #080e1c;
+    --color-bg-placeholder: rgba(255, 255, 255, 0.08);
+    --color-bg-content-scrim: transparent;
+
+    /* ── 填充 ── */
+    --color-fill-brand: #ebb93e;
+    --color-fill-brand-hover: rgba(235, 185, 62, 0.86);
+    --color-fill-brand-muted: rgba(235, 185, 62, 0.18);
+    --color-fill-neutral: rgba(255, 255, 255, 0.10);
+    --color-fill-neutral-hover: rgba(255, 255, 255, 0.16);
+    --color-fill-neutral-active: rgba(255, 255, 255, 0.22);
+    --color-fill-subtle: rgba(255, 255, 255, 0.05);
+    --color-fill-subtle-hover: rgba(255, 255, 255, 0.09);
+
+    /* ── 文本 ── */
+    --color-text-primary: #fbf4df;
+    --color-text-secondary: rgba(251, 244, 223, 0.82);
+    --color-text-muted: rgba(251, 244, 223, 0.64);
+    --color-text-placeholder: rgba(251, 244, 223, 0.52);
+    --color-text-disabled: rgba(251, 244, 223, 0.36);
+    --color-text-brand: #edbf4d;
+    --color-text-on-brand: #171205;
+
+    /* ── 边框 ── */
+    --color-border-default: rgba(255, 246, 225, 0.13);
+    --color-border-subtle: rgba(255, 246, 225, 0.07);
+    --color-border-strong: rgba(255, 246, 225, 0.24);
+    --color-border-focus: rgba(235, 185, 62, 0.60);
+    --color-border-brand: rgba(235, 185, 62, 0.45);
+
+    /* ── 状态 ── */
+    --color-status-info-bg: rgba(125, 179, 232, 0.16);
+    --color-status-info-border: rgba(125, 179, 232, 0.42);
+    --color-status-info-text: #a4caef;
+    --color-status-warn-bg: rgba(224, 160, 58, 0.16);
+    --color-status-warn-border: rgba(224, 160, 58, 0.40);
+    --color-status-warn-text: #f4cd86;
+    --color-status-warn-fill: #e6a63e;
+    --color-status-danger-bg: rgba(242, 138, 120, 0.16);
+    --color-status-danger-border: rgba(242, 138, 120, 0.42);
+    --color-status-danger-text: #f5a496;
+    --color-status-danger-fill: #f28a78;
+    --color-status-success-text: #88d2a7;
+
+    /* ── 阴影与圆角 ── */
+    --shadow-sm: 0 6px 16px rgba(0, 0, 0, 0.36);
+    --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.46);
+
+    /* ── 背景图（薄纱 + 画面，1.0.0 与 1.0.1+ 表现一致） ── */
+    --bg-image: linear-gradient(rgba(7, 13, 24, 0.56), rgba(7, 13, 24, 0.56)), url("@/imgs/bg.webp");
+}
+
+body[data-window='main'] {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.l-sidebar {
+    backdrop-filter: blur(10px);
+}
+
+/* ════════════════════════════════════════════════════════════════
+ * 二、本 fork（0.0.8 血脉）变量 —— html:root 特异性高于应用 :root
+ * ════════════════════════════════════════════════════════════════ */
+html:root {
+    --primaryColor: #ebb93e;
+    --backgroundColor: #101a2c;
+    --backdropColor: #18243a;
+    --placeholderColor: rgba(255, 255, 255, 0.08);
+    --textColor: #fbf4df;
+    --headerTextColor: #fdf6e3;
+    --musicBarTextColor: #fbf4df;
+    --linkColor: #f2c95f;
+    --successColor: #6ec894;
+    --dangerColor: #f28a78;
+    --infoColor: #7db3e8;
+    --dividerColor: rgba(255, 246, 225, 0.13);
+    --listEvenColor: rgba(255, 255, 255, 0.03);
+    --listHoverColor: rgba(255, 255, 255, 0.08);
+    --listActiveColor: rgba(235, 185, 62, 0.20);
+    --maskColor: rgba(3, 6, 14, 0.62);
+    --shadowColor: rgba(0, 0, 0, 0.45);
+    --headerPlaceholderColor: rgba(255, 246, 224, 0.12);
+    --scrollbarWidth: 9px;
+}
+
+/* 整窗底图：画面 + 轻微暗角（仅 0.x 客户端有 body:not([data-window])） */
+body:not([data-window]) {
+    background-color: #101a2c;
+    background-image:
+        radial-gradient(130% 110% at 50% 42%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.20) 100%),
+        url("@/imgs/bg.webp");
+    background-position: center, center;
+    background-size: cover, cover;
+    background-repeat: no-repeat, no-repeat;
+    background-attachment: fixed, fixed;
+    color: var(--textColor);
+}
+
+/* 内容区：深色薄纱，保证文字对比度（.page-container-fw 是设置页的独立根容器） */
+body:not([data-window]) .page-container.page-container,
+body:not([data-window]) .page-container-fw.page-container-fw {
+    background: linear-gradient(
+        180deg,
+        rgba(7, 13, 24, 0.59) 0%,
+        rgba(7, 13, 24, 0.56) 46%,
+        rgba(7, 13, 24, 0.60) 100%
+    );
+    box-shadow: inset 1px 0 0 rgba(235, 185, 62, 0.22);
+}
+
+/* 顶栏：深色烟熏玻璃，浅色文字 */
+body:not([data-window]) .header-container.header-container {
+    background: linear-gradient(180deg, rgba(7, 13, 24, 0.76) 0%, rgba(7, 13, 24, 0.82) 100%);
+    border-bottom: 1px solid rgba(235, 185, 62, 0.42);
+    box-shadow:
+        0 1px 0 rgba(255, 248, 230, 0.06),
+        0 10px 30px rgba(0, 0, 0, 0.22);
+    color: var(--headerTextColor);
+    backdrop-filter: blur(12px) saturate(1.05);
+    -webkit-backdrop-filter: blur(12px) saturate(1.05);
+}
+
+body:not([data-window]) .header-container .header-search {
+    background-color: rgba(255, 246, 224, 0.12);
+    border: 1px solid rgba(255, 246, 224, 0.18);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+body:not([data-window]) .header-container .header-search .header-search-input {
+    color: var(--headerTextColor);
+}
+
+body:not([data-window]) .header-container .header-search .header-search-input::placeholder {
+    color: rgba(255, 246, 224, 0.58);
+}
+
+/* 侧边栏：深色磨砂玻璃 */
+body:not([data-window]) .side-bar-container.side-bar-container {
+    background: linear-gradient(180deg, rgba(7, 13, 24, 0.72) 0%, rgba(7, 13, 24, 0.77) 100%);
+    border-right: 1px solid rgba(235, 185, 62, 0.26);
+    box-shadow:
+        inset -1px 0 0 rgba(255, 255, 255, 0.04),
+        8px 0 26px rgba(0, 0, 0, 0.14);
+    backdrop-filter: blur(10px) saturate(1.04);
+    -webkit-backdrop-filter: blur(10px) saturate(1.04);
+}
+
+/* 底部播放条：深色磨砂玻璃 */
+body:not([data-window]) .music-bar-container.music-bar-container {
+    background: linear-gradient(180deg, rgba(8, 14, 25, 0.74) 0%, rgba(8, 14, 25, 0.80) 100%);
+    border-top: 1px solid rgba(235, 185, 62, 0.30);
+    box-shadow:
+        0 -1px 0 rgba(255, 255, 255, 0.05),
+        0 -10px 30px rgba(0, 0, 0, 0.18);
+    color: var(--musicBarTextColor);
+    backdrop-filter: blur(14px) saturate(1.05);
+    -webkit-backdrop-filter: blur(14px) saturate(1.05);
+}
+
+/* 播放按钮文字与底色成对：强调色上使用配套前景色 */
+body:not([data-window]) [data-type="primaryButton"] {
+    color: #171205 !important;
+}
+
+body:not([data-window]) .music-bar-container .music-controller .primary-btn {
+    color: #171205 !important;
+}
+
+body:not([data-window]) .music-bar-container .music-controller .skip:hover {
+    color: var(--primaryColor);
+}
+
+/* 其余「强调色实心 + 白字」控件：统一换成配套前景色，保证亮金底上也清晰 */
+body:not([data-window]) .components--tag-container[data-fill="true"],
+body:not([data-window]) .search-view--plugins [data-selected="true"],
+body:not([data-window]) .setting-colorpicker-options div[role="button"],
+body:not([data-window]) .setting-view--lastfm-item .lastfm-actions button,
+body:not([data-window]) .setting-view--web-server-item .web-server-row button {
+    color: #171205 !important;
+}
+
+/* 全屏歌词页：同色系深一层，保持整屏文字可读 */
+body:not([data-window]) .music-detail--container.background-color {
+    background: linear-gradient(165deg, #101a2c 0%, #080e1c 100%);
+}
+
+/* 链接、选区与滚动条 */
+body:not([data-window]) a {
+    color: var(--linkColor);
+}
+
+body:not([data-window]) ::selection {
+    background-color: rgba(235, 185, 62, 0.86);
+    color: #171205;
+}
+
+body:not([data-window]) ::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, rgba(235, 185, 62, 0.50) 0%, rgba(235, 185, 62, 0.82) 100%);
+    border-radius: 6px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+body:not([data-window]) ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, rgba(235, 185, 62, 0.82) 0%, #ebb93e 100%);
+    border: 2px solid transparent;
+    background-clip: content-box;
+}

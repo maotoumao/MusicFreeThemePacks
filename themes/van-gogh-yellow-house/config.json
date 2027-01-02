@@ -1,0 +1,22 @@
+{
+  "name": "梵高·黄房子",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《黄房子》（1888，梵高博物馆）为背景：奶油黄纸感底色配钴蓝强调色，阿尔勒的阳光落在街道与窗台上。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·黃房子",
+      "description": "以梵谷《黃房子》（1888，梵谷博物館）為背景：奶油黃紙感底色配鈷藍強調色，亞爾的陽光落在街道與窗台上。"
+    },
+    "en-US": {
+      "name": "Van Gogh · The Yellow House",
+      "description": "Background: Van Gogh's The Yellow House (1888, Van Gogh Museum). Butter-cream paper veil with cobalt accents."
+    }
+  }
+}

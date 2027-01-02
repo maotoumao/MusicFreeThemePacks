@@ -1,0 +1,23 @@
+{
+  "name": "梵高·杏花",
+  "preview": "@/imgs/preview.webp",
+  "description": "以梵高《杏花》（1890，梵高博物馆）为背景：青瓷色天光与象牙白花瓣，浅色纸感界面像早春清晨一样通透。",
+  "author": "古楼亭",
+  "authorUrl": "https://github.com/acientemple",
+  "version": "1.0.0",
+  "tags": [
+    "亮色",
+    "插画",
+    "自然"
+  ],
+  "i18n": {
+    "zh-TW": {
+      "name": "梵高·杏花",
+      "description": "以梵谷《杏花》（1890，梵谷博物館）為背景：青瓷色天光與象牙白花瓣，淺色紙感介面像早春清晨一樣通透。"
+    },
+    "en-US": {
+      "name": "Van Gogh · Almond Blossom",
+      "description": "Background: Van Gogh's Almond Blossom (1890, Van Gogh Museum). Celadon sky, ivory petals and a pale paper veil."
+    }
+  }
+}
